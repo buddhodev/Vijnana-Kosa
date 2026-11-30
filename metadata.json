@@ -1,0 +1,8 @@
+{
+  "name": "ŚāstraKośa — IKS Science & Technology Digital Repository",
+  "description": "Mobile-friendly scholarly digital repository for classical texts of Indian Science and Technology in IKS, with native OAI-PMH 2.0, IIIF 3.0, TEI P5, Dublin Core, MARC21, BibTeX, RIS, CSL-JSON, and Zotero COinS metadata interoperability.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

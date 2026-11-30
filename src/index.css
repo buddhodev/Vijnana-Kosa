@@ -1,0 +1,79 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Public Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-devanagari: "Noto Serif Devanagari", "Cormorant Garamond", serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    text-rendering: optimizeLegibility;
+  }
+
+  /* Respect user motion preferences */
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+
+  /* High-visibility accessible focus rings */
+  :focus-visible {
+    outline: 2px solid #1e3a8a;
+    outline-offset: 2px;
+  }
+
+  .dark :focus-visible {
+    outline-color: #93c5fd;
+  }
+}
+
+/* Reader typography scale preferences */
+html[data-font-scale="comfortable"] {
+  font-size: 17.5px;
+}
+
+html[data-font-scale="large"] {
+  font-size: 19.5px;
+}
+
+/* High contrast accessibility mode */
+html.high-contrast body {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+html.high-contrast .archival-surface {
+  background-color: #ffffff;
+  border-color: #000000;
+}
+
+html.high-contrast .archival-muted {
+  color: #171717;
+}
+
+/* Sanskrit Devanagari typographic rendering */
+.font-devanagari {
+  font-family: var(--font-devanagari);
+  font-feature-settings: "kern" 1, "liga" 1;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.balance-text {
+  text-wrap: balance;
+}
