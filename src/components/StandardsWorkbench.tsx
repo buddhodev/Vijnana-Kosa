@@ -1,6 +1,11 @@
 import React, { useEffect, useState } from 'react';
 import { Check, Copy, Download, RefreshCw } from 'lucide-react';
 import { DISCIPLINES, IKS_CATALOG } from '../data/iksCatalog';
+import {
+  buildOaiPmhResponse,
+  toIiifCollection,
+  toIiifManifest,
+} from '../lib/metadataEngine';
 
 interface StandardsWorkbenchProps {
   onAnnounce: (msg: string) => void;
@@ -98,8 +103,32 @@ export const StandardsWorkbench: React.FC<StandardsWorkbenchProps> = ({ onAnnoun
   useEffect(() => {
     let cancelled = false;
     setOaiLoading(true);
+    const localOai = () =>
+      buildOaiPmhResponse(
+        {
+          verb,
+          metadataPrefix:
+            verb === 'ListIdentifiers' || verb === 'ListRecords' || verb === 'GetRecord'
+              ? prefix
+              : undefined,
+          set:
+            (verb === 'ListIdentifiers' || verb === 'ListRecords') && selectedSet
+              ? selectedSet
+              : undefined,
+          identifier: verb === 'GetRecord' ? selectedIdentifier : undefined,
+        },
+        origin || 'https://bharatiyavijnanakosa.iks-archive.org'
+      );
+
     fetch(oaiUrl)
-      .then((res) => res.text())
+      .then(async (res) => {
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const txt = await res.text();
+        if (!txt.trim().startsWith('<?xml') && !txt.includes('<OAI-PMH')) {
+          throw new Error('Non-XML response');
+        }
+        return txt;
+      })
       .then((txt) => {
         if (!cancelled) {
           setOaiResponse(txt);
@@ -108,20 +137,36 @@ export const StandardsWorkbench: React.FC<StandardsWorkbenchProps> = ({ onAnnoun
       })
       .catch(() => {
         if (!cancelled) {
-          setOaiResponse('<!-- Unable to query live OAI-PMH endpoint -->');
+          setOaiResponse(localOai());
           setOaiLoading(false);
         }
       });
     return () => {
       cancelled = true;
     };
-  }, [oaiUrl]);
+  }, [oaiUrl, verb, prefix, selectedSet, selectedIdentifier, origin]);
 
   useEffect(() => {
     let cancelled = false;
     setIiifLoading(true);
+    const localIiif = () => {
+      const base = origin || 'https://bharatiyavijnanakosa.iks-archive.org';
+      if (iiifTarget === 'collection') {
+        return JSON.stringify(toIiifCollection(base), null, 2);
+      }
+      const rec = IKS_CATALOG.find((item) => item.id === iiifTarget);
+      return rec
+        ? JSON.stringify(toIiifManifest(rec, base), null, 2)
+        : '{"error": "Manifest not found"}';
+    };
+
     fetch(iiifUrl)
-      .then((res) => res.json())
+      .then(async (res) => {
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const ct = res.headers.get('content-type') || '';
+        if (!ct.includes('json')) throw new Error('Non-JSON response');
+        return res.json();
+      })
       .then((json) => {
         if (!cancelled) {
           setIiifResponse(JSON.stringify(json, null, 2));
@@ -130,14 +175,14 @@ export const StandardsWorkbench: React.FC<StandardsWorkbenchProps> = ({ onAnnoun
       })
       .catch(() => {
         if (!cancelled) {
-          setIiifResponse('{"error": "Unable to fetch IIIF manifest"}');
+          setIiifResponse(localIiif());
           setIiifLoading(false);
         }
       });
     return () => {
       cancelled = true;
     };
-  }, [iiifUrl]);
+  }, [iiifUrl, iiifTarget, origin]);
 
   const copyText = async (value: string, id: string, label: string) => {
     try {
