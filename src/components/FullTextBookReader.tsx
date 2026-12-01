@@ -17,6 +17,7 @@ interface FullTextBookReaderProps {
   recordId: string;
   recordTitle: string;
   source: FullTextBookSource;
+  initialSearchQuery?: string;
   onAnnounce: (msg: string) => void;
 }
 
@@ -61,6 +62,7 @@ export const FullTextBookReader: React.FC<FullTextBookReaderProps> = ({
   recordId,
   recordTitle,
   source,
+  initialSearchQuery = '',
   onAnnounce,
 }) => {
   const [lines, setLines] = useState<IndexedLine[]>([]);
@@ -68,7 +70,7 @@ export const FullTextBookReader: React.FC<FullTextBookReaderProps> = ({
   const [error, setError] = useState<string | null>(null);
 
   const [currentPage, setCurrentPage] = useState(1);
-  const [searchQuery, setSearchQuery] = useState('');
+  const [searchQuery, setSearchQuery] = useState(initialSearchQuery);
   const [activeMatchIdx, setActiveMatchIdx] = useState(0);
   const [readerScale, setReaderScale] = useState<'normal' | 'large' | 'xlarge'>('normal');
   const [mobileTocOpen, setMobileTocOpen] = useState(false);
@@ -77,11 +79,17 @@ export const FullTextBookReader: React.FC<FullTextBookReaderProps> = ({
   const readerTopRef = useRef<HTMLDivElement | null>(null);
 
   useEffect(() => {
+    if (initialSearchQuery) {
+      setSearchQuery(initialSearchQuery);
+    }
+  }, [initialSearchQuery]);
+
+  useEffect(() => {
     let cancelled = false;
     setLoading(true);
     setError(null);
     setCurrentPage(1);
-    setSearchQuery('');
+    setSearchQuery(initialSearchQuery);
     setActiveMatchIdx(0);
 
     fetch(source.url)

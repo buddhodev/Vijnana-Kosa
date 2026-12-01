@@ -9,6 +9,7 @@ import {
   Download,
   ExternalLink,
   Eye,
+  Link2,
   RotateCcw,
   ZoomIn,
   ZoomOut,
@@ -26,10 +27,16 @@ import { ArchivalImage } from './ArchivalImage';
 import { ScientificDiagramPlate } from './ScientificDiagramPlate';
 import { FullTextBookReader } from './FullTextBookReader';
 
+import { ViewMode } from '../lib/firebase';
+
 interface TextDetailViewProps {
   record: IksTextRecord;
   isSaved: boolean;
   defaultShowDevanagari: boolean;
+  viewMode: ViewMode;
+  initialSearchQuery?: string;
+  backLabel?: string;
+  onChangeViewMode: (mode: ViewMode) => void;
   onToggleSave: (id: string) => void;
   onBack: () => void;
   onAnnounce: (message: string) => void;
@@ -52,10 +59,15 @@ export const TextDetailView: React.FC<TextDetailViewProps> = ({
   record,
   isSaved,
   defaultShowDevanagari,
+  viewMode,
+  initialSearchQuery = '',
+  backLabel = 'Return to Knowledge Tree',
+  onChangeViewMode,
   onToggleSave,
   onBack,
   onAnnounce,
 }) => {
+  const isScholarly = viewMode === 'scholarly';
   const [plateMode, setPlateMode] = useState<'conservation' | 'diagram'>('conservation');
   const [zoom, setZoom] = useState(1);
   const [highInkContrast, setHighInkContrast] = useState(false);
@@ -141,14 +153,24 @@ export const TextDetailView: React.FC<TextDetailViewProps> = ({
           className="inline-flex items-center gap-2 min-h-[44px] px-2 -ml-2 text-sm font-medium text-stone-700 dark:text-stone-300 hover:text-[#1E3A8A] dark:hover:text-blue-300 transition-colors whitespace-nowrap shrink-0"
         >
           <ArrowLeft className="w-4 h-4" aria-hidden="true" />
-          <span>Return to Repository Catalog</span>
+          <span>{backLabel}</span>
         </button>
 
-        <div className="flex items-center gap-3 text-xs font-mono text-stone-500 dark:text-stone-400">
-          <span>{record.accessionNumber}</span>
-          <span aria-hidden="true">/</span>
-          <span>{record.identifiers.ark}</span>
-        </div>
+        {isScholarly ? (
+          <div className="flex items-center gap-3 text-xs font-mono text-stone-500 dark:text-stone-400">
+            <span>{record.accessionNumber}</span>
+            <span aria-hidden="true">/</span>
+            <span>{record.identifiers.ark}</span>
+          </div>
+        ) : (
+          <button
+            type="button"
+            onClick={() => onChangeViewMode('scholarly')}
+            className="text-xs font-medium text-[#1E3A8A] dark:text-blue-400 hover:underline"
+          >
+            Switch to Scholarly View for citations &amp; archival IDs
+          </button>
+        )}
       </div>
 
       {/* Museum Accession Header + 2-Column Plate & Metadata Presentation */}
@@ -271,24 +293,26 @@ export const TextDetailView: React.FC<TextDetailViewProps> = ({
               <span className="text-xs font-serif italic text-stone-600 dark:text-stone-400">
                 {record.imageCaption}
               </span>
-              <button
-                type="button"
-                onClick={() =>
-                  handleCopy(
-                    `${origin}/api/iiif/${record.id}/manifest.json`,
-                    'iiif-uri',
-                    'IIIF 3.0 Manifest URI'
-                  )
-                }
-                className="inline-flex items-center gap-1.5 text-xs font-medium text-[#1E3A8A] dark:text-blue-400 hover:underline whitespace-nowrap shrink-0 self-start sm:self-auto"
-              >
-                {copiedKey === 'iiif-uri' ? (
-                  <Check className="w-3.5 h-3.5" aria-hidden="true" />
-                ) : (
-                  <Copy className="w-3.5 h-3.5" aria-hidden="true" />
-                )}
-                <span>{copiedKey === 'iiif-uri' ? 'Manifest URI Copied' : 'Copy IIIF 3.0 Manifest'}</span>
-              </button>
+              {isScholarly && (
+                <button
+                  type="button"
+                  onClick={() =>
+                    handleCopy(
+                      `${origin}/api/iiif/${record.id}/manifest.json`,
+                      'iiif-uri',
+                      'IIIF 3.0 Manifest URI'
+                    )
+                  }
+                  className="inline-flex items-center gap-1.5 text-xs font-medium text-[#1E3A8A] dark:text-blue-400 hover:underline whitespace-nowrap shrink-0 self-start sm:self-auto"
+                >
+                  {copiedKey === 'iiif-uri' ? (
+                    <Check className="w-3.5 h-3.5" aria-hidden="true" />
+                  ) : (
+                    <Copy className="w-3.5 h-3.5" aria-hidden="true" />
+                  )}
+                  <span>{copiedKey === 'iiif-uri' ? 'Manifest URI Copied' : 'Copy IIIF 3.0 Manifest'}</span>
+                </button>
+              )}
             </figcaption>
           </figure>
 
@@ -359,16 +383,47 @@ export const TextDetailView: React.FC<TextDetailViewProps> = ({
               ) : (
                 <Bookmark className="w-4 h-4" aria-hidden="true" />
               )}
-              <span>{isSaved ? 'In Export Basket' : 'Save to Export Basket'}</span>
+              <span>
+                {isSaved
+                  ? isScholarly
+                    ? 'In Export Basket'
+                    : 'Saved'
+                  : isScholarly
+                    ? 'Save to Export Basket'
+                    : 'Bookmark'}
+              </span>
             </button>
 
-            <a
-              href="#metadata-workbench"
-              className="inline-flex items-center gap-2 px-4 py-2.5 min-h-[44px] text-sm font-medium border border-stone-300 dark:border-stone-700 text-stone-800 dark:text-stone-200 rounded-md hover:border-stone-900 dark:hover:border-stone-400 transition-colors whitespace-nowrap shrink-0"
-            >
-              <Download className="w-4 h-4" aria-hidden="true" />
-              <span>Cite &amp; Export Metadata</span>
-            </a>
+            {isScholarly && (
+              <>
+                <button
+                  type="button"
+                  onClick={() =>
+                    handleCopy(
+                      `${origin}/?text=${record.id}`,
+                      'citation-link',
+                      `permanent citation link for ${record.titleIast}`
+                    )
+                  }
+                  className="inline-flex items-center gap-2 px-4 py-2.5 min-h-[44px] text-sm font-medium border border-stone-300 dark:border-stone-700 bg-white dark:bg-stone-900 text-stone-800 dark:text-stone-200 rounded-md hover:border-[#1E3A8A] hover:text-[#1E3A8A] dark:hover:border-blue-400 dark:hover:text-blue-300 transition-colors whitespace-nowrap shrink-0"
+                >
+                  {copiedKey === 'citation-link' ? (
+                    <Check className="w-4 h-4 text-[#1E3A8A] dark:text-blue-400" aria-hidden="true" />
+                  ) : (
+                    <Link2 className="w-4 h-4" aria-hidden="true" />
+                  )}
+                  <span>{copiedKey === 'citation-link' ? 'Citation Link Copied' : 'Copy Citation Link'}</span>
+                </button>
+
+                <a
+                  href="#metadata-workbench"
+                  className="inline-flex items-center gap-2 px-4 py-2.5 min-h-[44px] text-sm font-medium border border-stone-300 dark:border-stone-700 text-stone-800 dark:text-stone-200 rounded-md hover:border-stone-900 dark:hover:border-stone-400 transition-colors whitespace-nowrap shrink-0"
+                >
+                  <Download className="w-4 h-4" aria-hidden="true" />
+                  <span>Cite &amp; Export Metadata</span>
+                </a>
+              </>
+            )}
           </div>
 
           <p className="text-[15px] leading-relaxed text-stone-700 dark:text-stone-300 max-w-prose">
@@ -386,26 +441,28 @@ export const TextDetailView: React.FC<TextDetailViewProps> = ({
                   {record.author}{' '}
                   <span className="text-stone-500 dark:text-stone-400">({record.authorDates})</span>
                 </div>
-                <div className="mt-1 flex flex-wrap gap-3 text-xs">
-                  <a
-                    href={record.authorViaf}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="inline-flex items-center gap-1 text-[#1E3A8A] dark:text-blue-400 hover:underline"
-                  >
-                    <span>VIAF Authority</span>
-                    <ExternalLink className="w-3 h-3" aria-hidden="true" />
-                  </a>
-                  <a
-                    href={record.authorWikidata}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="inline-flex items-center gap-1 text-[#1E3A8A] dark:text-blue-400 hover:underline"
-                  >
-                    <span>Wikidata ({record.identifiers.wikidataQid})</span>
-                    <ExternalLink className="w-3 h-3" aria-hidden="true" />
-                  </a>
-                </div>
+                {isScholarly && (
+                  <div className="mt-1 flex flex-wrap gap-3 text-xs">
+                    <a
+                      href={record.authorViaf}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="inline-flex items-center gap-1 text-[#1E3A8A] dark:text-blue-400 hover:underline"
+                    >
+                      <span>VIAF Authority</span>
+                      <ExternalLink className="w-3 h-3" aria-hidden="true" />
+                    </a>
+                    <a
+                      href={record.authorWikidata}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="inline-flex items-center gap-1 text-[#1E3A8A] dark:text-blue-400 hover:underline"
+                    >
+                      <span>Wikidata ({record.identifiers.wikidataQid})</span>
+                      <ExternalLink className="w-3 h-3" aria-hidden="true" />
+                    </a>
+                  </div>
+                )}
               </dd>
             </div>
 
@@ -437,59 +494,96 @@ export const TextDetailView: React.FC<TextDetailViewProps> = ({
               </dd>
             </div>
 
-            <div className="py-3 grid grid-cols-1 sm:grid-cols-3 gap-1 sm:gap-4">
-              <dt className="text-xs font-medium uppercase tracking-wider text-stone-500 dark:text-stone-400">
-                Persistent IDs
-              </dt>
-              <dd className="sm:col-span-2 font-mono text-xs text-stone-800 dark:text-stone-200 space-y-1 break-all">
-                <div>DOI: {record.identifiers.doi}</div>
-                <div>ARK: {record.identifiers.ark}</div>
-                <div>OAI: {record.identifiers.oaiId}</div>
-                <div className="text-stone-500 dark:text-stone-400">
-                  DDC {record.identifiers.ddc} · UDC {record.identifiers.udc}
+            {isScholarly && (
+              <>
+                <div className="py-3 grid grid-cols-1 sm:grid-cols-3 gap-1 sm:gap-4">
+                  <dt className="text-xs font-medium uppercase tracking-wider text-stone-500 dark:text-stone-400">
+                    Persistent IDs
+                  </dt>
+                  <dd className="sm:col-span-2 font-mono text-xs text-stone-800 dark:text-stone-200 space-y-1.5 break-all">
+                    <div className="flex flex-wrap items-center gap-2">
+                      <span>DOI: {record.identifiers.doi}</span>
+                      <button
+                        type="button"
+                        onClick={() =>
+                          handleCopy(`https://doi.org/${record.identifiers.doi}`, 'doi-uri', 'DOI URI')
+                        }
+                        className="inline-flex items-center gap-1 font-sans text-[11px] font-medium text-[#1E3A8A] dark:text-blue-400 hover:underline"
+                      >
+                        {copiedKey === 'doi-uri' ? (
+                          <Check className="w-3 h-3" aria-hidden="true" />
+                        ) : (
+                          <Copy className="w-3 h-3" aria-hidden="true" />
+                        )}
+                        <span>{copiedKey === 'doi-uri' ? 'Copied' : 'Copy DOI'}</span>
+                      </button>
+                    </div>
+                    <div className="flex flex-wrap items-center gap-2">
+                      <span>Permalink: {origin}/?text={record.id}</span>
+                      <button
+                        type="button"
+                        onClick={() =>
+                          handleCopy(`${origin}/?text=${record.id}`, 'permalink-uri', 'permanent link')
+                        }
+                        className="inline-flex items-center gap-1 font-sans text-[11px] font-medium text-[#1E3A8A] dark:text-blue-400 hover:underline"
+                      >
+                        {copiedKey === 'permalink-uri' ? (
+                          <Check className="w-3 h-3" aria-hidden="true" />
+                        ) : (
+                          <Copy className="w-3 h-3" aria-hidden="true" />
+                        )}
+                        <span>{copiedKey === 'permalink-uri' ? 'Copied' : 'Copy Link'}</span>
+                      </button>
+                    </div>
+                    <div>ARK: {record.identifiers.ark}</div>
+                    <div>OAI: {record.identifiers.oaiId}</div>
+                    <div className="text-stone-500 dark:text-stone-400">
+                      DDC {record.identifiers.ddc} · UDC {record.identifiers.udc}
+                    </div>
+                  </dd>
                 </div>
-              </dd>
-            </div>
 
-            <div className="py-3 grid grid-cols-1 sm:grid-cols-3 gap-1 sm:gap-4">
-              <dt className="text-xs font-medium uppercase tracking-wider text-stone-500 dark:text-stone-400">
-                Critical Edition
-              </dt>
-              <dd className="sm:col-span-2 text-stone-900 dark:text-stone-100">
-                Ed. {record.criticalEdition.editors}. {record.criticalEdition.place}:{' '}
-                {record.criticalEdition.publisher},{' '}
-                <span className="tabular-nums">{record.criticalEdition.year}</span> (
-                {record.criticalEdition.pages}).
-              </dd>
-            </div>
+                <div className="py-3 grid grid-cols-1 sm:grid-cols-3 gap-1 sm:gap-4">
+                  <dt className="text-xs font-medium uppercase tracking-wider text-stone-500 dark:text-stone-400">
+                    Critical Edition
+                  </dt>
+                  <dd className="sm:col-span-2 text-stone-900 dark:text-stone-100">
+                    Ed. {record.criticalEdition.editors}. {record.criticalEdition.place}:{' '}
+                    {record.criticalEdition.publisher},{' '}
+                    <span className="tabular-nums">{record.criticalEdition.year}</span> (
+                    {record.criticalEdition.pages}).
+                  </dd>
+                </div>
 
-            <div className="py-3 grid grid-cols-1 sm:grid-cols-3 gap-1 sm:gap-4">
-              <dt className="text-xs font-medium uppercase tracking-wider text-stone-500 dark:text-stone-400">
-                LCSH Subjects
-              </dt>
-              <dd className="sm:col-span-2 text-stone-800 dark:text-stone-200">
-                {record.lcshSubjects.join(' · ')}
-              </dd>
-            </div>
+                <div className="py-3 grid grid-cols-1 sm:grid-cols-3 gap-1 sm:gap-4">
+                  <dt className="text-xs font-medium uppercase tracking-wider text-stone-500 dark:text-stone-400">
+                    LCSH Subjects
+                  </dt>
+                  <dd className="sm:col-span-2 text-stone-800 dark:text-stone-200">
+                    {record.lcshSubjects.join(' · ')}
+                  </dd>
+                </div>
 
-            <div className="py-3 grid grid-cols-1 sm:grid-cols-3 gap-1 sm:gap-4">
-              <dt className="text-xs font-medium uppercase tracking-wider text-stone-500 dark:text-stone-400">
-                Rights &amp; License
-              </dt>
-              <dd className="sm:col-span-2 text-stone-800 dark:text-stone-200">
-                <a
-                  href={record.witness.licenseUrl}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="text-[#1E3A8A] dark:text-blue-400 hover:underline"
-                >
-                  {record.witness.license}
-                </a>{' '}
-                <span className="text-stone-500 dark:text-stone-400">
-                  · Open-access scholarly reuse permitted with attribution
-                </span>
-              </dd>
-            </div>
+                <div className="py-3 grid grid-cols-1 sm:grid-cols-3 gap-1 sm:gap-4">
+                  <dt className="text-xs font-medium uppercase tracking-wider text-stone-500 dark:text-stone-400">
+                    Rights &amp; License
+                  </dt>
+                  <dd className="sm:col-span-2 text-stone-800 dark:text-stone-200">
+                    <a
+                      href={record.witness.licenseUrl}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="text-[#1E3A8A] dark:text-blue-400 hover:underline"
+                    >
+                      {record.witness.license}
+                    </a>{' '}
+                    <span className="text-stone-500 dark:text-stone-400">
+                      · Open-access scholarly reuse permitted with attribution
+                    </span>
+                  </dd>
+                </div>
+              </>
+            )}
           </dl>
         </section>
       </div>
@@ -500,6 +594,7 @@ export const TextDetailView: React.FC<TextDetailViewProps> = ({
           recordId={record.id}
           recordTitle={record.titleIast}
           source={record.fullTextBook}
+          initialSearchQuery={initialSearchQuery}
           onAnnounce={onAnnounce}
         />
       )}
@@ -615,145 +710,165 @@ export const TextDetailView: React.FC<TextDetailViewProps> = ({
         </div>
       </section>
 
-      {/* Citation & Repository Metadata Export Workbench */}
-      <section
-        id="metadata-workbench"
-        className="mt-14 pt-10 border-t border-stone-200 dark:border-stone-800 space-y-8"
-        aria-labelledby="workbench-heading"
-      >
-        <div>
-          <p className="text-xs uppercase tracking-widest text-stone-500 dark:text-stone-400">
-            Bibliographic &amp; Repository Interoperability
-          </p>
-          <h2
-            id="workbench-heading"
-            className="mt-1 text-2xl sm:text-3xl font-serif font-semibold text-stone-900 dark:text-stone-50"
-          >
-            Cite, Harvest &amp; Export Metadata
-          </h2>
-          <p className="mt-2 text-sm text-stone-600 dark:text-stone-400 max-w-2xl">
-            This record embeds OpenURL COinS, Highwire Press citation tags, Dublin Core meta elements, and Schema.org JSON-LD directly in the page for automatic capture by Zotero, Mendeley, and institutional harvesters.
-          </p>
-        </div>
-
-        {/* Formatted Academic Citations */}
-        <div className="p-5 sm:p-6 bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 space-y-4">
-          <div className="flex flex-wrap items-center justify-between gap-3">
-            <div className="inline-flex items-center p-1 bg-stone-100 dark:bg-stone-800 rounded-md" role="tablist">
-              {(
-                [
-                  { id: 'apa', label: 'APA 7th' },
-                  { id: 'chicago', label: 'Chicago 17th' },
-                  { id: 'mla', label: 'MLA 9th' },
-                ] as const
-              ).map((st) => (
-                <button
-                  key={st.id}
-                  type="button"
-                  role="tab"
-                  aria-selected={citationStyle === st.id}
-                  onClick={() => setCitationStyle(st.id)}
-                  className={`px-3 py-1.5 min-h-[36px] text-xs font-medium rounded transition-colors whitespace-nowrap shrink-0 ${
-                    citationStyle === st.id
-                      ? 'bg-white dark:bg-stone-950 text-stone-900 dark:text-stone-100 shadow-sm'
-                      : 'text-stone-600 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-200'
-                  }`}
-                >
-                  {st.label}
-                </button>
-              ))}
-            </div>
-
-            <button
-              type="button"
-              onClick={() => handleCopy(formattedCitation, 'citation', `${citationStyle.toUpperCase()} citation`)}
-              className="inline-flex items-center gap-1.5 px-3.5 py-2 min-h-[40px] text-xs font-medium border border-stone-300 dark:border-stone-700 rounded hover:border-[#1E3A8A] text-stone-800 dark:text-stone-200 transition-colors whitespace-nowrap shrink-0"
+      {/* Citation & Repository Metadata Export Workbench (Scholarly Version; compact toggle in Simple Version) */}
+      {isScholarly ? (
+        <section
+          id="metadata-workbench"
+          className="mt-14 pt-10 border-t border-stone-200 dark:border-stone-800 space-y-8"
+          aria-labelledby="workbench-heading"
+        >
+          <div>
+            <p className="text-xs uppercase tracking-widest text-stone-500 dark:text-stone-400">
+              Bibliographic &amp; Repository Interoperability
+            </p>
+            <h2
+              id="workbench-heading"
+              className="mt-1 text-2xl sm:text-3xl font-serif font-semibold text-stone-900 dark:text-stone-50"
             >
-              {copiedKey === 'citation' ? (
-                <Check className="w-3.5 h-3.5 text-[#1E3A8A] dark:text-blue-400" aria-hidden="true" />
-              ) : (
-                <Copy className="w-3.5 h-3.5" aria-hidden="true" />
-              )}
-              <span>{copiedKey === 'citation' ? 'Citation Copied' : 'Copy Citation'}</span>
-            </button>
+              Cite, Harvest &amp; Export Metadata
+            </h2>
+            <p className="mt-2 text-sm text-stone-600 dark:text-stone-400 max-w-2xl">
+              This record embeds OpenURL COinS, Highwire Press citation tags, Dublin Core meta elements, and Schema.org JSON-LD directly in the page for automatic capture by Zotero, Mendeley, and institutional harvesters.
+            </p>
           </div>
 
-          <p className="text-sm leading-relaxed text-stone-800 dark:text-stone-200 font-serif select-all">
-            {formattedCitation}
-          </p>
-        </div>
-
-        {/* Machine-Readable Schema Inspector & Downloader */}
-        <div className="bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 overflow-hidden">
-          <div className="px-4 sm:px-6 pt-4 border-b border-stone-200 dark:border-stone-800">
-            <div className="flex items-center gap-1 overflow-x-auto pb-3 -mb-px" role="tablist" aria-label="Metadata serialization format">
-              {FORMAT_TABS.map((tab) => (
-                <button
-                  key={tab.id}
-                  type="button"
-                  role="tab"
-                  aria-selected={activeSchema === tab.id}
-                  onClick={() => setActiveSchema(tab.id)}
-                  className={`px-3 py-2 min-h-[40px] text-xs font-medium border-b-2 transition-colors whitespace-nowrap shrink-0 ${
-                    activeSchema === tab.id
-                      ? 'border-[#1E3A8A] text-[#1E3A8A] dark:border-blue-400 dark:text-blue-300'
-                      : 'border-transparent text-stone-600 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-200'
-                  }`}
-                >
-                  {tab.label}
-                </button>
-              ))}
-            </div>
-          </div>
-
-          <div className="p-4 sm:p-6 space-y-4">
-            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-              <div className="text-xs text-stone-600 dark:text-stone-400">
-                <span className="font-medium text-stone-900 dark:text-stone-100">
-                  {activeFormatMeta?.label}
-                </span>
-                <span aria-hidden="true"> · </span>
-                <span>Compatible with {activeFormatMeta?.toolHint}</span>
+          {/* Formatted Academic Citations */}
+          <div className="p-5 sm:p-6 bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 space-y-4">
+            <div className="flex flex-wrap items-center justify-between gap-3">
+              <div className="inline-flex items-center p-1 bg-stone-100 dark:bg-stone-800 rounded-md" role="tablist">
+                {(
+                  [
+                    { id: 'apa', label: 'APA 7th' },
+                    { id: 'chicago', label: 'Chicago 17th' },
+                    { id: 'mla', label: 'MLA 9th' },
+                  ] as const
+                ).map((st) => (
+                  <button
+                    key={st.id}
+                    type="button"
+                    role="tab"
+                    aria-selected={citationStyle === st.id}
+                    onClick={() => setCitationStyle(st.id)}
+                    className={`px-3 py-1.5 min-h-[36px] text-xs font-medium rounded transition-colors whitespace-nowrap shrink-0 ${
+                      citationStyle === st.id
+                        ? 'bg-white dark:bg-stone-950 text-stone-900 dark:text-stone-100 shadow-sm'
+                        : 'text-stone-600 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-200'
+                    }`}
+                  >
+                    {st.label}
+                  </button>
+                ))}
               </div>
 
-              <div className="flex flex-wrap items-center gap-2">
-                <button
-                  type="button"
-                  onClick={() => handleCopy(schemaOutput.endpoint, 'endpoint', 'API endpoint URL')}
-                  className="inline-flex items-center gap-1.5 px-3 py-2 min-h-[40px] text-xs font-medium border border-stone-300 dark:border-stone-700 rounded hover:border-stone-900 dark:hover:border-stone-400 text-stone-700 dark:text-stone-300 transition-colors whitespace-nowrap shrink-0"
-                >
-                  {copiedKey === 'endpoint' ? <Check className="w-3.5 h-3.5" /> : <Copy className="w-3.5 h-3.5" />}
-                  <span>{copiedKey === 'endpoint' ? 'Endpoint Copied' : 'Copy Endpoint URL'}</span>
-                </button>
-                <button
-                  type="button"
-                  onClick={() => handleCopy(schemaOutput.content, 'payload', `${activeFormatMeta?.label} metadata`)}
-                  className="inline-flex items-center gap-1.5 px-3 py-2 min-h-[40px] text-xs font-medium border border-stone-300 dark:border-stone-700 rounded hover:border-stone-900 dark:hover:border-stone-400 text-stone-700 dark:text-stone-300 transition-colors whitespace-nowrap shrink-0"
-                >
-                  {copiedKey === 'payload' ? <Check className="w-3.5 h-3.5" /> : <Copy className="w-3.5 h-3.5" />}
-                  <span>{copiedKey === 'payload' ? 'Copied' : 'Copy Code'}</span>
-                </button>
-                <button
-                  type="button"
-                  onClick={handleDownload}
-                  className="inline-flex items-center gap-1.5 px-3.5 py-2 min-h-[40px] text-xs font-medium bg-[#1E3A8A] text-white rounded hover:bg-[#172E6E] transition-colors whitespace-nowrap shrink-0"
-                >
-                  <Download className="w-3.5 h-3.5" aria-hidden="true" />
-                  <span>Download .{schemaOutput.extension}</span>
-                </button>
+              <button
+                type="button"
+                onClick={() => handleCopy(formattedCitation, 'citation', `${citationStyle.toUpperCase()} citation`)}
+                className="inline-flex items-center gap-1.5 px-3.5 py-2 min-h-[40px] text-xs font-medium border border-stone-300 dark:border-stone-700 rounded hover:border-[#1E3A8A] text-stone-800 dark:text-stone-200 transition-colors whitespace-nowrap shrink-0"
+              >
+                {copiedKey === 'citation' ? (
+                  <Check className="w-3.5 h-3.5 text-[#1E3A8A] dark:text-blue-400" aria-hidden="true" />
+                ) : (
+                  <Copy className="w-3.5 h-3.5" aria-hidden="true" />
+                )}
+                <span>{copiedKey === 'citation' ? 'Citation Copied' : 'Copy Citation'}</span>
+              </button>
+            </div>
+
+            <p className="text-sm leading-relaxed text-stone-800 dark:text-stone-200 font-serif select-all">
+              {formattedCitation}
+            </p>
+          </div>
+
+          {/* Machine-Readable Schema Inspector & Downloader */}
+          <div className="bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 overflow-hidden">
+            <div className="px-4 sm:px-6 pt-4 border-b border-stone-200 dark:border-stone-800">
+              <div className="flex items-center gap-1 overflow-x-auto pb-3 -mb-px" role="tablist" aria-label="Metadata serialization format">
+                {FORMAT_TABS.map((tab) => (
+                  <button
+                    key={tab.id}
+                    type="button"
+                    role="tab"
+                    aria-selected={activeSchema === tab.id}
+                    onClick={() => setActiveSchema(tab.id)}
+                    className={`px-3 py-2 min-h-[40px] text-xs font-medium border-b-2 transition-colors whitespace-nowrap shrink-0 ${
+                      activeSchema === tab.id
+                        ? 'border-[#1E3A8A] text-[#1E3A8A] dark:border-blue-400 dark:text-blue-300'
+                        : 'border-transparent text-stone-600 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-200'
+                    }`}
+                  >
+                    {tab.label}
+                  </button>
+                ))}
               </div>
             </div>
 
-            <div className="text-xs font-mono text-stone-500 dark:text-stone-400 bg-stone-50 dark:bg-stone-950 px-3 py-2 border border-stone-200 dark:border-stone-800 overflow-x-auto whitespace-nowrap">
-              GET {schemaOutput.endpoint}
-            </div>
+            <div className="p-4 sm:p-6 space-y-4">
+              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <div className="text-xs text-stone-600 dark:text-stone-400">
+                  <span className="font-medium text-stone-900 dark:text-stone-100">
+                    {activeFormatMeta?.label}
+                  </span>
+                  <span aria-hidden="true"> · </span>
+                  <span>Compatible with {activeFormatMeta?.toolHint}</span>
+                </div>
 
-            <pre className="p-4 bg-stone-950 text-stone-100 text-xs font-mono leading-relaxed overflow-x-auto max-h-[380px] rounded-sm">
-              <code>{schemaOutput.content}</code>
-            </pre>
+                <div className="flex flex-wrap items-center gap-2">
+                  <button
+                    type="button"
+                    onClick={() => handleCopy(schemaOutput.endpoint, 'endpoint', 'API endpoint URL')}
+                    className="inline-flex items-center gap-1.5 px-3 py-2 min-h-[40px] text-xs font-medium border border-stone-300 dark:border-stone-700 rounded hover:border-stone-900 dark:hover:border-stone-400 text-stone-700 dark:text-stone-300 transition-colors whitespace-nowrap shrink-0"
+                  >
+                    {copiedKey === 'endpoint' ? <Check className="w-3.5 h-3.5" /> : <Copy className="w-3.5 h-3.5" />}
+                    <span>{copiedKey === 'endpoint' ? 'Endpoint Copied' : 'Copy Endpoint URL'}</span>
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => handleCopy(schemaOutput.content, 'payload', `${activeFormatMeta?.label} metadata`)}
+                    className="inline-flex items-center gap-1.5 px-3 py-2 min-h-[40px] text-xs font-medium border border-stone-300 dark:border-stone-700 rounded hover:border-stone-900 dark:hover:border-stone-400 text-stone-700 dark:text-stone-300 transition-colors whitespace-nowrap shrink-0"
+                  >
+                    {copiedKey === 'payload' ? <Check className="w-3.5 h-3.5" /> : <Copy className="w-3.5 h-3.5" />}
+                    <span>{copiedKey === 'payload' ? 'Copied' : 'Copy Code'}</span>
+                  </button>
+                  <button
+                    type="button"
+                    onClick={handleDownload}
+                    className="inline-flex items-center gap-1.5 px-3.5 py-2 min-h-[40px] text-xs font-medium bg-[#1E3A8A] text-white rounded hover:bg-[#172E6E] transition-colors whitespace-nowrap shrink-0"
+                  >
+                    <Download className="w-3.5 h-3.5" aria-hidden="true" />
+                    <span>Download .{schemaOutput.extension}</span>
+                  </button>
+                </div>
+              </div>
+
+              <div className="text-xs font-mono text-stone-500 dark:text-stone-400 bg-stone-50 dark:bg-stone-950 px-3 py-2 border border-stone-200 dark:border-stone-800 overflow-x-auto whitespace-nowrap">
+                GET {schemaOutput.endpoint}
+              </div>
+
+              <pre className="p-4 bg-stone-950 text-stone-100 text-xs font-mono leading-relaxed overflow-x-auto max-h-[380px] rounded-sm">
+                <code>{schemaOutput.content}</code>
+              </pre>
+            </div>
           </div>
-        </div>
-      </section>
+        </section>
+      ) : (
+        <section className="mt-12 pt-8 border-t border-stone-200 dark:border-stone-800 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+          <div>
+            <p className="text-sm font-serif font-medium text-stone-900 dark:text-stone-100">
+              Need academic citations, DOI/ARK links, or BibTeX / TEI P5 / IIIF exports?
+            </p>
+            <p className="text-xs text-stone-500 dark:text-stone-400 mt-0.5">
+              Switch to Scholarly Version to inspect persistent identifiers and machine-readable metadata.
+            </p>
+          </div>
+          <button
+            type="button"
+            onClick={() => onChangeViewMode('scholarly')}
+            className="px-4 py-2 min-h-[40px] text-xs font-medium border border-stone-300 dark:border-stone-700 rounded text-stone-800 dark:text-stone-200 hover:border-[#1E3A8A] hover:text-[#1E3A8A] dark:hover:text-blue-400 transition-colors whitespace-nowrap shrink-0"
+          >
+            Open Scholarly Version
+          </button>
+        </section>
+      )}
     </article>
   );
 };
