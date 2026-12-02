@@ -177,7 +177,6 @@ export default function App() {
   const [activeDiscipline, setActiveDiscipline] = useState<DisciplineId | 'all'>('all');
   const [activeEra, setActiveEra] = useState<string>('all');
   const [activeScript, setActiveScript] = useState<string>('all');
-  const [fullTextOnly, setFullTextOnly] = useState<boolean>(false);
   const [sortBy, setSortBy] = useState<'chronological' | 'title' | 'accession'>('chronological');
   const [displayMode, setDisplayMode] = useState<CatalogDisplayMode>('grid');
 
@@ -533,18 +532,12 @@ export default function App() {
     []
   );
 
-  const fullTextCount = useMemo(
-    () => IKS_CATALOG.filter((r) => Boolean(r.fullTextBook)).length,
-    []
-  );
-
   const filteredRecords = useMemo(() => {
     const q = normalizeForSearch(query);
     const list = IKS_CATALOG.filter((item) => {
       if (activeDiscipline !== 'all' && item.discipline !== activeDiscipline) return false;
       if (activeEra !== 'all' && item.era !== activeEra) return false;
       if (activeScript !== 'all' && item.witness.script !== activeScript) return false;
-      if (fullTextOnly && !item.fullTextBook) return false;
       if (q) {
         const haystack = normalizeForSearch(
           [
@@ -572,14 +565,13 @@ export default function App() {
       if (sortBy === 'title') return a.titleIast.localeCompare(b.titleIast);
       return a.accessionNumber.localeCompare(b.accessionNumber);
     });
-  }, [query, activeDiscipline, activeEra, activeScript, fullTextOnly, sortBy]);
+  }, [query, activeDiscipline, activeEra, activeScript, sortBy]);
 
   const hasActiveFilters =
     query.trim().length > 0 ||
     activeDiscipline !== 'all' ||
     activeEra !== 'all' ||
-    activeScript !== 'all' ||
-    fullTextOnly;
+    activeScript !== 'all';
 
   const origin = typeof window !== 'undefined' ? window.location.origin : '';
 
@@ -601,11 +593,11 @@ export default function App() {
         : 'Return to Home';
 
   return (
-    <div className="min-h-screen flex flex-col bg-[#FBF9F5] dark:bg-stone-950 text-[#1C1917] dark:text-stone-100 transition-colors">
+    <div className="min-h-screen flex flex-col bg-[#FBF6EC] dark:bg-[#16110E] text-[#241914] dark:text-stone-100 transition-colors">
       {/* WCAG Skip to Main Content */}
       <a
         href="#main-content"
-        className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[60] focus:px-4 focus:py-2 focus:bg-[#1E3A8A] focus:text-white focus:text-sm focus:font-medium focus:rounded"
+        className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[60] focus:px-4 focus:py-2 focus:bg-[#003B71] focus:text-white focus:text-sm focus:font-medium focus:rounded"
       >
         Skip to main content
       </a>
@@ -616,7 +608,7 @@ export default function App() {
       </div>
 
       {/* Clean Single-Row Top Bar (<= 64px, Strict 3-Zone Balance) */}
-      <header className="sticky top-0 z-40 h-16 bg-[#FBF9F5]/95 dark:bg-stone-950/95 backdrop-blur-sm border-b border-stone-200 dark:border-stone-800">
+      <header className="sticky top-0 z-40 h-16 bg-[#FBF6EC]/95 dark:bg-[#16110E]/95 backdrop-blur-sm border-b border-[#E5D7BC] dark:border-[#3A2E24]">
         <div className="max-w-6xl mx-auto h-full px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-4">
           {/* Zone 1: Transparent Emblem + Brand Wordmark */}
           <a
@@ -625,7 +617,7 @@ export default function App() {
               e.preventDefault();
               navigateToHome();
             }}
-            className="inline-flex items-center gap-2.5 font-serif text-base sm:text-lg lg:text-xl font-bold tracking-tight text-stone-900 dark:text-stone-50 whitespace-nowrap shrink-0"
+            className="inline-flex items-center gap-2.5 font-serif text-base sm:text-lg lg:text-xl font-bold tracking-tight text-[#6B0F0F] dark:text-[#F4E3C1] whitespace-nowrap shrink-0"
           >
             <img
               src="/logo-emblem.png"
@@ -638,7 +630,7 @@ export default function App() {
 
           {/* Zone 2: Minimal Primary Nav + Universal Search Button */}
           <nav
-            className="hidden lg:flex items-center gap-6 text-sm font-medium text-stone-600 dark:text-stone-300"
+            className="hidden lg:flex items-center gap-6 text-sm font-medium text-stone-700 dark:text-stone-300"
             aria-label="Primary repository navigation"
           >
             <button
@@ -646,8 +638,8 @@ export default function App() {
               onClick={navigateToHome}
               className={`py-1 border-b-2 transition-colors whitespace-nowrap shrink-0 ${
                 view === 'home'
-                  ? 'border-[#1E3A8A] text-stone-950 dark:border-blue-400 dark:text-white'
-                  : 'border-transparent hover:text-stone-950 dark:hover:text-white'
+                  ? 'border-[#003B71] text-[#003B71] dark:border-[#7EB3E6] dark:text-[#7EB3E6]'
+                  : 'border-transparent hover:text-[#003B71] dark:hover:text-[#7EB3E6]'
               }`}
             >
               Home
@@ -657,8 +649,8 @@ export default function App() {
               onClick={() => navigateToTree('all')}
               className={`py-1 border-b-2 transition-colors whitespace-nowrap shrink-0 ${
                 view === 'tree'
-                  ? 'border-[#1E3A8A] text-stone-950 dark:border-blue-400 dark:text-white'
-                  : 'border-transparent hover:text-stone-950 dark:hover:text-white'
+                  ? 'border-[#003B71] text-[#003B71] dark:border-[#7EB3E6] dark:text-[#7EB3E6]'
+                  : 'border-transparent hover:text-[#003B71] dark:hover:text-[#7EB3E6]'
               }`}
             >
               Knowledge Tree
@@ -668,8 +660,8 @@ export default function App() {
               onClick={() => navigateToCatalog()}
               className={`py-1 border-b-2 transition-colors whitespace-nowrap shrink-0 ${
                 view === 'catalog'
-                  ? 'border-[#1E3A8A] text-stone-950 dark:border-blue-400 dark:text-white'
-                  : 'border-transparent hover:text-stone-950 dark:hover:text-white'
+                  ? 'border-[#003B71] text-[#003B71] dark:border-[#7EB3E6] dark:text-[#7EB3E6]'
+                  : 'border-transparent hover:text-[#003B71] dark:hover:text-[#7EB3E6]'
               }`}
             >
               Catalog
@@ -677,9 +669,9 @@ export default function App() {
             <button
               type="button"
               onClick={() => setUniversalSearchOpen(true)}
-              className="inline-flex items-center gap-1.5 px-3 py-1.5 min-h-[36px] text-xs font-medium border border-stone-300 dark:border-stone-700 bg-white dark:bg-stone-900 text-stone-800 dark:text-stone-200 rounded hover:border-[#1E3A8A] hover:text-[#1E3A8A] dark:hover:border-blue-400 dark:hover:text-blue-300 transition-colors whitespace-nowrap shrink-0"
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 min-h-[36px] text-xs font-medium border border-[#DFCFAF] dark:border-[#3A2E24] bg-white dark:bg-[#1E1713] text-[#241914] dark:text-stone-200 rounded hover:border-[#003B71] hover:text-[#003B71] dark:hover:border-[#7EB3E6] dark:hover:text-[#7EB3E6] transition-colors whitespace-nowrap shrink-0"
             >
-              <Search className="w-3.5 h-3.5" aria-hidden="true" />
+              <Search className="w-3.5 h-3.5 text-[#003B71] dark:text-[#7EB3E6]" aria-hidden="true" />
               <span>Universal Search</span>
             </button>
           </nav>
@@ -688,7 +680,7 @@ export default function App() {
           <div className="flex items-center gap-2 shrink-0">
             {/* Simple / Scholarly Segmented Control */}
             <div
-              className="hidden sm:inline-flex items-center p-0.5 bg-stone-200/80 dark:bg-stone-800 rounded"
+              className="hidden sm:inline-flex items-center p-0.5 bg-[#EFE4CE] dark:bg-[#261D17] border border-[#E5D7BC] dark:border-[#3A2E24] rounded"
               role="group"
               aria-label="Reading edition mode"
             >
@@ -698,8 +690,8 @@ export default function App() {
                 onClick={() => handleChangeViewMode('simple')}
                 className={`px-2.5 py-1.5 min-h-[34px] text-xs font-medium rounded-xs transition-colors whitespace-nowrap ${
                   viewMode === 'simple'
-                    ? 'bg-white dark:bg-stone-950 text-stone-950 dark:text-stone-50 shadow-xs'
-                    : 'text-stone-600 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-200'
+                    ? 'bg-white dark:bg-[#16110E] text-[#003B71] dark:text-[#7EB3E6] shadow-xs'
+                    : 'text-stone-700 dark:text-stone-400 hover:text-[#003B71] dark:hover:text-stone-200'
                 }`}
               >
                 Simple
@@ -710,8 +702,8 @@ export default function App() {
                 onClick={() => handleChangeViewMode('scholarly')}
                 className={`px-2.5 py-1.5 min-h-[34px] text-xs font-medium rounded-xs transition-colors whitespace-nowrap ${
                   viewMode === 'scholarly'
-                    ? 'bg-[#1E3A8A] text-white shadow-xs'
-                    : 'text-stone-600 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-200'
+                    ? 'bg-[#003B71] text-white shadow-xs'
+                    : 'text-stone-700 dark:text-stone-400 hover:text-[#003B71] dark:hover:text-stone-200'
                 }`}
               >
                 Scholarly
@@ -723,14 +715,14 @@ export default function App() {
               type="button"
               onClick={() => setUniversalSearchOpen(true)}
               aria-label="Open Universal Search"
-              className="lg:hidden p-2 min-w-[40px] min-h-[40px] inline-flex items-center justify-center border border-stone-200 dark:border-stone-800 rounded text-stone-700 dark:text-stone-300 hover:border-[#1E3A8A]"
+              className="lg:hidden p-2 min-w-[40px] min-h-[40px] inline-flex items-center justify-center border border-[#DFCFAF] dark:border-[#3A2E24] rounded text-stone-700 dark:text-stone-300 hover:border-[#003B71] dark:hover:border-[#7EB3E6]"
             >
               <Search className="w-4 h-4" />
             </button>
 
             {/* Sign In / Signed-in Account Control */}
             {authLoading ? (
-              <div className="w-20 h-9 rounded bg-stone-200/60 dark:bg-stone-800 animate-pulse hidden sm:block" />
+              <div className="w-20 h-9 rounded bg-[#EFE4CE] dark:bg-[#261D17] animate-pulse hidden sm:block" />
             ) : user ? (
               <div className="flex items-center gap-1.5">
                 {user.photoURL ? (
@@ -738,10 +730,10 @@ export default function App() {
                     src={user.photoURL}
                     alt={user.displayName ?? 'Reader profile'}
                     referrerPolicy="no-referrer"
-                    className="w-8 h-8 rounded-full border border-stone-300 dark:border-stone-700 object-cover shrink-0"
+                    className="w-8 h-8 rounded-full border border-[#DFCFAF] dark:border-[#3A2E24] object-cover shrink-0"
                   />
                 ) : (
-                  <span className="w-8 h-8 rounded-full bg-[#1E3A8A] text-white text-xs font-semibold inline-flex items-center justify-center shrink-0">
+                  <span className="w-8 h-8 rounded-full bg-[#003B71] text-white text-xs font-semibold inline-flex items-center justify-center shrink-0">
                     {(user.displayName ?? user.email ?? 'R').charAt(0).toUpperCase()}
                   </span>
                 )}
@@ -750,7 +742,7 @@ export default function App() {
                   onClick={handleSignOut}
                   disabled={authBusy}
                   title={`Signed in as ${user.displayName ?? user.email ?? 'Reader'}`}
-                  className="hidden sm:inline-flex items-center gap-1.5 px-2.5 py-1.5 min-h-[38px] text-xs font-medium border border-stone-300 dark:border-stone-700 rounded text-stone-700 dark:text-stone-300 hover:border-stone-900 dark:hover:border-stone-400 whitespace-nowrap"
+                  className="hidden sm:inline-flex items-center gap-1.5 px-2.5 py-1.5 min-h-[38px] text-xs font-medium border border-[#DFCFAF] dark:border-[#3A2E24] rounded text-stone-700 dark:text-stone-300 hover:border-[#003B71] dark:hover:border-[#7EB3E6] whitespace-nowrap"
                 >
                   <LogOut className="w-3.5 h-3.5" aria-hidden="true" />
                   <span>Sign Out</span>
@@ -761,7 +753,7 @@ export default function App() {
                 type="button"
                 onClick={handleSignIn}
                 disabled={authBusy}
-                className="inline-flex items-center gap-1.5 px-3.5 py-2 min-h-[38px] text-xs font-medium bg-[#1E3A8A] text-white rounded hover:bg-[#172E6E] disabled:opacity-60 transition-colors whitespace-nowrap shrink-0"
+                className="inline-flex items-center gap-1.5 px-3.5 py-2 min-h-[38px] text-xs font-medium bg-[#003B71] text-white rounded hover:bg-[#002A52] disabled:opacity-60 transition-colors whitespace-nowrap shrink-0"
               >
                 <LogIn className="w-3.5 h-3.5" aria-hidden="true" />
                 <span>Sign In</span>
@@ -785,21 +777,21 @@ export default function App() {
         {mobileMenuOpen && (
           <nav
             aria-label="Mobile navigation"
-            className="lg:hidden bg-[#FBF9F5] dark:bg-stone-950 border-b border-stone-200 dark:border-stone-800 px-4 py-4 space-y-2 shadow-lg"
+            className="lg:hidden bg-[#FBF6EC] dark:bg-[#16110E] border-b border-[#E5D7BC] dark:border-[#3A2E24] px-4 py-4 space-y-2 shadow-lg"
           >
             {/* Mobile Simple / Scholarly Toggle */}
-            <div className="sm:hidden pb-2 border-b border-stone-200 dark:border-stone-800 flex items-center justify-between gap-3">
-              <span className="text-xs font-medium text-stone-500 dark:text-stone-400">
+            <div className="sm:hidden pb-2 border-b border-[#E5D7BC] dark:border-[#3A2E24] flex items-center justify-between gap-3">
+              <span className="text-xs font-medium text-stone-600 dark:text-stone-400">
                 Reading Version
               </span>
-              <div className="inline-flex items-center p-0.5 bg-stone-200/80 dark:bg-stone-800 rounded">
+              <div className="inline-flex items-center p-0.5 bg-[#EFE4CE] dark:bg-[#261D17] rounded">
                 <button
                   type="button"
                   onClick={() => handleChangeViewMode('simple')}
                   className={`px-3 py-1.5 text-xs font-medium rounded-xs ${
                     viewMode === 'simple'
-                      ? 'bg-white dark:bg-stone-950 text-stone-950 dark:text-stone-50'
-                      : 'text-stone-600 dark:text-stone-400'
+                      ? 'bg-white dark:bg-[#16110E] text-[#6B0F0F] dark:text-[#F4E3C1]'
+                      : 'text-stone-700 dark:text-stone-400'
                   }`}
                 >
                   Simple
@@ -809,8 +801,8 @@ export default function App() {
                   onClick={() => handleChangeViewMode('scholarly')}
                   className={`px-3 py-1.5 text-xs font-medium rounded-xs ${
                     viewMode === 'scholarly'
-                      ? 'bg-[#1E3A8A] text-white'
-                      : 'text-stone-600 dark:text-stone-400'
+                      ? 'bg-[#6B0F0F] text-[#FFFDF8]'
+                      : 'text-stone-700 dark:text-stone-400'
                   }`}
                 >
                   Scholarly
@@ -973,14 +965,14 @@ export default function App() {
             </div>
 
             {/* Faceted Filter Bar */}
-            <div className="p-4 sm:p-5 bg-[#F4F0E8] dark:bg-stone-900 border border-stone-200 dark:border-stone-800 space-y-4">
+            <div className="p-4 sm:p-5 bg-[#F3EBD8] dark:bg-[#1E1713] border border-[#E5D7BC] dark:border-[#3A2E24] space-y-4">
               <div className="grid grid-cols-1 md:grid-cols-12 gap-3">
                 <div className="md:col-span-5 relative">
                   <label htmlFor="catalog-search" className="sr-only">
                     Filter catalog volumes
                   </label>
                   <Search
-                    className="w-4 h-4 text-stone-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"
+                    className="w-4 h-4 text-[#B87A1E] dark:text-[#E5A94B] absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"
                     aria-hidden="true"
                   />
                   <input
@@ -989,7 +981,7 @@ export default function App() {
                     value={query}
                     onChange={(e) => setQuery(e.target.value)}
                     placeholder="Filter by title, Devanāgarī, IAST, author…"
-                    className="w-full min-h-[44px] pl-10 pr-4 py-2 text-sm bg-white dark:bg-stone-950 border border-stone-300 dark:border-stone-700 rounded text-stone-900 dark:text-stone-100 placeholder:text-stone-400"
+                    className="w-full min-h-[44px] pl-10 pr-4 py-2 text-sm bg-white dark:bg-[#16110E] border border-[#DFCFAF] dark:border-[#3A2E24] rounded text-[#241914] dark:text-stone-100 placeholder:text-stone-400"
                   />
                 </div>
 
@@ -998,7 +990,7 @@ export default function App() {
                     aria-label="Filter by historical period"
                     value={activeEra}
                     onChange={(e) => setActiveEra(e.target.value)}
-                    className="w-full min-h-[44px] px-3 py-2 text-sm bg-white dark:bg-stone-950 border border-stone-300 dark:border-stone-700 rounded text-stone-900 dark:text-stone-100"
+                    className="w-full min-h-[44px] px-3 py-2 text-sm bg-white dark:bg-[#16110E] border border-[#DFCFAF] dark:border-[#3A2E24] rounded text-[#241914] dark:text-stone-100"
                   >
                     <option value="all">All Historical Periods</option>
                     {availableEras.map((era) => (
@@ -1014,7 +1006,7 @@ export default function App() {
                     aria-label="Filter by manuscript script"
                     value={activeScript}
                     onChange={(e) => setActiveScript(e.target.value)}
-                    className="w-full min-h-[44px] px-3 py-2 text-sm bg-white dark:bg-stone-950 border border-stone-300 dark:border-stone-700 rounded text-stone-900 dark:text-stone-100"
+                    className="w-full min-h-[44px] px-3 py-2 text-sm bg-white dark:bg-[#16110E] border border-[#DFCFAF] dark:border-[#3A2E24] rounded text-[#241914] dark:text-stone-100"
                   >
                     <option value="all">All Scripts</option>
                     {availableScripts.map((script) => (
@@ -1032,7 +1024,7 @@ export default function App() {
                     onChange={(e) =>
                       setSortBy(e.target.value as 'chronological' | 'title' | 'accession')
                     }
-                    className="w-full min-h-[44px] px-3 py-2 text-sm bg-white dark:bg-stone-950 border border-stone-300 dark:border-stone-700 rounded text-stone-900 dark:text-stone-100"
+                    className="w-full min-h-[44px] px-3 py-2 text-sm bg-white dark:bg-[#16110E] border border-[#DFCFAF] dark:border-[#3A2E24] rounded text-[#241914] dark:text-stone-100"
                   >
                     <option value="chronological">Chronological</option>
                     <option value="title">Title (A–Z)</option>
@@ -1054,8 +1046,8 @@ export default function App() {
                     onClick={() => setActiveDiscipline('all')}
                     className={`px-3 py-1.5 min-h-[38px] text-xs font-medium rounded transition-colors whitespace-nowrap shrink-0 ${
                       activeDiscipline === 'all'
-                        ? 'bg-[#1E3A8A] text-white'
-                        : 'bg-white dark:bg-stone-950 text-stone-700 dark:text-stone-300 border border-stone-200 dark:border-stone-800 hover:border-stone-400'
+                        ? 'bg-[#003B71] text-white'
+                        : 'bg-white dark:bg-[#16110E] text-stone-700 dark:text-stone-300 border border-[#E5D7BC] dark:border-[#3A2E24] hover:border-[#003B71]'
                     }`}
                   >
                     All ({IKS_CATALOG.length})
@@ -1071,8 +1063,8 @@ export default function App() {
                         onClick={() => setActiveDiscipline(disc.id)}
                         className={`px-3 py-1.5 min-h-[38px] text-xs font-medium rounded transition-colors whitespace-nowrap shrink-0 tabular-nums ${
                           activeDiscipline === disc.id
-                            ? 'bg-[#1E3A8A] text-white'
-                            : 'bg-white dark:bg-stone-950 text-stone-700 dark:text-stone-300 border border-stone-200 dark:border-stone-800 hover:border-stone-400'
+                            ? 'bg-[#003B71] text-white'
+                            : 'bg-white dark:bg-[#16110E] text-stone-700 dark:text-stone-300 border border-[#E5D7BC] dark:border-[#3A2E24] hover:border-[#003B71]'
                         }`}
                       >
                         {disc.label} ({count})
@@ -1082,20 +1074,6 @@ export default function App() {
                 </div>
 
                 <div className="flex items-center gap-3 shrink-0">
-                  <button
-                    type="button"
-                    aria-pressed={fullTextOnly}
-                    onClick={() => setFullTextOnly((prev) => !prev)}
-                    className={`inline-flex items-center gap-1.5 px-3 py-1.5 min-h-[38px] text-xs font-medium rounded border transition-colors whitespace-nowrap shrink-0 tabular-nums ${
-                      fullTextOnly
-                        ? 'bg-[#1E3A8A] border-[#1E3A8A] text-white'
-                        : 'bg-white dark:bg-stone-950 text-stone-700 dark:text-stone-300 border-stone-300 dark:border-stone-700 hover:border-[#1E3A8A]'
-                    }`}
-                  >
-                    <BookOpen className="w-3.5 h-3.5" aria-hidden="true" />
-                    <span>Full-Text Books ({fullTextCount})</span>
-                  </button>
-
                   {hasActiveFilters && (
                     <button
                       type="button"
@@ -1104,9 +1082,8 @@ export default function App() {
                         setActiveDiscipline('all');
                         setActiveEra('all');
                         setActiveScript('all');
-                        setFullTextOnly(false);
                       }}
-                      className="text-xs font-medium text-[#1E3A8A] dark:text-blue-400 hover:underline whitespace-nowrap shrink-0"
+                      className="text-xs font-medium text-[#003B71] dark:text-[#7EB3E6] hover:underline whitespace-nowrap shrink-0"
                     >
                       Reset
                     </button>
@@ -1116,8 +1093,8 @@ export default function App() {
             </div>
 
             {filteredRecords.length === 0 ? (
-              <div className="py-16 px-6 text-center border border-stone-200 dark:border-stone-800 bg-white dark:bg-stone-900 space-y-3">
-                <p className="text-lg font-serif font-semibold text-stone-900 dark:text-stone-100">
+              <div className="py-16 px-6 text-center border border-[#E5D7BC] dark:border-[#3A2E24] bg-white dark:bg-[#1E1713] space-y-3">
+                <p className="text-lg font-serif font-semibold text-[#241914] dark:text-stone-100">
                   No volumes match your current filters.
                 </p>
                 <button
@@ -1127,9 +1104,8 @@ export default function App() {
                     setActiveDiscipline('all');
                     setActiveEra('all');
                     setActiveScript('all');
-                    setFullTextOnly(false);
                   }}
-                  className="px-4 py-2 min-h-[44px] text-xs font-medium bg-[#1E3A8A] text-white rounded hover:bg-[#172E6E]"
+                  className="px-4 py-2 min-h-[44px] text-xs font-medium bg-[#003B71] text-white rounded hover:bg-[#002A52]"
                 >
                   Show All {IKS_CATALOG.length} Volumes
                 </button>
@@ -1141,7 +1117,7 @@ export default function App() {
                   return (
                     <article
                       key={record.id}
-                      className="group flex flex-col bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 transition-colors hover:border-stone-400 dark:hover:border-stone-600"
+                      className="group flex flex-col bg-white dark:bg-[#1E1713] border border-[#E5D7BC] dark:border-[#3A2E24] transition-colors hover:border-[#003B71] dark:hover:border-[#7EB3E6]"
                     >
                       <span
                         className="Z3988 sr-only"
@@ -1154,7 +1130,7 @@ export default function App() {
                       <button
                         type="button"
                         onClick={() => navigateToRecord(record.id)}
-                        className="block w-full aspect-[16/10] overflow-hidden border-b border-stone-200 dark:border-stone-800 text-left focus-visible:outline-none"
+                        className="block w-full aspect-[16/10] overflow-hidden border-b border-[#E5D7BC] dark:border-[#3A2E24] text-left focus-visible:outline-none"
                       >
                         <ArchivalImage
                           src={record.imageUrl}
@@ -1179,21 +1155,13 @@ export default function App() {
                             <span>{record.disciplineLabel}</span>
                             <span aria-hidden="true">·</span>
                             <span className="tabular-nums">{record.dateLabel}</span>
-                            {record.fullTextBook && (
-                              <>
-                                <span aria-hidden="true">·</span>
-                                <span className="font-medium text-[#1E3A8A] dark:text-blue-400">
-                                  Full-Text Book
-                                </span>
-                              </>
-                            )}
                           </div>
 
-                          <h2 className="text-2xl font-serif font-semibold text-stone-950 dark:text-stone-50 leading-snug">
+                          <h2 className="text-2xl font-serif font-semibold text-[#241914] dark:text-stone-50 leading-snug">
                             <button
                               type="button"
                               onClick={() => navigateToRecord(record.id)}
-                              className="text-left hover:text-[#1E3A8A] dark:hover:text-blue-400 transition-colors"
+                              className="text-left hover:text-[#003B71] dark:hover:text-[#7EB3E6] transition-colors"
                             >
                               {record.titleIast}
                             </button>
@@ -1229,7 +1197,7 @@ export default function App() {
                           )}
                         </div>
 
-                        <div className="pt-4 border-t border-stone-200 dark:border-stone-800 flex flex-wrap items-center justify-between gap-2">
+                        <div className="pt-4 border-t border-[#EFE4CE] dark:border-[#3A2E24] flex flex-wrap items-center justify-between gap-2">
                           <div className="flex items-center gap-2">
                             <button
                               type="button"
@@ -1242,8 +1210,8 @@ export default function App() {
                               }
                               className={`p-2 min-w-[40px] min-h-[40px] inline-flex items-center justify-center rounded border transition-colors ${
                                 isSaved
-                                  ? 'border-[#1E3A8A] bg-[#1E3A8A] text-white'
-                                  : 'border-stone-200 dark:border-stone-700 text-stone-600 dark:text-stone-400 hover:border-stone-500'
+                                  ? 'border-[#003B71] bg-[#003B71] text-white'
+                                  : 'border-[#DFCFAF] dark:border-[#3A2E24] text-stone-600 dark:text-stone-400 hover:border-[#003B71]'
                               }`}
                             >
                               {isSaved ? (
@@ -1259,8 +1227,8 @@ export default function App() {
                               aria-label={`Copy citation link for ${record.titleIast}`}
                               className={`inline-flex items-center gap-1.5 px-3 py-2 min-h-[40px] text-xs font-medium rounded border transition-colors whitespace-nowrap shrink-0 ${
                                 copiedCitationId === record.id
-                                  ? 'border-[#1E3A8A] bg-[#1E3A8A]/10 text-[#1E3A8A] dark:border-blue-400 dark:bg-blue-950/60 dark:text-blue-300'
-                                  : 'border-stone-200 dark:border-stone-700 text-stone-700 dark:text-stone-300 hover:border-[#1E3A8A] hover:text-[#1E3A8A] dark:hover:border-blue-400 dark:hover:text-blue-300'
+                                  ? 'border-[#003B71] bg-[#003B71]/10 text-[#003B71] dark:border-[#7EB3E6] dark:bg-[#7EB3E6]/15 dark:text-[#7EB3E6]'
+                                  : 'border-[#DFCFAF] dark:border-[#3A2E24] text-stone-700 dark:text-stone-300 hover:border-[#003B71] hover:text-[#003B71] dark:hover:border-[#7EB3E6] dark:hover:text-[#7EB3E6]'
                               }`}
                             >
                               {copiedCitationId === record.id ? (
@@ -1279,9 +1247,9 @@ export default function App() {
                           <button
                             type="button"
                             onClick={() => navigateToRecord(record.id)}
-                            className="inline-flex items-center gap-1.5 px-3 py-2 min-h-[40px] text-xs font-medium text-[#1E3A8A] dark:text-blue-400 hover:underline whitespace-nowrap shrink-0"
+                            className="inline-flex items-center gap-1.5 px-3 py-2 min-h-[40px] text-xs font-medium text-[#003B71] dark:text-[#7EB3E6] hover:underline whitespace-nowrap shrink-0"
                           >
-                            <span>{record.fullTextBook ? 'Read Full Book' : 'Open Treatise'}</span>
+                            <span>Open Treatise</span>
                             <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
                           </button>
                         </div>
@@ -1291,10 +1259,10 @@ export default function App() {
                 })}
               </div>
             ) : (
-              <div className="bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 overflow-x-auto">
+              <div className="bg-white dark:bg-[#1E1713] border border-[#E5D7BC] dark:border-[#3A2E24] overflow-x-auto">
                 <table className="w-full text-left border-collapse text-sm">
                   <thead>
-                    <tr className="border-b border-stone-200 dark:border-stone-800 bg-[#F4F0E8] dark:bg-stone-950 text-xs uppercase tracking-wider text-stone-600 dark:text-stone-400">
+                    <tr className="border-b border-[#E5D7BC] dark:border-[#3A2E24] bg-[#F3EBD8] dark:bg-[#16110E] text-xs uppercase tracking-wider text-stone-600 dark:text-stone-400">
                       {viewMode === 'scholarly' && (
                         <th className="py-3 px-4 font-medium whitespace-nowrap">Accession</th>
                       )}
@@ -1307,13 +1275,13 @@ export default function App() {
                       </th>
                     </tr>
                   </thead>
-                  <tbody className="divide-y divide-stone-200 dark:divide-stone-800">
+                  <tbody className="divide-y divide-[#EFE4CE] dark:divide-[#3A2E24]">
                     {filteredRecords.map((record) => {
                       const isSaved = savedIds.includes(record.id);
                       return (
                         <tr
                           key={record.id}
-                          className="hover:bg-stone-50/70 dark:hover:bg-stone-800/40 transition-colors"
+                          className="hover:bg-[#FBF6EC]/70 dark:hover:bg-[#261D17]/50 transition-colors"
                         >
                           {viewMode === 'scholarly' && (
                             <td className="py-3.5 px-4 font-mono text-xs text-stone-500 dark:text-stone-400 whitespace-nowrap tabular-nums">
@@ -1331,7 +1299,7 @@ export default function App() {
                             <button
                               type="button"
                               onClick={() => navigateToRecord(record.id)}
-                              className="text-left font-serif font-semibold text-base text-stone-950 dark:text-stone-100 hover:text-[#1E3A8A] dark:hover:text-blue-400"
+                              className="text-left font-serif font-semibold text-base text-[#241914] dark:text-stone-100 hover:text-[#003B71] dark:hover:text-[#7EB3E6]"
                             >
                               {record.titleIast}
                             </button>
@@ -1358,10 +1326,10 @@ export default function App() {
                               <button
                                 type="button"
                                 onClick={() => copyCitationLink(record)}
-                                className="inline-flex items-center gap-1 text-xs text-stone-600 dark:text-stone-400 hover:text-[#1E3A8A] dark:hover:text-blue-400"
+                                className="inline-flex items-center gap-1 text-xs text-stone-600 dark:text-stone-400 hover:text-[#003B71] dark:hover:text-[#7EB3E6]"
                               >
                                 {copiedCitationId === record.id ? (
-                                  <Check className="w-3.5 h-3.5 text-[#1E3A8A] dark:text-blue-400" />
+                                  <Check className="w-3.5 h-3.5 text-[#003B71] dark:text-[#7EB3E6]" />
                                 ) : (
                                   <Link2 className="w-3.5 h-3.5" />
                                 )}
@@ -1374,16 +1342,16 @@ export default function App() {
                               <button
                                 type="button"
                                 onClick={() => toggleSaved(record.id)}
-                                className="text-xs text-stone-600 dark:text-stone-400 hover:text-[#1E3A8A] dark:hover:text-blue-400"
+                                className="text-xs text-stone-600 dark:text-stone-400 hover:text-[#003B71] dark:hover:text-[#7EB3E6]"
                               >
                                 {isSaved ? 'Saved' : 'Save'}
                               </button>
                               <button
                                 type="button"
                                 onClick={() => navigateToRecord(record.id)}
-                                className="text-xs font-medium text-[#1E3A8A] dark:text-blue-400 hover:underline"
+                                className="text-xs font-medium text-[#003B71] dark:text-[#7EB3E6] hover:underline"
                               >
-                                {record.fullTextBook ? 'Read Book' : 'Open'}
+                                Open
                               </button>
                             </div>
                           </td>
@@ -1406,16 +1374,18 @@ export default function App() {
           <section className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 sm:pt-16 pb-16 sm:pb-24 space-y-12 sm:space-y-14">
             {/* 1. Sacred Upaniṣadic Invocation */}
             <div className="text-center max-w-3xl mx-auto space-y-3.5">
-              <p className="text-[11px] uppercase tracking-[0.22em] text-stone-500 dark:text-stone-400">
+              <p className="text-[11px] uppercase tracking-[0.22em] text-[#1D4A2E] dark:text-[#E5A94B]">
                 Muṇḍaka Upaniṣad 1.1.4
               </p>
 
               <h1
                 lang="sa"
-                className="font-devanagari text-2xl sm:text-3xl lg:text-[2.15rem] font-medium leading-relaxed text-stone-950 dark:text-stone-50"
+                className="font-devanagari text-2xl sm:text-3xl lg:text-[2.15rem] font-medium leading-relaxed text-[#6B0F0F] dark:text-[#F4E3C1]"
               >
                 द्वे विद्ये वेदितव्ये इति ह स्म यद्ब्रह्मविदो वदन्ति परा चैवापरा च ॥
               </h1>
+
+              <div className="w-24 h-px mx-auto bg-[#1D4A2E]/60 dark:bg-[#E5A94B]/50" aria-hidden="true" />
 
               <p
                 lang="sa-Latn"
@@ -1424,7 +1394,7 @@ export default function App() {
                 dve vidye veditavye iti ha sma yad brahmavido vadanti — parā caivāparā ca
               </p>
 
-              <p className="text-xs sm:text-sm text-stone-500 dark:text-stone-400 max-w-xl mx-auto">
+              <p className="text-xs sm:text-sm text-stone-600 dark:text-stone-400 max-w-xl mx-auto">
                 Two branches of knowledge are to be known: the transcendent (<em>Parā</em>) and the empirical sciences (<em>Aparā</em>).
               </p>
             </div>
@@ -1436,7 +1406,7 @@ export default function App() {
                   Search across all books in any language
                 </label>
                 <Search
-                  className="w-5 h-5 text-stone-400 absolute left-4 top-1/2 -translate-y-1/2 pointer-events-none"
+                  className="w-5 h-5 text-[#003B71] dark:text-[#7EB3E6] absolute left-4 top-1/2 -translate-y-1/2 pointer-events-none"
                   aria-hidden="true"
                 />
                 <input
@@ -1445,14 +1415,14 @@ export default function App() {
                   value={homeQuery}
                   onChange={(e) => setHomeQuery(e.target.value)}
                   placeholder="Search all books in any language — English, संस्कृतम्, हिन्दी, বাংলা, தமிழ், IAST…"
-                  className="w-full min-h-[54px] pl-12 pr-24 py-3 text-sm sm:text-base bg-white dark:bg-stone-900 border border-stone-300 dark:border-stone-700 rounded shadow-xs text-stone-950 dark:text-stone-50 placeholder:text-stone-400 focus:border-[#1E3A8A] dark:focus:border-blue-400 focus:outline-none transition-colors"
+                  className="w-full min-h-[54px] pl-12 pr-24 py-3 text-sm sm:text-base bg-white dark:bg-[#1E1713] border border-[#DFCFAF] dark:border-[#3A2E24] rounded shadow-xs text-[#241914] dark:text-stone-50 placeholder:text-stone-400 focus:border-[#003B71] dark:focus:border-[#7EB3E6] focus:outline-none transition-colors"
                 />
                 {homeQuery ? (
                   <button
                     type="button"
                     onClick={() => setHomeQuery('')}
                     aria-label="Clear search"
-                    className="absolute right-3 top-1/2 -translate-y-1/2 p-2 text-stone-400 hover:text-stone-800 dark:hover:text-stone-200"
+                    className="absolute right-3 top-1/2 -translate-y-1/2 p-2 text-stone-400 hover:text-[#003B71] dark:hover:text-[#7EB3E6]"
                   >
                     <X className="w-4 h-4" />
                   </button>
@@ -1460,7 +1430,7 @@ export default function App() {
                   <button
                     type="button"
                     onClick={() => setUniversalSearchOpen(true)}
-                    className="hidden sm:inline-flex items-center gap-1.5 absolute right-2.5 top-1/2 -translate-y-1/2 px-2.5 py-1.5 text-[11px] font-medium text-stone-500 dark:text-stone-400 hover:text-[#1E3A8A] dark:hover:text-blue-400 border border-stone-200 dark:border-stone-700 rounded"
+                    className="hidden sm:inline-flex items-center gap-1.5 absolute right-2.5 top-1/2 -translate-y-1/2 px-2.5 py-1.5 text-[11px] font-medium text-[#003B71] dark:text-[#7EB3E6] hover:bg-[#003B71]/8 dark:hover:bg-[#7EB3E6]/10 border border-[#003B71]/25 dark:border-[#3A2E24] rounded transition-colors"
                   >
                     <Globe className="w-3.5 h-3.5" aria-hidden="true" />
                     <span>All Books</span>
@@ -1470,14 +1440,14 @@ export default function App() {
 
               {/* Subtle search order note + quick multilingual triggers */}
               {!homeQuery && (
-                <div className="flex flex-wrap items-center justify-center gap-x-3 gap-y-1.5 text-xs text-stone-500 dark:text-stone-400">
+                <div className="flex flex-wrap items-center justify-center gap-x-3 gap-y-1.5 text-xs text-stone-600 dark:text-stone-400">
                   <span>Word-by-word first, then context-wise · Try:</span>
                   {['ज्योतिष', 'Līlāvatī', 'zinc', 'रसायन', 'surgery', 'कृषि'].map((sample) => (
                     <button
                       key={sample}
                       type="button"
                       onClick={() => setHomeQuery(sample)}
-                      className="text-stone-700 dark:text-stone-300 hover:text-[#1E3A8A] dark:hover:text-blue-400 underline decoration-stone-300 dark:decoration-stone-700 underline-offset-4 transition-colors"
+                      className="text-[#003B71] dark:text-[#7EB3E6] hover:text-[#002A52] dark:hover:text-white underline decoration-[#003B71]/35 dark:decoration-[#7EB3E6]/40 underline-offset-4 transition-colors"
                     >
                       {sample}
                     </button>
@@ -1499,7 +1469,7 @@ export default function App() {
             {/* 3. Five Scientific Discipline Category Buttons → Visual Knowledge Tree */}
             <div className="space-y-5 pt-2">
               <div className="text-center">
-                <p className="text-xs uppercase tracking-[0.18em] text-stone-500 dark:text-stone-400">
+                <p className="text-xs uppercase tracking-[0.18em] text-[#1D4A2E] dark:text-[#E5A94B]">
                   Select a Branch to Open the Visual Knowledge Tree
                 </p>
               </div>
@@ -1512,13 +1482,13 @@ export default function App() {
                       key={disc.id}
                       type="button"
                       onClick={() => navigateToTree(disc.id)}
-                      className="group p-5 min-h-[144px] bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 hover:border-[#1E3A8A] dark:hover:border-blue-400 text-left flex flex-col justify-between transition-all hover:shadow-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1E3A8A]"
+                      className="group p-5 min-h-[144px] bg-white dark:bg-[#1E1713] border border-[#E5D7BC] dark:border-[#3A2E24] hover:border-[#003B71] dark:hover:border-[#7EB3E6] text-left flex flex-col justify-between transition-all hover:shadow-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#003B71]"
                     >
                       <div className="flex items-start justify-between gap-2">
-                        <span className="text-[#1E3A8A] dark:text-blue-400">
+                        <span className="text-[#003B71] group-hover:text-[#6B0F0F] dark:text-[#7EB3E6] dark:group-hover:text-[#E5A94B] transition-colors">
                           <DisciplineIcon id={disc.id} />
                         </span>
-                        <span className="text-[11px] font-mono text-stone-400 dark:text-stone-500 tabular-nums">
+                        <span className="text-[11px] font-mono text-stone-500 dark:text-stone-400 tabular-nums">
                           {count} {count === 1 ? 'vol' : 'vols'}
                         </span>
                       </div>
@@ -1526,11 +1496,11 @@ export default function App() {
                       <div className="space-y-1 pt-4">
                         <div
                           lang="sa"
-                          className="font-devanagari text-sm text-stone-500 dark:text-stone-400"
+                          className="font-devanagari text-sm text-[#1D4A2E] dark:text-[#D4BC8B]"
                         >
                           {disc.sanskrit}
                         </div>
-                        <div className="font-serif text-base font-semibold text-stone-950 dark:text-stone-50 group-hover:text-[#1E3A8A] dark:group-hover:text-blue-400 leading-snug transition-colors">
+                        <div className="font-serif text-base font-semibold text-[#241914] dark:text-stone-50 group-hover:text-[#003B71] dark:group-hover:text-[#7EB3E6] leading-snug transition-colors">
                           {disc.label}
                         </div>
                       </div>
@@ -1544,20 +1514,20 @@ export default function App() {
                 <button
                   type="button"
                   onClick={() => navigateToTree('all')}
-                  className="inline-flex items-center gap-1.5 hover:text-[#1E3A8A] dark:hover:text-blue-400 transition-colors"
+                  className="inline-flex items-center gap-1.5 hover:text-[#003B71] dark:hover:text-[#7EB3E6] transition-colors"
                 >
-                  <GitBranch className="w-3.5 h-3.5" aria-hidden="true" />
+                  <GitBranch className="w-3.5 h-3.5 text-[#003B71] dark:text-[#7EB3E6]" aria-hidden="true" />
                   <span>View Complete Knowledge Tree</span>
                 </button>
-                <span aria-hidden="true" className="text-stone-300 dark:text-stone-700">
+                <span aria-hidden="true" className="text-[#D4BC8B] dark:text-[#4D3D2E]">
                   ·
                 </span>
                 <button
                   type="button"
                   onClick={() => navigateToCatalog()}
-                  className="inline-flex items-center gap-1.5 hover:text-[#1E3A8A] dark:hover:text-blue-400 transition-colors tabular-nums"
+                  className="inline-flex items-center gap-1.5 hover:text-[#003B71] dark:hover:text-[#7EB3E6] transition-colors tabular-nums"
                 >
-                  <BookOpen className="w-3.5 h-3.5" aria-hidden="true" />
+                  <BookOpen className="w-3.5 h-3.5 text-[#003B71] dark:text-[#7EB3E6]" aria-hidden="true" />
                   <span>Browse All {IKS_CATALOG.length} Volumes</span>
                 </button>
               </div>
@@ -1567,7 +1537,7 @@ export default function App() {
       </main>
 
       {/* Quiet Institutional Footer (Standards & Machine-Readable Endpoints Hidden Until Requested) */}
-      <footer className="border-t border-stone-200 dark:border-stone-800 bg-[#F4F0E8] dark:bg-stone-950">
+      <footer className="border-t border-[#E5D7BC] dark:border-[#3A2E24] bg-[#F3EBD8] dark:bg-[#1E1713]">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-6 text-sm">
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-6">
             {/* Emblem & Name */}
@@ -1578,10 +1548,10 @@ export default function App() {
                 className="h-10 w-auto object-contain shrink-0"
               />
               <div>
-                <div className="font-serif text-lg font-bold text-stone-900 dark:text-stone-100 leading-tight">
+                <div className="font-serif text-lg font-bold text-[#6B0F0F] dark:text-[#F4E3C1] leading-tight">
                   Bhāratīya-Vijñāna-Kośa
                 </div>
-                <div className="text-[11px] uppercase tracking-wider text-stone-500 dark:text-stone-400">
+                <div className="text-[11px] uppercase tracking-wider text-[#1D4A2E] dark:text-[#D4BC8B]">
                   Indian Knowledge Systems · Open Archival Collection
                 </div>
               </div>
@@ -1592,7 +1562,7 @@ export default function App() {
               <button
                 type="button"
                 onClick={() => setA11yOpen(true)}
-                className="inline-flex items-center gap-1.5 text-stone-700 dark:text-stone-300 hover:text-[#1E3A8A] dark:hover:text-blue-400 hover:underline min-h-[36px]"
+                className="inline-flex items-center gap-1.5 text-stone-700 dark:text-stone-300 hover:text-[#003B71] dark:hover:text-[#7EB3E6] hover:underline min-h-[36px]"
               >
                 <SlidersHorizontal className="w-3.5 h-3.5" aria-hidden="true" />
                 <span>Accessibility &amp; Script</span>
@@ -1602,7 +1572,7 @@ export default function App() {
                 <button
                   type="button"
                   onClick={() => setBasketOpen(true)}
-                  className="text-stone-700 dark:text-stone-300 hover:text-[#1E3A8A] dark:hover:text-blue-400 hover:underline min-h-[36px] tabular-nums"
+                  className="text-stone-700 dark:text-stone-300 hover:text-[#003B71] dark:hover:text-[#7EB3E6] hover:underline min-h-[36px] tabular-nums"
                 >
                   Export Basket{savedIds.length > 0 ? ` (${savedIds.length})` : ''}
                 </button>
@@ -1612,7 +1582,7 @@ export default function App() {
                 type="button"
                 onClick={() => setEndpointsPanelOpen((v) => !v)}
                 aria-expanded={endpointsPanelOpen}
-                className="inline-flex items-center gap-1 text-stone-700 dark:text-stone-300 hover:text-[#1E3A8A] dark:hover:text-blue-400 hover:underline min-h-[36px]"
+                className="inline-flex items-center gap-1 text-stone-700 dark:text-stone-300 hover:text-[#003B71] dark:hover:text-[#7EB3E6] hover:underline min-h-[36px]"
               >
                 <span>Repository Standards &amp; Endpoints</span>
                 {endpointsPanelOpen ? (
@@ -1626,17 +1596,17 @@ export default function App() {
 
           {/* Optional Expandable Standards & Machine-Readable Endpoints Drawer (Hidden by Default) */}
           {endpointsPanelOpen && (
-            <div className="p-5 bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 space-y-5">
+            <div className="p-5 bg-white dark:bg-[#16110E] border border-[#E5D7BC] dark:border-[#3A2E24] space-y-5">
               <div className="grid grid-cols-2 lg:grid-cols-4 gap-5 text-xs">
                 <div>
                   <div className="uppercase tracking-wider text-stone-500 dark:text-stone-400">
                     Indexed Corpus
                   </div>
-                  <div className="mt-1 font-serif text-base font-semibold text-stone-900 dark:text-stone-100 tabular-nums">
+                  <div className="mt-1 font-serif text-base font-semibold text-[#241914] dark:text-stone-100 tabular-nums">
                     {IKS_CATALOG.length} Archival Volumes
                   </div>
                   <div className="text-stone-500 dark:text-stone-400 tabular-nums">
-                    800 BCE – 1956 CE · {fullTextCount} Full-Text Books
+                    800 BCE – 1956 CE · Parallel Critical Apparatus
                   </div>
                 </div>
 
@@ -1644,7 +1614,7 @@ export default function App() {
                   <div className="uppercase tracking-wider text-stone-500 dark:text-stone-400">
                     Metadata Schemas
                   </div>
-                  <div className="mt-1 font-serif text-base font-semibold text-stone-900 dark:text-stone-100">
+                  <div className="mt-1 font-serif text-base font-semibold text-[#241914] dark:text-stone-100">
                     7 Open Formats
                   </div>
                   <div className="text-stone-500 dark:text-stone-400">
@@ -1656,7 +1626,7 @@ export default function App() {
                   <div className="uppercase tracking-wider text-stone-500 dark:text-stone-400">
                     Harvest Protocols
                   </div>
-                  <div className="mt-1 font-serif text-base font-semibold text-stone-900 dark:text-stone-100">
+                  <div className="mt-1 font-serif text-base font-semibold text-[#241914] dark:text-stone-100">
                     OAI-PMH 2.0 &amp; IIIF 3.0
                   </div>
                   <div className="text-stone-500 dark:text-stone-400">
@@ -1671,7 +1641,7 @@ export default function App() {
                   <button
                     type="button"
                     onClick={navigateToStandards}
-                    className="mt-1 inline-flex items-center gap-1 font-serif text-base font-semibold text-[#1E3A8A] dark:text-blue-400 hover:underline text-left"
+                    className="mt-1 inline-flex items-center gap-1 font-serif text-base font-semibold text-[#003B71] dark:text-[#7EB3E6] hover:underline text-left"
                   >
                     <span>Open Standards Inspector</span>
                     <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
@@ -1682,7 +1652,7 @@ export default function App() {
                 </div>
               </div>
 
-              <div className="pt-4 border-t border-stone-200 dark:border-stone-800 flex flex-wrap items-center gap-x-6 gap-y-2 text-xs font-mono">
+              <div className="pt-4 border-t border-[#EFE4CE] dark:border-[#3A2E24] flex flex-wrap items-center gap-x-6 gap-y-2 text-xs font-mono">
                 <span className="font-sans uppercase tracking-wider text-[11px] text-stone-500 dark:text-stone-400">
                   Machine-Readable Endpoints:
                 </span>
@@ -1690,7 +1660,7 @@ export default function App() {
                   href="/api/oai?verb=Identify"
                   target="_blank"
                   rel="noreferrer"
-                  className="text-stone-700 dark:text-stone-300 hover:text-[#1E3A8A] dark:hover:text-blue-400 hover:underline"
+                  className="text-stone-700 dark:text-stone-300 hover:text-[#003B71] dark:hover:text-[#7EB3E6] hover:underline"
                 >
                   /api/oai?verb=Identify
                 </a>
@@ -1698,13 +1668,13 @@ export default function App() {
                   href="/api/iiif/collection.json"
                   target="_blank"
                   rel="noreferrer"
-                  className="text-stone-700 dark:text-stone-300 hover:text-[#1E3A8A] dark:hover:text-blue-400 hover:underline"
+                  className="text-stone-700 dark:text-stone-300 hover:text-[#003B71] dark:hover:text-[#7EB3E6] hover:underline"
                 >
                   /api/iiif/collection.json
                 </a>
                 <a
                   href="/api/catalog/export/bibtex?download=1"
-                  className="text-stone-700 dark:text-stone-300 hover:text-[#1E3A8A] dark:hover:text-blue-400 hover:underline"
+                  className="text-stone-700 dark:text-stone-300 hover:text-[#003B71] dark:hover:text-[#7EB3E6] hover:underline"
                 >
                   /api/catalog/export/bibtex
                 </a>
@@ -1713,16 +1683,16 @@ export default function App() {
           )}
 
           {/* Curatorial & Engineering Attribution */}
-          <div className="pt-5 border-t border-stone-200 dark:border-stone-800 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+          <div className="pt-5 border-t border-[#1D4A2E]/30 dark:border-[#3A2E24] flex flex-col sm:flex-row sm:items-end justify-between gap-4">
             <div className="space-y-1 max-w-3xl">
-              <p className="text-xs font-medium text-stone-800 dark:text-stone-200">
+              <p className="text-xs font-medium text-[#6B0F0F] dark:text-[#F4E3C1]">
                 Designed and made by Buddhodev Ghosh
               </p>
-              <p className="text-xs leading-relaxed text-stone-600 dark:text-stone-400">
-                Doctoral Candidate, Sustainable Technologies Lab, Centre for Rural Development and Technology (CRDT), IIT Indore · Former Project Associate, TKDL Unit, Council of Scientific and Industrial Research (CSIR), New Delhi · Alumnus of IIT Bombay and Ramakrishna Mission Vivekananda University (RKMVERI), Belur Math.
+              <p className="text-xs leading-relaxed text-[#1D4A2E] dark:text-stone-300">
+                Former PA-I, TKDL Unit, CSIR, New Delhi · Alumnus of IIT Bombay and RKMVERI, Belur Math.
               </p>
             </div>
-            <p className="text-[11px] text-stone-500 dark:text-stone-400 shrink-0">
+            <p className="text-[11px] text-stone-600 dark:text-stone-400 shrink-0">
               {REPOSITORY_INFO.rightsStatement}
             </p>
           </div>

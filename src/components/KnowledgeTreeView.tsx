@@ -4,7 +4,6 @@ import {
   ArrowRight,
   Bookmark,
   BookmarkCheck,
-  BookOpen,
   Check,
   GitBranch,
   Link2,
@@ -120,11 +119,11 @@ export const KnowledgeTreeView: React.FC<KnowledgeTreeViewProps> = ({
       aria-labelledby="knowledge-tree-heading"
     >
       {/* Top Return & Mode Bar */}
-      <div className="flex flex-wrap items-center justify-between gap-4 pb-5 border-b border-stone-200 dark:border-stone-800">
+      <div className="flex flex-wrap items-center justify-between gap-4 pb-5 border-b border-[#E5D7BC] dark:border-[#3A2E24]">
         <button
           type="button"
           onClick={onBackHome}
-          className="inline-flex items-center gap-2 min-h-[44px] px-2 -ml-2 text-sm font-medium text-stone-700 dark:text-stone-300 hover:text-[#1E3A8A] dark:hover:text-blue-400 transition-colors"
+          className="inline-flex items-center gap-2 min-h-[44px] px-2 -ml-2 text-sm font-medium text-stone-700 dark:text-stone-300 hover:text-[#003B71] dark:hover:text-[#7EB3E6] transition-colors"
         >
           <ArrowLeft className="w-4 h-4" aria-hidden="true" />
           <span>Return to Home</span>
@@ -133,7 +132,7 @@ export const KnowledgeTreeView: React.FC<KnowledgeTreeViewProps> = ({
         <button
           type="button"
           onClick={onOpenFullCatalog}
-          className="inline-flex items-center gap-1.5 text-xs font-medium text-stone-600 dark:text-stone-400 hover:text-[#1E3A8A] dark:hover:text-blue-400 underline underline-offset-4"
+          className="inline-flex items-center gap-1.5 text-xs font-medium text-[#003B71] dark:text-[#7EB3E6] hover:underline underline-offset-4"
         >
           <span>View Complete Tabular Catalog</span>
           <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
@@ -142,14 +141,14 @@ export const KnowledgeTreeView: React.FC<KnowledgeTreeViewProps> = ({
 
       {/* Visual Knowledge Tree Canopy: Aparā Vidyā Root → 5 Branches */}
       <div className="text-center space-y-3">
-        <div className="inline-flex items-center gap-2 text-xs uppercase tracking-[0.18em] text-stone-500 dark:text-stone-400">
-          <GitBranch className="w-3.5 h-3.5 text-[#1E3A8A] dark:text-blue-400" aria-hidden="true" />
+        <div className="inline-flex items-center gap-2 text-xs uppercase tracking-[0.18em] text-[#1D4A2E] dark:text-[#E5A94B]">
+          <GitBranch className="w-3.5 h-3.5 text-[#6B0F0F] dark:text-[#E5A94B]" aria-hidden="true" />
           <span>Vidyā-Vṛkṣa · Visual Knowledge Tree</span>
         </div>
 
         <h1
           id="knowledge-tree-heading"
-          className="text-3xl sm:text-4xl font-serif font-semibold text-stone-950 dark:text-stone-50"
+          className="text-3xl sm:text-4xl font-serif font-semibold text-[#6B0F0F] dark:text-[#F4E3C1]"
         >
           {activeDisciplineMeta ? activeDisciplineMeta.label : 'Aparā Vidyā — Five Scientific Traditions'}
         </h1>
@@ -181,8 +180,8 @@ export const KnowledgeTreeView: React.FC<KnowledgeTreeViewProps> = ({
             aria-pressed={selectedDiscipline === 'all'}
             className={`px-5 py-2.5 min-h-[44px] border text-center transition-colors ${
               selectedDiscipline === 'all'
-                ? 'bg-[#1E3A8A] border-[#1E3A8A] text-white'
-                : 'bg-white dark:bg-stone-900 border-stone-300 dark:border-stone-700 text-stone-900 dark:text-stone-100 hover:border-[#1E3A8A]'
+                ? 'bg-[#003B71] border-[#003B71] text-white'
+                : 'bg-white dark:bg-[#1E1713] border-[#DFCFAF] dark:border-[#3A2E24] text-[#241914] dark:text-stone-100 hover:border-[#003B71] dark:hover:border-[#7EB3E6]'
             }`}
           >
             <div className="text-xs font-serif font-semibold tracking-wide">
@@ -201,7 +200,7 @@ export const KnowledgeTreeView: React.FC<KnowledgeTreeViewProps> = ({
               y2="28"
               stroke="currentColor"
               strokeWidth="1.5"
-              className="text-stone-300 dark:text-stone-700"
+              className="text-[#D4BC8B] dark:text-[#4D3D2E]"
             />
             <line
               x1="100"
@@ -210,7 +209,7 @@ export const KnowledgeTreeView: React.FC<KnowledgeTreeViewProps> = ({
               y2="28"
               stroke="currentColor"
               strokeWidth="1.5"
-              className="text-stone-300 dark:text-stone-700"
+              className="text-[#D4BC8B] dark:text-[#4D3D2E]"
             />
             {[100, 300, 500, 700, 900].map((x, idx) => {
               const disc = DISCIPLINES[idx];
@@ -226,8 +225,8 @@ export const KnowledgeTreeView: React.FC<KnowledgeTreeViewProps> = ({
                     strokeWidth={isSelected ? '2.5' : '1.5'}
                     className={
                       isSelected
-                        ? 'text-[#1E3A8A] dark:text-blue-400'
-                        : 'text-stone-300 dark:text-stone-700'
+                        ? 'text-[#003B71] dark:text-[#7EB3E6]'
+                        : 'text-[#D4BC8B] dark:text-[#4D3D2E]'
                     }
                   />
                   <circle
@@ -237,8 +236,8 @@ export const KnowledgeTreeView: React.FC<KnowledgeTreeViewProps> = ({
                     fill="currentColor"
                     className={
                       isSelected
-                        ? 'text-[#1E3A8A] dark:text-blue-400'
-                        : 'text-stone-400 dark:text-stone-600'
+                        ? 'text-[#003B71] dark:text-[#7EB3E6]'
+                        : 'text-[#B87A1E] dark:text-[#6E563B]'
                     }
                   />
                 </g>
@@ -265,22 +264,22 @@ export const KnowledgeTreeView: React.FC<KnowledgeTreeViewProps> = ({
                 onClick={() => onSelectDiscipline(disc.id)}
                 className={`p-3 min-h-[68px] text-left border transition-all flex flex-col justify-between ${
                   isSelected
-                    ? 'bg-[#1E3A8A] border-[#1E3A8A] text-white shadow-sm'
-                    : 'bg-white dark:bg-stone-900 border-stone-200 dark:border-stone-800 text-stone-900 dark:text-stone-100 hover:border-[#1E3A8A] dark:hover:border-blue-400'
+                    ? 'bg-[#003B71] border-[#003B71] text-white shadow-sm'
+                    : 'bg-white dark:bg-[#1E1713] border-[#E5D7BC] dark:border-[#3A2E24] text-[#241914] dark:text-stone-100 hover:border-[#003B71] dark:hover:border-[#7EB3E6]'
                 }`}
               >
                 <div className="flex items-start justify-between gap-2">
                   <span
                     lang="sa"
                     className={`font-devanagari text-xs leading-snug ${
-                      isSelected ? 'text-blue-100' : 'text-stone-500 dark:text-stone-400'
+                      isSelected ? 'text-[#DCEBF9]' : 'text-[#1D4A2E] dark:text-stone-400'
                     }`}
                   >
                     {disc.sanskrit}
                   </span>
                   <span
                     className={`text-[11px] font-mono tabular-nums shrink-0 ${
-                      isSelected ? 'text-blue-100' : 'text-stone-400 dark:text-stone-500'
+                      isSelected ? 'text-[#F6DCA8]' : 'text-[#B87A1E] dark:text-[#E5A94B]'
                     }`}
                   >
                     {count}
@@ -296,7 +295,7 @@ export const KnowledgeTreeView: React.FC<KnowledgeTreeViewProps> = ({
 
         {/* Descending Trunk Stem from Selected Branch into Book Leaves */}
         <div className="flex justify-center" aria-hidden="true">
-          <div className="w-px h-8 bg-stone-300 dark:bg-stone-700" />
+          <div className="w-px h-8 bg-[#D4BC8B] dark:bg-[#4D3D2E]" />
         </div>
       </div>
 
@@ -304,7 +303,7 @@ export const KnowledgeTreeView: React.FC<KnowledgeTreeViewProps> = ({
       <div className="relative max-w-5xl mx-auto">
         {/* Vertical Spine Line on Desktop */}
         <div
-          className="hidden sm:block absolute left-5 top-0 bottom-6 w-px bg-stone-300 dark:bg-stone-700"
+          className="hidden sm:block absolute left-5 top-0 bottom-6 w-px bg-[#D4BC8B] dark:bg-[#4D3D2E]"
           aria-hidden="true"
         />
 
@@ -316,17 +315,17 @@ export const KnowledgeTreeView: React.FC<KnowledgeTreeViewProps> = ({
                 className="hidden sm:flex items-center absolute left-0 top-3.5 w-14"
                 aria-hidden="true"
               >
-                <div className="ml-[15px] w-3 h-3 rounded-full border-2 border-[#1E3A8A] dark:border-blue-400 bg-[#FBF9F5] dark:bg-stone-950 shrink-0" />
-                <div className="flex-1 h-px bg-stone-300 dark:bg-stone-700" />
+                <div className="ml-[15px] w-3 h-3 rounded-full border-2 border-[#003B71] dark:border-[#7EB3E6] bg-[#FBF6EC] dark:bg-[#16110E] shrink-0" />
+                <div className="flex-1 h-px bg-[#D4BC8B] dark:bg-[#4D3D2E]" />
               </div>
 
               {/* Branch Header */}
-              <div className="flex flex-wrap items-baseline justify-between gap-2 pb-4 border-b border-stone-200 dark:border-stone-800">
+              <div className="flex flex-wrap items-baseline justify-between gap-2 pb-4 border-b border-[#E5D7BC] dark:border-[#3A2E24]">
                 <div>
                   <div className="text-[11px] font-mono uppercase tracking-wider text-stone-500 dark:text-stone-400 tabular-nums">
                     Branch {String(branchIdx + 1).padStart(2, '0')} · {branch.branchSubtitle}
                   </div>
-                  <h2 className="mt-0.5 text-xl font-serif font-semibold text-stone-950 dark:text-stone-50 flex flex-wrap items-baseline gap-2.5">
+                  <h2 className="mt-0.5 text-xl font-serif font-semibold text-[#6B0F0F] dark:text-[#F4E3C1] flex flex-wrap items-baseline gap-2.5">
                     <span>{branch.branchTitle}</span>
                     {defaultShowDevanagari && (
                       <span
@@ -350,14 +349,14 @@ export const KnowledgeTreeView: React.FC<KnowledgeTreeViewProps> = ({
                   return (
                     <article
                       key={book.id}
-                      className="group relative bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 hover:border-[#1E3A8A] dark:hover:border-blue-400 transition-colors flex flex-col"
+                      className="group relative bg-white dark:bg-[#1E1713] border border-[#E5D7BC] dark:border-[#3A2E24] hover:border-[#003B71] dark:hover:border-[#7EB3E6] transition-colors flex flex-col"
                     >
                       <button
                         type="button"
                         onClick={() => onSelectBook(book.id)}
                         className="text-left flex-1 flex flex-col focus-visible:outline-none"
                       >
-                        <div className="w-full aspect-[16/9] overflow-hidden border-b border-stone-200 dark:border-stone-800 bg-stone-100 dark:bg-stone-950">
+                        <div className="w-full aspect-[16/9] overflow-hidden border-b border-[#E5D7BC] dark:border-[#3A2E24] bg-[#F3EBD8] dark:bg-[#16110E]">
                           <ArchivalImage
                             src={book.imageUrl}
                             alt={book.imageCaption}
@@ -378,18 +377,9 @@ export const KnowledgeTreeView: React.FC<KnowledgeTreeViewProps> = ({
                                 <span className="font-mono">{book.accessionNumber}</span>
                               </>
                             )}
-                            {book.fullTextBook && (
-                              <>
-                                <span aria-hidden="true">·</span>
-                                <span className="inline-flex items-center gap-1 font-medium text-[#1E3A8A] dark:text-blue-400">
-                                  <BookOpen className="w-3 h-3" aria-hidden="true" />
-                                  <span>Full-Text Book</span>
-                                </span>
-                              </>
-                            )}
                           </div>
 
-                          <h3 className="text-xl font-serif font-semibold text-stone-950 dark:text-stone-50 group-hover:text-[#1E3A8A] dark:group-hover:text-blue-400 transition-colors">
+                          <h3 className="text-xl font-serif font-semibold text-[#241914] dark:text-stone-50 group-hover:text-[#003B71] dark:group-hover:text-[#7EB3E6] transition-colors">
                             {book.titleIast}
                           </h3>
 
@@ -413,7 +403,7 @@ export const KnowledgeTreeView: React.FC<KnowledgeTreeViewProps> = ({
                       </button>
 
                       {/* Node Footer Actions */}
-                      <div className="px-4 sm:px-5 py-3 border-t border-stone-100 dark:border-stone-800 flex items-center justify-between gap-2 bg-[#FBF9F5]/60 dark:bg-stone-950/40">
+                      <div className="px-4 sm:px-5 py-3 border-t border-[#EFE4CE] dark:border-[#3A2E24] flex items-center justify-between gap-2 bg-[#FBF6EC]/70 dark:bg-[#16110E]/60">
                         {viewMode === 'scholarly' ? (
                           <div className="flex items-center gap-2">
                             <button
@@ -427,8 +417,8 @@ export const KnowledgeTreeView: React.FC<KnowledgeTreeViewProps> = ({
                               }
                               className={`p-1.5 min-w-[36px] min-h-[36px] inline-flex items-center justify-center rounded border transition-colors ${
                                 isSaved
-                                  ? 'border-[#1E3A8A] bg-[#1E3A8A] text-white'
-                                  : 'border-stone-200 dark:border-stone-700 text-stone-600 dark:text-stone-400 hover:border-stone-500'
+                                  ? 'border-[#003B71] bg-[#003B71] text-white'
+                                  : 'border-[#DFCFAF] dark:border-[#3A2E24] text-stone-600 dark:text-stone-400 hover:border-[#003B71]'
                               }`}
                             >
                               {isSaved ? (
@@ -441,10 +431,10 @@ export const KnowledgeTreeView: React.FC<KnowledgeTreeViewProps> = ({
                             <button
                               type="button"
                               onClick={() => onCopyCitationLink(book)}
-                              className="inline-flex items-center gap-1 px-2.5 py-1.5 min-h-[36px] text-xs font-medium border border-stone-200 dark:border-stone-700 rounded text-stone-700 dark:text-stone-300 hover:border-[#1E3A8A] hover:text-[#1E3A8A] dark:hover:text-blue-400 transition-colors"
+                              className="inline-flex items-center gap-1 px-2.5 py-1.5 min-h-[36px] text-xs font-medium border border-[#DFCFAF] dark:border-[#3A2E24] rounded text-stone-700 dark:text-stone-300 hover:border-[#003B71] hover:text-[#003B71] dark:hover:border-[#7EB3E6] dark:hover:text-[#7EB3E6] transition-colors"
                             >
                               {copiedCitationId === book.id ? (
-                                <Check className="w-3.5 h-3.5 text-[#1E3A8A] dark:text-blue-400" />
+                                <Check className="w-3.5 h-3.5 text-[#003B71] dark:text-[#7EB3E6]" />
                               ) : (
                                 <Link2 className="w-3.5 h-3.5" />
                               )}
@@ -455,17 +445,18 @@ export const KnowledgeTreeView: React.FC<KnowledgeTreeViewProps> = ({
                           </div>
                         ) : (
                           <span className="text-xs text-stone-500 dark:text-stone-400">
-                            {book.folios.length} annotated passages
-                            {book.fullTextBook ? ' · Full text' : ''}
+                            {book.fullTextBook
+                              ? 'Complete critical edition'
+                              : `${book.folios.length} annotated passages`}
                           </span>
                         )}
 
                         <button
                           type="button"
                           onClick={() => onSelectBook(book.id)}
-                          className="inline-flex items-center gap-1 text-xs font-medium text-[#1E3A8A] dark:text-blue-400 hover:underline min-h-[36px] whitespace-nowrap"
+                          className="inline-flex items-center gap-1 text-xs font-medium text-[#003B71] dark:text-[#7EB3E6] hover:underline min-h-[36px] whitespace-nowrap"
                         >
-                          <span>{book.fullTextBook ? 'Open Book' : 'Open Treatise'}</span>
+                          <span>Open Treatise</span>
                           <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
                         </button>
                       </div>

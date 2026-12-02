@@ -235,10 +235,10 @@ export const StandardsWorkbench: React.FC<StandardsWorkbenchProps> = ({ onAnnoun
         <h2 className="text-xl font-serif font-semibold text-stone-900 dark:text-stone-100">
           01. Supported Digital Repository &amp; Research Tools
         </h2>
-        <div className="border border-stone-200 dark:border-stone-800 bg-white dark:bg-stone-900 overflow-x-auto">
+        <div className="border border-[#E5D7BC] dark:border-[#3A2E24] bg-white dark:bg-[#1E1713] overflow-x-auto">
           <table className="w-full text-left border-collapse min-w-[680px]">
             <thead>
-              <tr className="border-b border-stone-200 dark:border-stone-800 bg-[#F4F0E8] dark:bg-stone-950 text-xs uppercase tracking-wider text-stone-600 dark:text-stone-400">
+              <tr className="border-b border-[#E5D7BC] dark:border-[#3A2E24] bg-[#F3EBD8] dark:bg-[#16110E] text-xs uppercase tracking-wider text-stone-600 dark:text-stone-400">
                 <th className="py-3.5 px-4 font-medium">Research / Repository Tool</th>
                 <th className="py-3.5 px-4 font-medium">Protocol &amp; Metadata Schema</th>
                 <th className="py-3.5 px-4 font-medium">Integration Mechanism</th>
@@ -266,7 +266,7 @@ export const StandardsWorkbench: React.FC<StandardsWorkbenchProps> = ({ onAnnoun
                       onClick={() =>
                         copyText(`${origin}${row.endpoint}`, row.tool, `${row.tool} endpoint URL`)
                       }
-                      className="inline-flex items-center gap-1.5 text-xs font-medium text-[#1E3A8A] dark:text-blue-400 hover:underline min-h-[36px]"
+                      className="inline-flex items-center gap-1.5 text-xs font-medium text-[#003B71] dark:text-[#7EB3E6] hover:underline min-h-[36px]"
                     >
                       {copiedId === row.tool ? (
                         <Check className="w-3.5 h-3.5" />
@@ -308,7 +308,7 @@ export const StandardsWorkbench: React.FC<StandardsWorkbenchProps> = ({ onAnnoun
               <select
                 value={verb}
                 onChange={(e) => setVerb(e.target.value as OaiVerb)}
-                className="w-full min-h-[44px] px-3 py-2 text-sm bg-[#FBF9F5] dark:bg-stone-950 border border-stone-300 dark:border-stone-700 rounded text-stone-900 dark:text-stone-100"
+                className="w-full min-h-[44px] px-3 py-2 text-sm bg-[#FBF6EC] dark:bg-[#16110E] border border-[#DFCFAF] dark:border-[#3A2E24] rounded text-stone-900 dark:text-stone-100"
               >
                 <option value="Identify">Identify</option>
                 <option value="ListMetadataFormats">ListMetadataFormats</option>
@@ -327,7 +327,7 @@ export const StandardsWorkbench: React.FC<StandardsWorkbenchProps> = ({ onAnnoun
                 <select
                   value={prefix}
                   onChange={(e) => setPrefix(e.target.value as 'oai_dc' | 'tei')}
-                  className="w-full min-h-[44px] px-3 py-2 text-sm bg-[#FBF9F5] dark:bg-stone-950 border border-stone-300 dark:border-stone-700 rounded text-stone-900 dark:text-stone-100"
+                  className="w-full min-h-[44px] px-3 py-2 text-sm bg-[#FBF6EC] dark:bg-[#16110E] border border-[#DFCFAF] dark:border-[#3A2E24] rounded text-stone-900 dark:text-stone-100"
                 >
                   <option value="oai_dc">oai_dc (Dublin Core)</option>
                   <option value="tei">tei (TEI P5 XML)</option>
@@ -343,7 +343,7 @@ export const StandardsWorkbench: React.FC<StandardsWorkbenchProps> = ({ onAnnoun
                 <select
                   value={selectedSet}
                   onChange={(e) => setSelectedSet(e.target.value)}
-                  className="w-full min-h-[44px] px-3 py-2 text-sm bg-[#FBF9F5] dark:bg-stone-950 border border-stone-300 dark:border-stone-700 rounded text-stone-900 dark:text-stone-100"
+                  className="w-full min-h-[44px] px-3 py-2 text-sm bg-[#FBF6EC] dark:bg-[#16110E] border border-[#DFCFAF] dark:border-[#3A2E24] rounded text-stone-900 dark:text-stone-100"
                 >
                   <option value="">All Repository Sets</option>
                   {DISCIPLINES.map((d) => (
@@ -363,7 +363,7 @@ export const StandardsWorkbench: React.FC<StandardsWorkbenchProps> = ({ onAnnoun
                 <select
                   value={selectedIdentifier}
                   onChange={(e) => setSelectedIdentifier(e.target.value)}
-                  className="w-full min-h-[44px] px-3 py-2 text-sm bg-[#FBF9F5] dark:bg-stone-950 border border-stone-300 dark:border-stone-700 rounded text-stone-900 dark:text-stone-100"
+                  className="w-full min-h-[44px] px-3 py-2 text-sm bg-[#FBF6EC] dark:bg-[#16110E] border border-[#DFCFAF] dark:border-[#3A2E24] rounded text-stone-900 dark:text-stone-100"
                 >
                   {IKS_CATALOG.map((item) => (
                     <option key={item.id} value={item.identifiers.oaiId}>
@@ -398,7 +398,7 @@ export const StandardsWorkbench: React.FC<StandardsWorkbenchProps> = ({ onAnnoun
                     'application/xml'
                   )
                 }
-                className="inline-flex items-center gap-1.5 px-3 py-1.5 min-h-[36px] text-xs font-medium bg-[#1E3A8A] text-white rounded hover:bg-[#172E6E] whitespace-nowrap"
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 min-h-[36px] text-xs font-medium bg-[#003B71] text-white rounded hover:bg-[#002A52] whitespace-nowrap"
               >
                 <Download className="w-3.5 h-3.5" />
                 <span>Save XML</span>
@@ -440,7 +440,7 @@ export const StandardsWorkbench: React.FC<StandardsWorkbenchProps> = ({ onAnnoun
               <select
                 value={iiifTarget}
                 onChange={(e) => setIiifTarget(e.target.value)}
-                className="w-full min-h-[44px] px-3 py-2 text-sm bg-[#FBF9F5] dark:bg-stone-950 border border-stone-300 dark:border-stone-700 rounded text-stone-900 dark:text-stone-100"
+                className="w-full min-h-[44px] px-3 py-2 text-sm bg-[#FBF6EC] dark:bg-[#16110E] border border-[#DFCFAF] dark:border-[#3A2E24] rounded text-stone-900 dark:text-stone-100"
               >
                 <option value="collection">Repository Top-Level Collection (/api/iiif/collection.json)</option>
                 {IKS_CATALOG.map((item) => (
@@ -455,7 +455,7 @@ export const StandardsWorkbench: React.FC<StandardsWorkbenchProps> = ({ onAnnoun
               <button
                 type="button"
                 onClick={() => copyText(`${origin}${iiifUrl}`, 'iiif-uri-box', 'IIIF Manifest URI')}
-                className="inline-flex items-center gap-1.5 px-3.5 py-2 min-h-[44px] text-xs font-medium border border-stone-300 dark:border-stone-700 rounded text-stone-800 dark:text-stone-200 hover:border-[#1E3A8A] whitespace-nowrap"
+                className="inline-flex items-center gap-1.5 px-3.5 py-2 min-h-[44px] text-xs font-medium border border-[#DFCFAF] dark:border-[#3A2E24] rounded text-stone-800 dark:text-stone-200 hover:border-[#6B0F0F] dark:hover:border-[#E5A94B] whitespace-nowrap"
               >
                 {copiedId === 'iiif-uri-box' ? <Check className="w-3.5 h-3.5" /> : <Copy className="w-3.5 h-3.5" />}
                 <span>{copiedId === 'iiif-uri-box' ? 'URI Copied' : 'Copy Manifest URI'}</span>
@@ -471,7 +471,7 @@ export const StandardsWorkbench: React.FC<StandardsWorkbenchProps> = ({ onAnnoun
                     'application/ld+json'
                   )
                 }
-                className="inline-flex items-center gap-1.5 px-3.5 py-2 min-h-[44px] text-xs font-medium bg-[#1E3A8A] text-white rounded hover:bg-[#172E6E] whitespace-nowrap"
+                className="inline-flex items-center gap-1.5 px-3.5 py-2 min-h-[44px] text-xs font-medium bg-[#6B0F0F] text-[#FFFDF8] rounded hover:bg-[#520A0A] whitespace-nowrap"
               >
                 <Download className="w-3.5 h-3.5" />
                 <span>Download JSON-LD</span>

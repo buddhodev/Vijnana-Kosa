@@ -175,7 +175,7 @@ export const REPOSITORY_INFO = {
   publisher: 'Bhāratīya-Vijñāna-Kośa IKS Research Repository',
   rightsStatement: 'Metadata released under CC0 1.0; critical transcriptions under CC BY-SA 4.0.',
   creatorCredit:
-    'Designed and made by Buddhodev Ghosh — Doctoral Candidate, Sustainable Technologies Lab, Centre for Rural Development and Technology (CRDT), IIT Indore · Former Project Associate, TKDL Unit, Council of Scientific and Industrial Research (CSIR), New Delhi · Alumnus of IIT Bombay and Ramakrishna Mission Vivekananda University (RKMVERI), Belur Math.',
+    'Designed and made by Buddhodev Ghosh — Former PA-I, TKDL Unit, CSIR, New Delhi · Alumnus of IIT Bombay and RKMVERI, Belur Math.',
   heroImageUrl: '/src/assets/images/hero_astronomical_manuscript_1796046308667.jpg',
 };
 
@@ -1320,6 +1320,17 @@ export const IKS_CATALOG: IksTextRecord[] = [
           'Combines observational anemometry (wind-direction tracking from north/west vs. east/south in v. 31) with river-post water-level marking (vv. 48–52) and faunal bio-indicators (vv. 66–70).',
       },
       {
+        folioRef: 'Śloka 26 & 29',
+        sectionTitle: 'Quantitative Rainfall Metrology (Jalāḍhaka-Nirṇaya)',
+        devanagari:
+          'शतयोजनविस्तीर्णं त्रिंशद्योजनमुच्छ्रितम् ।\nआढकस्य भवेन्मानं मुनिभिः परिकीर्तितम् ॥ २६ ॥\nसमुद्रे दशभागांश्च षड्भागानपि पर्वते ।\nपृथिव्यां चतुरो भागान् सदा वर्षति वासवः ॥ २९ ॥',
+        iast: 'śatayojanavistīrṇaṁ triṁśadyojanam ucchritam |\nāḍhakasya bhaven mānaṁ munibhiḥ parikīrtitam || 26 ||\nsamudre daśabhāgāṁś ca ṣaḍbhāgān api parvate |\npṛthivyāṁ caturo bhāgān sadā varṣati vāsavaḥ || 29 ||',
+        translation:
+          'The standard measure of one āḍhaka of rainfall is declared by the sages to span a hundred yojanas in expanse and thirty yojanas in depth. Of the total seasonal precipitation, Vāsava (Indra) always pours ten parts upon the ocean, six parts upon the mountains, and four parts upon the arable plains of the earth.',
+        technicalNote:
+          'Articulates an early hydrological partitioning ratio (50% oceanic, 30% orographic/mountain, 20% terrestrial plains) used to calibrate regional monsoon water budgets before sowing.',
+      },
+      {
         folioRef: 'Śloka 112–113',
         sectionTitle: 'Standardized Eight-Part Engineering of the Plough (Hala-Sāmagrī)',
         devanagari:
@@ -1329,6 +1340,17 @@ export const IKS_CATALOG: IksTextRecord[] = [
           'The beam (īṣā), yoke (yuga), plough-body/handle (halasthāṇu), share-socket (niryola), its securing pins (pāśikā), lock-bolt (aḍḍacalla), yoke-pin (śaula), and goad (paccanī) constitute the eight components of the plough. The beam measures five cubits, the body five spans (vitasti), the niryola one and a half cubits, and the yoke is fitted to the width of the oxen’s ears.',
         technicalNote:
           'Specifies exact anthropometric units (hasta, vitasti, aratni, aṅgula, muṣṭi) through v. 120 to minimize mechanical drag and prevent injury to draught oxen.',
+      },
+      {
+        folioRef: 'Śloka 157–160',
+        sectionTitle: 'Seed Drying, Varietal Purity & Storage Hygiene (Bījasthāpana-Vidhi)',
+        devanagari:
+          'माघे वा फाल्गुने मासि सर्वबीजानि संहरेत् ।\nशोषयेदातपे सम्यक् नैवाधो विनिधापयेत् ॥ १५७ ॥\nबीजस्य पुटिकां कृत्वा विधान्यं तत्र शोधयेत् ।\nबीजं विधान्यसंमिश्रं फलहानिकरं परम् ॥ १५८ ॥\nएकरूपं तु यद्वीजं फलं फलति निर्भरम् ।\nएकरूपं प्रयत्नेन तस्माद्बीजं समाचरेत् ॥ १५९ ॥',
+        iast: 'māghe vā phālgune māsi sarvabījāni saṁharet |\nśoṣayed ātape samyak naivādho vinidhāpayet || 157 ||\nbījasya puṭikāṁ kṛtvā vidhānyaṁ tatra śodhayet |\nbījaṁ vidhānyasaṁmiśraṁ phalahānikaraṁ param || 158 ||\nekarūpaṁ tu yad bījaṁ phalaṁ phalati nirbharam |\nekarūpaṁ prayatnena tasmād bījaṁ samācaret || 159 ||',
+        translation:
+          'In the months of Māgha or Phālguna, one should collect all seeds, dry them thoroughly in sunlight, and never place them directly upon damp ground. Forming sealed seed-packets, one must separate out foreign grains—for seed mixed with alien varieties severely diminishes harvest yield. Only genetically uniform (ekarūpa) seed bears abundant fruit; therefore, uniform seed must be painstakingly maintained.',
+        technicalNote:
+          'Codifies moisture control, elevated storage away from termite mounds (v. 161), weed-straw removal (v. 160), and cultivar genetic purity (ekarūpa bīja) for high germination vigor.',
       },
     ],
     fullTextBook: {
@@ -1356,14 +1378,176 @@ export const IKS_CATALOG: IksTextRecord[] = [
         { label: 'अथ धान्यकट्टन–निस्तृणीकरण–जलरक्षणम् — Weeding & Water Management (vv. 186–205)', marker: 'अथ धान्यकट्टनविधिः', lineHint: 1846 },
         { label: 'अथ मुष्टिग्रहण–मेधिरोपण–पुष्ययात्रा–धान्यस्थापनम् (vv. 206–243)', marker: 'अथ मार्गे मुष्टिग्रहणम्', lineHint: 2044 },
         { label: 'English Translation: Opening & Importance of Agriculture (vv. 1–11)', marker: 'ENGLISH TRANSLATION', lineHint: 2442 },
-        { label: 'English: Lord of Year, Clouds & Āḍhaka Measure (vv. 12–29)', marker: 'Now the determination of the Lord', lineHint: 2477 },
-        { label: 'English: Monthly & Immediate Rainfall Indicators (vv. 30–78)', marker: 'Now the knowledge of rainfall in Māgha', lineHint: 2541 },
-        { label: 'English: Supervision, Draught Animals & Manure (vv. 79–111)', marker: 'Now the rule about draught-animals', lineHint: 2683 },
-        { label: 'English: Constituents of the Plough & Hala-Prasāraṇa (vv. 112–156)', marker: 'Now the description of the constituents of the plough', lineHint: 2752 },
-        { label: 'English: Seed Preservation, Sowing & Transplantation (vv. 157–185)', marker: 'Now the rule about the preservation of seeds', lineHint: 2871 },
-        { label: 'English: Weeding, Drainage, Water Retention & Harvesting (vv. 186–243)', marker: 'Now the procedure about sowing seeds', lineHint: 2897 },
       ],
     },
     datestamp: '2026-11-30',
+  },
+  {
+    id: 'iks-cikitsasarasangraha-vangasena',
+    accessionNumber: 'IKS.ACC.1080.14',
+    titleIast: 'Cikitsāsārasaṅgraha (Vaṅgasena-Saṁhitā)',
+    titleDevanagari: 'चिकित्सासारसंग्रहः (वङ्गसेनसंहिता)',
+    titleEnglish: 'Compendium of the Essence of Clinical Therapeutics by Śrī Vaṅgasena',
+    subtitle: 'Encyclopedic medieval Bengal treatise unifying Nidānapañcaka diagnostics, clinical medicine, Rasāyana pharmacology, Pañcakarma, and preventive Svasthavṛtta',
+    discipline: 'ayurveda',
+    disciplineLabel: 'Āyurveda & Śalya',
+    disciplineSanskrit: 'आयुर्वेद एवं शल्यतन्त्र',
+    author: 'Śrī Vaṅgasena (son of Gadādhara)',
+    authorSortName: 'Vaṅgasena',
+    authorDates: 'fl. c. 11th–12th century CE',
+    authorViaf: 'https://viaf.org/viaf/7481480',
+    authorWikidata: 'https://www.wikidata.org/wiki/Q109778152',
+    dateLabel: 'c. 11th–12th century CE',
+    yearNumeric: 1080,
+    era: 'Medieval & Kerala Period',
+    provenanceRegion: 'Kāntikāvāsa, Bengal (Eastern India)',
+    schoolTradition: 'Bengal Clinical Āyurveda & Rasa-Cikitsā Synthesis',
+    holdingInstitution: 'Free Sanskrit College / Siddheśvara Press, Calcutta (2nd Critical Edition, 1893 CE)',
+    identifiers: {
+      ark: 'ark:/82410/iks-cikitsasarasangraha-vangasena',
+      doi: '10.5281/iks.bvk.1080.14',
+      oaiId: 'oai:bharatiyavijnanakosa.iks-archive.org:iks-cikitsasarasangraha-vangasena',
+      wikidataQid: 'Q109778152',
+      ddc: '615.538',
+      udc: '615.89(540)"10/11"',
+    },
+    witness: {
+      material: 'Archival Printed Monograph (Digitized UTF-8)',
+      script: 'Devanāgarī',
+      languageIso: 'sa',
+      folioCount: 1120,
+      dimensionsCm: '22.4 × 14.2 cm',
+      conditionNote:
+        'Second revised edition critically edited by Paṇḍit Kulapati Jīvānanda Vidyāsāgara Bhaṭṭācārya (Calcutta, 1893), spanning over 100 clinical adhikāras from Mukhabandha and Jvara through Rasāyana, Pañcakarma, Svasthavṛtta, Dravyaguṇa, and Ṛtucaryā.',
+      license: 'CC BY-SA 4.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/',
+    },
+    imageUrl: '/src/assets/images/folio_susruta_botanical_surgical_1796046332776.jpg',
+    imageCaption:
+      'Plate 14 — Classical Ayurvedic clinical and botanical materia medica plate representing Śrī Vaṅgasena’s Cikitsāsārasaṅgraha (Vaṅgasena-Saṁhitā).',
+    diagramType: 'surgical-yantra',
+    abstract:
+      'Compiled by the Bengal physician Śrī Vaṅgasena (son of Gadādhara of Kāntikāvāsa), the Cikitsāsārasaṅgraha—widely revered as the Vaṅgasena-Saṁhitā—is one of the most comprehensive medieval compendia of Indian clinical medicine. Synthesizing the Bṛhattrayī, Mādhavanidāna, and Siddhayoga with early mercurial and mineral preparations, it systematically pairs etiology and differential diagnosis (nidāna) with tested compound therapeutics (siddhaprayoga) across more than one hundred disease chapters—including fevers, gastrointestinal and respiratory disorders, neurology, ophthalmology, gynecology, pediatrics, toxicology, rejuvenative rasāyana, pañcakarma, preventive hygiene (svasthavṛtta), and seasonal regimens.',
+    scientificSignificance:
+      'Establishes a rigorous diagnosis-first clinical protocol (rogam ādau parīkṣeta tato’nantaram auṣadham), integrates tripartite bedside inspection (darśana, sparśana, praśna) with fivefold pathogenesis (nidānapañcaka), and documents early fermented acid therapeutics (śukta), śilājatu formulations, and fourteen measurable physiological indicators of homeostasis.',
+    lcshSubjects: [
+      'Medicine, Ayurvedic — Early works to 1800',
+      'Clinical medicine — India — History',
+      'Diagnosis, Differential — Early works to 1800',
+      'Materia medica — India — History',
+    ],
+    iksKeywords: [
+      'Vaṅgasena-Saṁhitā',
+      'Cikitsāsārasaṅgraha',
+      'Nidānapañcaka',
+      'Darśana-Sparśana-Praśna',
+      'Jvara-Cikitsā',
+      'Rasāyana & Śilājatu',
+      'Svasthavṛtta',
+    ],
+    criticalEdition: {
+      editors: 'Paṇḍit Kulapati Jīvānanda Vidyāsāgara Bhaṭṭācārya, B.A.',
+      publisher: 'Siddheśvara Press (2nd Edition)',
+      place: 'Calcutta',
+      year: 1893,
+      pages: 'Complete 100+ Adhikāra Sanskrit Edition (40,512 lines)',
+    },
+    folios: [
+      {
+        folioRef: 'Mukhabandha 4–6',
+        sectionTitle: 'Authorship Lineage & Health as the Root of Human Flourishing',
+        devanagari:
+          'कान्तिकावासनिर्जात श्रीगदाधरसूनुना ।\nक्रियते वङ्गसेनेन चिकित्सासारसंग्रहः ॥ ४ ॥\nहृदि तिष्ठति यस्यैष चिकित्सासारसंग्रहः ।\nस निदानचिकित्सायां न दरिद्रात्यसौ भिषक् ॥ ५ ॥\nधर्मार्थकाममोक्षाणामारोग्यं मूलमुत्तमम् ।\nरोगास्तस्यापहर्त्तारः श्रेयसो जीवितस्य च ॥ ६ ॥',
+        iast: 'kāntikāvāsanirjāta śrīgadādharasūnunā |\nkriyate vaṅgasenena cikitsāsārasaṅgrahaḥ || 4 ||\nhṛdi tiṣṭhati yasyaiṣa cikitsāsārasaṅgrahaḥ |\nsa nidānacikitsāyāṁ na daridrāty asau bhiṣak || 5 ||\ndharmārthakāmamokṣāṇām ārogyaṁ mūlam uttamam |\nrogās tasyāpaharttāraḥ śreyaso jīvitasya ca || 6 ||',
+        translation:
+          'Born at Kāntikāvāsa, the son of Śrī Gadādhara, Vaṅgasena composes this Cikitsāsārasaṅgraha (Compendium of the Essence of Therapeutics). The physician in whose memory this compendium abides never falls short in diagnosis or clinical treatment. Health (ārogya) is the supreme root of righteousness, prosperity, fulfillment, and liberation; diseases are the destroyers of health, well-being, and life itself.',
+        technicalNote:
+          'Fixes the historical provenance of Vaṅgasena in medieval Bengal and frames public health as the foundational precondition for all four civilizational aims (puruṣārtha).',
+      },
+      {
+        folioRef: 'Nidānapañcaka 8–9',
+        sectionTitle: 'Fivefold Diagnostic Framework (Nidānapañcaka)',
+        devanagari:
+          'निदानं पूर्वरूपाणि रूपाण्युपशयस्तथा ।\nसम्प्राप्तिश्चेति विज्ञानं रोगाणां पञ्चधा स्मृतम् ॥ ८ ॥\nयेनाहारविहारेण रोगाणामुद्भवो भवेत् ।\nक्षयो वृद्धिश्च दोषाणां निदानं हि तदुच्यते ॥ ९ ॥',
+        iast: 'nidānaṁ pūrvarūpāṇi rūpāṇy upaśayas tathā |\nsamprāptiś ceti vijñānaṁ rogāṇāṁ pañcadhā smṛtam || 8 ||\nyenāhāravihāreṇa rogāṇām udbhavo bhavet |\nkṣayo vṛddhiś ca doṣāṇāṁ nidānaṁ hi tad ucyate || 9 ||',
+        translation:
+          'The clinical science of disease is codified in five structured domains: etiology (nidāna), prodromal signs (pūrvarūpa), manifest symptomatology (rūpa), therapeutic diagnostic trial (upaśaya), and pathogenesis (samprāpti). Whatever dietary or behavioral factor provokes the emergence of disease through depletion or aggravation of the physiological doṣas is defined as nidāna.',
+        technicalNote:
+          'Organizes bedside clinical reasoning into a five-stage causal and differential pipeline—including diagnostic test-response (upaśaya/anupaśaya, vv. 12–13) when symptoms are ambiguous.',
+      },
+      {
+        folioRef: 'Rogaparīkṣā 25–27 & 31',
+        sectionTitle: 'Diagnosis Before Prescription & Tripartite Clinical Examination',
+        devanagari:
+          'रोगमादौ परीक्षेत ततोऽनन्तरमौषधम् ।\nतत्तत्कर्म भिषक्पश्चात् ज्ञानपूर्वं समाचरेत् ॥ २५ ॥\nयस्तु रोगमविज्ञाय कर्मण्यारभते भिषक् ।\nअप्यौषधविधानज्ञस्तस्य सिद्धिर्यदृच्छया ॥ २६ ॥\nदर्शनस्पर्शनप्रश्नैर्व्याधिज्ञानं त्रिधा मतम् ।\nआदौ दृशस्ततः स्पर्शाच्छीतादिप्रश्नतः परम् ॥ ३१ ॥',
+        iast: 'rogam ādau parīkṣeta tato’nantaram auṣadham |\ntattatkarma bhiṣak paścāt jñānapūrvaṁ samācaret || 25 ||\nyas tu rogam avijñāya karmaṇy ārabhate bhiṣak |\napy auṣadhavidhānajñas tasya siddhir yadṛcchayā || 26 ||\ndarśanasparśanapraśnair vyādhijñānaṁ tridhā matam |\nādau dṛśas tataḥ sparśāc chītādipraśnataḥ param || 31 ||',
+        translation:
+          'First let the physician thoroughly examine the disease, and only thereafter select the medicine; knowing both, let him carry out each therapeutic measure with clear understanding. A physician who initiates treatment without understanding the disease—even if versed in pharmacology—achieves success merely by chance. Clinical assessment proceeds in three sequential modes: visual inspection (darśana), tactile palpation (sparśana), and structured patient questioning (praśna) regarding chills, pain, and history.',
+        technicalNote:
+          'Enforces evidence-based differential diagnosis prior to pharmacotherapy and mandates a standardized physical-examination sequence alongside prognostic stratification (sādhya, yāpya, asādhya in v. 32).',
+      },
+      {
+        folioRef: 'Jvarādhikāra 1–3 & 10',
+        sectionTitle: 'Pathophysiology of Systemic Fever (Jvara-Nidāna)',
+        devanagari:
+          'ज्वरः समस्तरोगाणां यतो राजेति विश्रुतः ।\nअतः प्रथमतस्तस्य प्रवक्ष्यामि चिकित्सितम् ॥ १ ॥\nदुष्टाहारविहाराभ्यां दोषा ह्यामाशयाश्रयाः ।\nबहिर्निरस्य कोष्ठाग्निं ज्वरदाः स्युः रसानुगाः ॥ ३ ॥\nस्वेदावरोधः सन्तापः सर्वाङ्गग्रहणं तथा ।\nविकारा युगपत् यस्मिन् ज्वरः स परिकीर्त्तितः ॥ १० ॥',
+        iast: 'jvaraḥ samastarogāṇāṁ yato rājeti viśrutaḥ |\nataḥ prathamatas tasya pravakṣyāmi cikitsitam || 1 ||\nduṣṭāhāravihārābhyāṁ doṣā hy āmāśayāśrayāḥ |\nbahir nirasya koṣṭhāgniṁ jvaradāḥ syuḥ rasānugāḥ || 3 ||\nsvedāvarodhaḥ santāpaḥ sarvāṅgagrahaṇaṁ tathā |\nvikārā yugapat yasmin jvaraḥ sa parikīrttitaḥ || 10 ||',
+        translation:
+          'Because fever (jvara) is renowned as the foremost sovereign among all diseases, I shall expound its clinical management first. Provoked by unwholesome diet and regimen, the doṣas localized in the gastric region displace internal metabolic heat (koṣṭhāgni) outward and circulate with the primary nutrient fluid (rasa), generating pyrexia. That syndrome in which suppression of perspiration (svedāvarodha), systemic hyperthermia (santāpa), and generalized body ache occur simultaneously is defined as jvara.',
+        technicalNote:
+          'Describes febrile thermoregulatory failure as impaired peripheral sweating coupled with systemic metabolic heat redistribution, guiding staged dietary restriction (laṅghana) and antipyretic therapy.',
+      },
+      {
+        folioRef: 'Rasāyanādhikāra 1–4 & 14',
+        sectionTitle: 'Bio-Fermented Formulations (Śukta) & Śilājatu Rejuvenation',
+        devanagari:
+          'माषस्याढकमादाय जलद्रोणे विपाचयेत् ।\nअर्द्धांशशेषं तत्पूतं दत्त्वा चेक्षुरसं ततः ॥ १ ॥\nआर्द्रकस्य रसञ्चैव प्रस्थत्रयसमन्वितम् ।\nसंयोज्यमेकतः कृत्वा स्थापयेद्भाजने दृढे ॥ २ ॥\nशुक्तञ्च तत्प्रयोज्यं स्यात्तैले वस्तौ घृतेऽपि वा ।\nएतच्छुक्तं प्रशंसन्ति मन्दाग्नेर्दीपनं परम् ॥ ४ ॥\nशिलाजतु षोडशपलं त्रित्रिवारं विभावयेत् ।\nबलाया दशमूलस्य गुडूच्याः कर्कटस्य च ॥ १४ ॥',
+        iast: 'māṣasyāḍhakam ādāya jaladroṇe vipācayet |\narddhāṁśaśeṣaṁ tatpūtaṁ dattvā cekṣurasaṁ tataḥ || 1 ||\nārdrakasya rasañ caiva prasthatrayasamanvitam |\nsaṁyojyam ekataḥ kṛtvā sthāpayed bhājane dṛḍhe || 2 ||\nśuktañ ca tatprayojyaṁ syāt taile vastau ghṛte’pi vā |\netac chuktaṁ praśaṁsanti mandāgner dīpanaṁ param || 4 ||\nśilājatu ṣoḍaśapalaṁ tritrivāraṁ vibhāvayet |\nbalāyā daśamūlasya guḍūcyāḥ karkaṭasya ca || 14 ||',
+        translation:
+          'Take one āḍhaka of black gram (māṣa), decoct it in one droṇa of water until reduced to half, strain it, combine with sugarcane juice and three prasthas of fresh ginger juice, and seal inside a sturdy vessel for controlled fermentation into śukta—praised as a potent digestive stimulant and pharmaceutical vehicle for medicated oils, enemas, and ghees. For Śivaguṭikā rasāyana, sixteen palas of purified śilājatu are repeatedly macerated (bhāvanā) three times each in decoctions of Balā, Daśamūla, Guḍūcī, and Karkaṭaśṛṅgī.',
+        technicalNote:
+          'Quantifies volumetric-weight stoichiometry (āḍhaka, droṇa, prastha, pala) for controlled organic-acid fermentation and sequential herbal levigation (bhāvanā) of mineral-humic śilājatu.',
+      },
+      {
+        folioRef: 'Svasthavṛttādhikāra 1 & 11',
+        sectionTitle: 'Preventive Daily Hygiene & Fourteen Signs of Clinical Homeostasis',
+        devanagari:
+          'उत्थायात्मवता ब्राह्मे स्वस्थेनारोग्यमिच्छता ।\nधीमता यदनुष्ठेयं तत्सर्वं सम्प्रवक्ष्यते ॥ १ ॥\nविण्मूत्राखिलदोषधातुशमनाकाङ्क्षान्नपाने रुचिः\nभुक्तं जीर्य्यति पुष्टये परिणतिः स्वप्नावबोधे सुखम् ।\nगृह्णीते विषयान् यथास्वमुचितान् वृत्तानतो वृत्तितः\nस्वस्थस्याभिहितं चतुर्दशविधं जन्तोरिदं लक्षणम् ॥ ११ ॥',
+        iast: 'utthāyātmavatā brāhme svasthenārogyam icchatā |\ndhīmatā yad anuṣṭheyaṁ tat sarvaṁ sampravakṣyate || 1 ||\nviṇmūtrākhiladoṣadhātuśamanākāṅkṣānnapāne ruciḥ\nbhuktaṁ jīryati puṣṭaye pariṇatiḥ svapnāvabodhe sukham |\ngṛhṇīte viṣayān yathāsvam ucitān vṛttān ato vṛttitaḥ\nsvasthasyābhihitaṁ caturdaśavidhaṁ jantor idaṁ lakṣaṇam || 11 ||',
+        translation:
+          'I shall now expound the complete preventive regimen to be observed by a self-disciplined, discerning person rising at dawn in pursuit of enduring health. Balanced elimination of stool and urine, equilibrium of all doṣas and bodily tissues (dhātus), wholesome appetite and relish for food and drink, complete digestion leading to tissue nourishment, restful sleep and refreshed awakening, and clear perception of all sensory domains in their proper measure—these constitute the fourteen clinical signs of a healthy organism (svastha).',
+        technicalNote:
+          'Defines positive health (svāsthya) as an observable fourteen-parameter physiological, metabolic, circadian, and neuro-sensory equilibrium rather than merely the absence of acute illness.',
+      },
+    ],
+    fullTextBook: {
+      url: '/assets/aistudio/7769_4041a534.txt',
+      editionTitle: 'Cikitsāsārasaṅgrahaḥ (चिकित्सासारसंग्रहः) — Vaṅgasena-Saṁhitā',
+      publicationInfo:
+        'Śrī Vaṅgasena · Edited by Paṇḍit Kulapati Jīvānanda Vidyāsāgara Bhaṭṭācārya, B.A. · 2nd Ed., Siddheśvara Press, Calcutta (1893)',
+      languageLabel: 'Sanskrit (Devanāgarī)',
+      sizeLabel: '3.1 MB · Complete 40,512-Line Edition',
+      lineCount: 40512,
+      isDevanagariPrimary: true,
+      sections: [
+        { label: 'मुखबन्धः एवं निदानपञ्चकम् — Introduction & Fivefold Diagnostics', marker: 'चिकित्सासारसंग्रहः।', lineHint: 282 },
+        { label: 'ज्वराधिकारः — Fevers (Jvara)', marker: 'अथ ज्वराधिकारः।', lineHint: 735 },
+        { label: 'अतिसाराधिकारः — Diarrheal Disorders (Atisāra)', marker: 'अथ अतिसारनिदानमाह।', lineHint: 3287 },
+        { label: 'ग्रहणी एवं अर्शोऽधिकारः — Malabsorption & Hemorrhoids', marker: 'अथ ग्रहणीनिदानमाह।', lineHint: 4487 },
+        { label: 'पाण्डु एवं रक्तपित्ताधिकारः — Anemia & Hemorrhagic Syndromes', marker: 'अथ पाण्डुरोगनिदानमाह।', lineHint: 7784 },
+        { label: 'राजयक्ष्मा, कास एवं श्वासाधिकारः — Pulmonary & Respiratory Medicine', marker: 'अथ राजयक्ष्मनिदानमाह।', lineHint: 8979 },
+        { label: 'वातव्याधि, वातरक्त एवं आमवाताधिकारः — Neuromuscular & Rheumatic Medicine', marker: 'अथ वातव्याधिनिदानमाह।', lineHint: 12823 },
+        { label: 'शूल, गुल्म एवं हृद्रोगाधिकारः — Colic, Abdominal Masses & Cardiology', marker: 'अथ शूलनिदानमाह।', lineHint: 16260 },
+        { label: 'प्रमेह, उदर एवं शोथाधिकारः — Metabolic, Ascitic & Edematous Disorders', marker: 'अथ प्रमेहनिदानमाह।', lineHint: 18960 },
+        { label: 'कुष्ठ, अम्लपित्त एवं विसर्पाधिकारः — Dermatology & Acid Dyspepsia', marker: 'अथ कुष्ठनिदानमाह।', lineHint: 23647 },
+        { label: 'मुख, कर्ण, नासा, नेत्र एवं शिरोरोगाधिकारः — ENT, Ophthalmology & Neurology', marker: 'अथ मुखरोगनिदानमाह।', lineHint: 26848 },
+        { label: 'स्त्रीरोग एवं बालरोगाधिकारः — Gynecology, Obstetrics & Pediatrics', marker: 'अथ स्त्रीरोगाधिकारमाह।', lineHint: 30841 },
+        { label: 'विषाधिकारः — Clinical Toxicology (Viṣa)', marker: 'अथ विषलक्षणमाह।', lineHint: 33412 },
+        { label: 'रसायनाधिकारः — Rejuvenation & Longevity Pharmacology', marker: 'अथ रसायनाधिकारमाह।', lineHint: 34249 },
+        { label: 'स्नेहपान एवं वस्तिकर्माधिकारः — Oleation & Pañcakarma Therapeutics', marker: 'अथ स्नेहपानाधिकारमाह।', lineHint: 36296 },
+        { label: 'स्वस्थवृत्त, द्रव्यगुण एवं ऋतुचर्याधिकारः — Preventive Medicine & Seasonal Regimen', marker: 'अथ स्वस्थवृत्ताधिकारमाह।', lineHint: 37954 },
+      ],
+    },
+    datestamp: '2026-12-01',
   },
 ];

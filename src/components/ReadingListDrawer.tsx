@@ -74,11 +74,11 @@ export const ReadingListDrawer: React.FC<ReadingListDrawerProps> = ({
       onClick={onClose}
     >
       <div
-        className="w-full max-w-md bg-[#FBF9F5] dark:bg-stone-950 h-full border-l border-stone-200 dark:border-stone-800 flex flex-col shadow-2xl"
+        className="w-full max-w-md bg-[#FBF6EC] dark:bg-[#16110E] h-full border-l border-[#E5D7BC] dark:border-[#3A2E24] flex flex-col shadow-2xl"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Header */}
-        <div className="px-6 py-4 border-b border-stone-200 dark:border-stone-800 flex items-center justify-between gap-4">
+        <div className="px-6 py-4 border-b border-[#E5D7BC] dark:border-[#3A2E24] flex items-center justify-between gap-4">
           <div>
             <h2 id="basket-drawer-title" className="text-xl font-serif font-semibold text-stone-900 dark:text-stone-50">
               Research Export Basket
@@ -107,7 +107,7 @@ export const ReadingListDrawer: React.FC<ReadingListDrawerProps> = ({
               <button
                 type="button"
                 onClick={onAddAll}
-                className="px-4 py-2 min-h-[44px] text-xs font-medium border border-stone-300 dark:border-stone-700 rounded hover:border-[#1E3A8A] text-stone-800 dark:text-stone-200 transition-colors"
+                className="px-4 py-2 min-h-[44px] text-xs font-medium border border-[#DFCFAF] dark:border-[#3A2E24] bg-white dark:bg-[#1E1713] rounded hover:border-[#003B71] dark:hover:border-[#7EB3E6] text-[#241914] dark:text-stone-200 transition-colors"
               >
                 Add Entire Catalog ({IKS_CATALOG.length} Texts)
               </button>
@@ -137,7 +137,7 @@ export const ReadingListDrawer: React.FC<ReadingListDrawerProps> = ({
                       }}
                       className="text-left group flex-1 min-w-0"
                     >
-                      <div className="text-sm font-serif font-semibold text-stone-900 dark:text-stone-100 group-hover:text-[#1E3A8A] dark:group-hover:text-blue-400 truncate">
+                      <div className="text-sm font-serif font-semibold text-[#241914] dark:text-stone-100 group-hover:text-[#003B71] dark:group-hover:text-[#7EB3E6] truncate">
                         {item.titleIast}
                       </div>
                       <div className="text-xs text-stone-500 dark:text-stone-400 truncate">
@@ -160,7 +160,7 @@ export const ReadingListDrawer: React.FC<ReadingListDrawerProps> = ({
         </div>
 
         {/* Batch Export Actions */}
-        <div className="p-6 border-t border-stone-200 dark:border-stone-800 bg-[#F4F0E8] dark:bg-stone-900 space-y-3">
+        <div className="p-6 border-t border-[#E5D7BC] dark:border-[#3A2E24] bg-[#F3EBD8] dark:bg-[#1E1713] space-y-3">
           <div className="text-xs uppercase tracking-wider text-stone-600 dark:text-stone-400">
             Batch Export ({exportRecords.length} {exportRecords.length === 1 ? 'record' : 'records'})
           </div>
@@ -170,10 +170,10 @@ export const ReadingListDrawer: React.FC<ReadingListDrawerProps> = ({
                 key={fmt.id}
                 type="button"
                 onClick={() => handleBulkExport(fmt.id)}
-                className="flex flex-col items-start px-3 py-2.5 min-h-[48px] bg-white dark:bg-stone-950 border border-stone-200 dark:border-stone-800 hover:border-[#1E3A8A] dark:hover:border-blue-400 rounded text-left transition-colors"
+                className="flex flex-col items-start px-3 py-2.5 min-h-[48px] bg-white dark:bg-[#16110E] border border-[#E5D7BC] dark:border-[#3A2E24] hover:border-[#6B0F0F] dark:hover:border-[#E5A94B] rounded text-left transition-colors"
               >
-                <span className="inline-flex items-center gap-1.5 text-xs font-medium text-stone-900 dark:text-stone-100">
-                  <Download className="w-3 h-3 text-[#1E3A8A] dark:text-blue-400" aria-hidden="true" />
+                <span className="inline-flex items-center gap-1.5 text-xs font-medium text-[#241914] dark:text-stone-100">
+                  <Download className="w-3 h-3 text-[#6B0F0F] dark:text-[#E5A94B]" aria-hidden="true" />
                   {fmt.label}
                 </span>
                 <span className="text-[11px] text-stone-500 dark:text-stone-400 mt-0.5">
