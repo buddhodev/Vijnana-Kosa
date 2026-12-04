@@ -45,10 +45,10 @@ export const AccessibilityDrawer: React.FC<AccessibilityDrawerProps> = ({
       onClick={onClose}
     >
       <div
-        className="w-full max-w-md bg-[#FBF6EC] dark:bg-[#16110E] border border-[#E5D7BC] dark:border-[#3A2E24] shadow-2xl p-6 space-y-6"
+        className="w-full max-w-md bg-[#F8F9FA] dark:bg-[#121417] border border-[#E2E5E9] dark:border-[#2E333C] shadow-2xl p-6 space-y-6"
         onClick={(e) => e.stopPropagation()}
       >
-        <div className="flex items-start justify-between gap-4 pb-4 border-b border-[#E5D7BC] dark:border-[#3A2E24]">
+        <div className="flex items-start justify-between gap-4 pb-4 border-b border-[#E2E5E9] dark:border-[#2E333C]">
           <div>
             <h2 id="a11y-modal-title" className="text-xl font-serif font-semibold text-stone-900 dark:text-stone-50">
               Reading &amp; Accessibility Preferences
@@ -88,7 +88,7 @@ export const AccessibilityDrawer: React.FC<AccessibilityDrawerProps> = ({
                 className={`px-3 py-2.5 min-h-[44px] text-xs font-medium rounded border transition-colors ${
                   theme === opt.id
                     ? 'border-[#003B71] bg-[#003B71] text-white'
-                    : 'border-[#DFCFAF] dark:border-[#3A2E24] bg-white dark:bg-[#1E1713] text-[#241914] dark:text-stone-200 hover:border-[#B87A1E]'
+                    : 'border-[#D1D5DB] dark:border-[#2E333C] bg-white dark:bg-[#1B1E23] text-[#181A1F] dark:text-stone-200 hover:border-[#E0A82E]'
                 }`}
               >
                 {opt.label}
@@ -118,7 +118,7 @@ export const AccessibilityDrawer: React.FC<AccessibilityDrawerProps> = ({
                 className={`px-3 py-2.5 min-h-[44px] text-xs font-medium rounded border transition-colors ${
                   fontScale === opt.id
                     ? 'border-[#003B71] bg-[#003B71] text-white'
-                    : 'border-[#DFCFAF] dark:border-[#3A2E24] bg-white dark:bg-[#1E1713] text-[#241914] dark:text-stone-200 hover:border-[#B87A1E]'
+                    : 'border-[#D1D5DB] dark:border-[#2E333C] bg-white dark:bg-[#1B1E23] text-[#181A1F] dark:text-stone-200 hover:border-[#E0A82E]'
                 }`}
               >
                 {opt.label}
@@ -145,7 +145,7 @@ export const AccessibilityDrawer: React.FC<AccessibilityDrawerProps> = ({
             className={`relative inline-flex h-7 w-12 shrink-0 items-center rounded-full border transition-colors ${
               defaultShowDevanagari
                 ? 'bg-[#003B71] border-[#003B71]'
-                : 'bg-stone-200 dark:bg-stone-800 border-[#DFCFAF] dark:border-[#3A2E24]'
+                : 'bg-stone-200 dark:bg-stone-800 border-[#D1D5DB] dark:border-[#2E333C]'
             }`}
           >
             <span

@@ -144,15 +144,18 @@ interface ConceptCluster {
 
 const CONCEPT_CLUSTERS: ConceptCluster[] = [
   {
-    label: 'Astronomy, Planetary Motion & Timekeeping (Jyotiṣa)',
+    label: 'Astronomy, Cosmology, Planetary Motion & Timekeeping (Jyotiṣa & Brahmavijñāna)',
     triggers: [
-      'astronomy', 'jyotisa', 'jyotish', 'planet', 'orbit', 'eclipse', 'sun', 'surya',
+      'astronomy', 'cosmology', 'jyotisa', 'jyotish', 'planet', 'orbit', 'eclipse', 'sun', 'surya',
       'moon', 'star', 'nakshatra', 'calendar', 'solar', 'lunar', 'grahana', 'sine', 'jya',
-      'trigonometry', 'aryabhata', 'nilakantha', 'kerala', 'ज्योतिष', 'सूर्य', 'ग्रह', 'ग्रहण', 'खगोल',
+      'trigonometry', 'aryabhata', 'nilakantha', 'kerala', 'brahmacatuspadi', 'brahmavijnana',
+      'madhusudana', 'ojha', 'prajapati', 'sutratma', 'gatividya', 'srmara', 'sodasindra', 'upanishad',
+      'ज्योतिष', 'सूर्य', 'ग्रह', 'ग्रहण', 'खगोल', 'ब्रह्मचतुष्पदी', 'ब्रह्मविज्ञान', 'मधुसूदन', 'प्रजापति', 'गतिविद्या', 'सूत्रात्मा', 'सृमर',
     ],
     relatedKeywords: [
-      'astronomy', 'jyotisa', 'surya', 'planetary', 'epicycle', 'sine', 'trigonometry',
+      'astronomy', 'cosmology', 'jyotisa', 'surya', 'planetary', 'epicycle', 'sine', 'trigonometry',
       'aryabhatiya', 'tantrasangraha', 'siddhanta', 'eclipse', 'longitude', 'rotation',
+      'brahmacatuspadi', 'madhusudana', 'brahmavijnana', 'prajapati', 'gatividya', 'srmara', 'sodasindra',
     ],
   },
   {
@@ -187,11 +190,13 @@ const CONCEPT_CLUSTERS: ConceptCluster[] = [
       'chemistry', 'chemical', 'rasayana', 'rasayan', 'alchemy', 'mercury', 'parada',
       'rasa', 'metal', 'metallurgy', 'zinc', 'gold', 'silver', 'copper', 'iron', 'steel',
       'crucible', 'furnace', 'distillation', 'retort', 'acid', 'alkali', 'flame', 'assay',
-      'ray', 'rasarnava', 'rasaratna', 'रसायन', 'पारद', 'धातु', 'जस्ता', 'रसार्णव', 'भस्म',
+      'ray', 'rasarnava', 'rasaratna', 'anandakanda', 'samskara', 'bhasma', 'vedha', 'druti',
+      'patana', 'रसायन', 'पारद', 'धातु', 'जस्ता', 'रसार्णव', 'भस्म', 'आनन्दकन्द', 'संस्कार', 'वेध',
     ],
     relatedKeywords: [
       'rasayana', 'chemistry', 'mercury', 'zinc', 'distillation', 'crucible', 'yantra',
-      'metallurgy', 'rasarnava', 'rasaratnasamuccaya', 'flame', 'assay', 'alloy', 'mineral',
+      'metallurgy', 'rasarnava', 'rasaratnasamuccaya', 'anandakanda', 'bhasma', 'samskara',
+      'flame', 'assay', 'alloy', 'mineral', 'patana', 'druti',
     ],
   },
   {
@@ -200,11 +205,13 @@ const CONCEPT_CLUSTERS: ConceptCluster[] = [
       'architecture', 'building', 'temple', 'house', 'city', 'urban', 'vastu', 'shilpa',
       'silpa', 'engineering', 'machine', 'automata', 'robot', 'hydraulic', 'water',
       'gnomon', 'compass', 'orientation', 'samarangana', 'manasara', 'bhoja', 'yantra',
-      'वास्तु', 'शिल्प', 'यन्त्र', 'मन्दिर', 'भवन', 'नगर',
+      'bharatanuvarnanam', 'ganapati', 'bharata', 'geography', 'himalaya', 'ganga', 'craft',
+      'वास्तु', 'शिल्प', 'यन्त्र', 'मन्दिर', 'भवन', 'नगर', 'भारतानुवर्णन', 'भारत', 'भूगोल', 'ग्राम', 'गृहाणि',
     ],
     relatedKeywords: [
       'vastu', 'silpa', 'yantra', 'architecture', 'automata', 'hydraulic', 'samarangana',
-      'manasara', 'gnomon', 'mandala', 'proportion', 'temple', 'mechanical',
+      'manasara', 'gnomon', 'mandala', 'proportion', 'temple', 'mechanical', 'bharatanuvarnanam',
+      'geography', 'himalaya', 'trivandrum', 'crafts', 'village',
     ],
   },
   {

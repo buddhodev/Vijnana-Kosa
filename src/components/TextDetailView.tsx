@@ -5,6 +5,7 @@ import {
   BookmarkCheck,
   BookOpen,
   Check,
+  ChevronDown,
   ChevronLeft,
   ChevronRight,
   Copy,
@@ -13,6 +14,7 @@ import {
   Eye,
   Link2,
   Loader2,
+  QrCode,
   RotateCcw,
   Search,
   X,
@@ -35,6 +37,7 @@ import {
   ParsedCriticalEdition,
 } from '../lib/criticalEditionParser';
 import { ArchivalImage } from './ArchivalImage';
+import { ArchivalQrBridge } from './ArchivalQrBridge';
 import { ScientificDiagramPlate } from './ScientificDiagramPlate';
 import { ViewMode } from '../lib/firebase';
 
@@ -82,6 +85,7 @@ export const TextDetailView: React.FC<TextDetailViewProps> = ({
   const [plateMode, setPlateMode] = useState<'conservation' | 'diagram'>('conservation');
   const [zoom, setZoom] = useState(1);
   const [highInkContrast, setHighInkContrast] = useState(false);
+  const [showArchivalDetails, setShowArchivalDetails] = useState(false);
 
   const [showDevanagari, setShowDevanagari] = useState(defaultShowDevanagari);
   const [showIast, setShowIast] = useState(true);
@@ -106,6 +110,7 @@ export const TextDetailView: React.FC<TextDetailViewProps> = ({
 
   // Reset & load full critical edition whenever record changes
   useEffect(() => {
+    setShowArchivalDetails(false);
     setEditionScope(record.fullTextBook ? 'full' : 'curated');
     setSelectedChapterIdx(-1);
     setCurrentPage(1);
@@ -161,6 +166,8 @@ export const TextDetailView: React.FC<TextDetailViewProps> = ({
     typeof window !== 'undefined'
       ? window.location.origin
       : 'https://bharatiyavijnanakosa.iks-archive.org';
+
+  const permanentUrl = `${origin}/?text=${record.id}`;
 
   const formattedCitation = useMemo(
     () => formatFormattedCitation(record, citationStyle, origin),
@@ -279,7 +286,7 @@ export const TextDetailView: React.FC<TextDetailViewProps> = ({
       </span>
 
       {/* Top Breadcrumb & Navigation */}
-      <div className="flex flex-wrap items-center justify-between gap-4 pb-6 border-b border-[#E5D7BC] dark:border-[#3A2E24]">
+      <div className="flex flex-wrap items-center justify-between gap-4 pb-6 border-b border-[#E2E5E9] dark:border-[#2E333C]">
         <button
           type="button"
           onClick={onBack}
@@ -306,378 +313,216 @@ export const TextDetailView: React.FC<TextDetailViewProps> = ({
         )}
       </div>
 
-      {/* Museum Accession Header + 2-Column Plate & Metadata Presentation */}
-      <div className="mt-8 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
-        {/* Left Column: Interactive Archival Plate & Analytical Diagram Viewer */}
-        <section className="lg:col-span-6 space-y-4" aria-label="Manuscript Plate Viewer">
-          <div className="flex flex-wrap items-center justify-between gap-2">
-            <div
-              className="inline-flex items-center p-1 bg-[#F3EBD8] dark:bg-[#1E1713] border border-[#E5D7BC] dark:border-[#3A2E24] rounded-md"
-              role="tablist"
-              aria-label="Plate view mode"
-            >
-              <button
-                type="button"
-                role="tab"
-                aria-selected={plateMode === 'conservation'}
-                onClick={() => setPlateMode('conservation')}
-                className={`px-3 py-1.5 text-xs font-medium rounded transition-colors whitespace-nowrap shrink-0 min-h-[36px] ${
-                  plateMode === 'conservation'
-                    ? 'bg-white dark:bg-[#16110E] text-[#003B71] dark:text-[#7EB3E6] shadow-sm'
-                    : 'text-stone-600 dark:text-stone-400 hover:text-[#241914] dark:hover:text-stone-200'
-                }`}
-              >
-                Archival Plate
-              </button>
-              <button
-                type="button"
-                role="tab"
-                aria-selected={plateMode === 'diagram'}
-                onClick={() => setPlateMode('diagram')}
-                className={`px-3 py-1.5 text-xs font-medium rounded transition-colors whitespace-nowrap shrink-0 min-h-[36px] ${
-                  plateMode === 'diagram'
-                    ? 'bg-white dark:bg-[#16110E] text-[#003B71] dark:text-[#7EB3E6] shadow-sm'
-                    : 'text-stone-600 dark:text-stone-400 hover:text-[#241914] dark:hover:text-stone-200'
-                }`}
-              >
-                Analytical Diagram
-              </button>
-            </div>
-
-            {plateMode === 'conservation' && (
-              <div className="flex items-center gap-1">
-                <button
-                  type="button"
-                  onClick={() => setZoom((z) => Math.max(1, Number((z - 0.25).toFixed(2))))}
-                  disabled={zoom <= 1}
-                  aria-label="Zoom out plate"
-                  className="p-2 min-w-[40px] min-h-[40px] inline-flex items-center justify-center border border-[#DFCFAF] dark:border-[#3A2E24] rounded text-stone-700 dark:text-stone-300 hover:border-[#003B71] dark:hover:border-[#7EB3E6] disabled:opacity-40 transition-colors"
-                >
-                  <ZoomOut className="w-4 h-4" />
-                </button>
-                <span className="px-2 text-xs font-mono tabular-nums text-stone-600 dark:text-stone-400">
-                  {Math.round(zoom * 100)}%
-                </span>
-                <button
-                  type="button"
-                  onClick={() => setZoom((z) => Math.min(2.5, Number((z + 0.25).toFixed(2))))}
-                  disabled={zoom >= 2.5}
-                  aria-label="Zoom in plate"
-                  className="p-2 min-w-[40px] min-h-[40px] inline-flex items-center justify-center border border-[#DFCFAF] dark:border-[#3A2E24] rounded text-stone-700 dark:text-stone-300 hover:border-[#003B71] dark:hover:border-[#7EB3E6] disabled:opacity-40 transition-colors"
-                >
-                  <ZoomIn className="w-4 h-4" />
-                </button>
-                <button
-                  type="button"
-                  onClick={() => setHighInkContrast((v) => !v)}
-                  aria-pressed={highInkContrast}
-                  title="Enhance manuscript ink contrast"
-                  className={`px-2.5 min-h-[40px] inline-flex items-center gap-1.5 border rounded text-xs font-medium transition-colors whitespace-nowrap shrink-0 ${
-                    highInkContrast
-                      ? 'border-[#003B71] bg-[#003B71] text-white'
-                      : 'border-[#DFCFAF] dark:border-[#3A2E24] text-stone-700 dark:text-stone-300 hover:bg-[#F3EBD8] dark:hover:bg-[#1E1713]'
-                  }`}
-                >
-                  <Eye className="w-3.5 h-3.5" aria-hidden="true" />
-                  <span className="hidden sm:inline">Ink Clarity</span>
-                </button>
-                {zoom > 1 && (
-                  <button
-                    type="button"
-                    onClick={() => setZoom(1)}
-                    aria-label="Reset zoom"
-                    className="p-2 min-w-[40px] min-h-[40px] inline-flex items-center justify-center border border-[#DFCFAF] dark:border-[#3A2E24] rounded text-stone-600 dark:text-stone-400 hover:border-[#003B71]"
-                  >
-                    <RotateCcw className="w-3.5 h-3.5" />
-                  </button>
-                )}
-              </div>
-            )}
+      {/* Compact Text-First Header: Title, Author, Primary Actions & Collapsible Archival Details Dropdown */}
+      <header className="mt-6 sm:mt-8 space-y-5">
+        <div>
+          <div className="flex flex-wrap items-center gap-2 text-xs text-stone-600 dark:text-stone-400">
+            <span className="font-medium text-[#003B71] dark:text-[#7EB3E6]">
+              {record.disciplineLabel}
+            </span>
+            <span aria-hidden="true">·</span>
+            <span lang="sa" className="font-devanagari text-[#2E6B24] dark:text-[#7AC46B]">
+              {record.disciplineSanskrit}
+            </span>
+            <span aria-hidden="true">·</span>
+            <span className="text-[#8A5A00] dark:text-[#F2C94C] font-medium">{record.era}</span>
           </div>
 
-          <figure className="border border-[#E5D7BC] dark:border-[#3A2E24] bg-[#F3EBD8] dark:bg-[#1E1713] overflow-hidden">
-            <div className="aspect-[4/3] overflow-auto">
-              {plateMode === 'conservation' ? (
-                <div
-                  className="w-full h-full transition-transform duration-200 origin-center"
-                  style={{
-                    transform: `scale(${zoom})`,
-                    filter: highInkContrast ? 'contrast(1.38) saturate(0.75)' : undefined,
-                  }}
-                >
-                  <ArchivalImage
-                    src={record.imageUrl}
-                    alt={record.imageCaption}
-                    title={record.titleIast}
-                    accessionNumber={record.accessionNumber}
-                    diagramType={record.diagramType}
-                    className="w-full h-full"
-                  />
-                </div>
-              ) : (
-                <ScientificDiagramPlate
-                  type={record.diagramType}
-                  title={`${record.titleIast} — ${record.titleEnglish}`}
-                  accessionNumber={record.accessionNumber}
-                />
-              )}
-            </div>
-            <figcaption className="px-4 py-3 bg-[#FBF6EC] dark:bg-[#16110E] border-t border-[#E5D7BC] dark:border-[#3A2E24] flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
-              <span className="text-xs font-serif italic text-stone-600 dark:text-stone-400">
-                {record.imageCaption}
-              </span>
-              {isScholarly && (
-                <button
-                  type="button"
-                  onClick={() =>
-                    handleCopy(
-                      `${origin}/api/iiif/${record.id}/manifest.json`,
-                      'iiif-uri',
-                      'IIIF 3.0 Manifest URI'
-                    )
-                  }
-                  className="inline-flex items-center gap-1.5 text-xs font-medium text-[#003B71] dark:text-[#7EB3E6] hover:underline whitespace-nowrap shrink-0 self-start sm:self-auto"
-                >
-                  {copiedKey === 'iiif-uri' ? (
-                    <Check className="w-3.5 h-3.5" aria-hidden="true" />
-                  ) : (
-                    <Copy className="w-3.5 h-3.5" aria-hidden="true" />
-                  )}
-                  <span>{copiedKey === 'iiif-uri' ? 'Manifest URI Copied' : 'Copy IIIF 3.0 Manifest'}</span>
-                </button>
-              )}
-            </figcaption>
-          </figure>
-
-          {/* Scientific Significance Callout — Hairline surface, zero thick left border */}
-          <div className="p-5 bg-[#F3EBD8] dark:bg-[#1E1713] border border-[#E5D7BC] dark:border-[#3A2E24]">
-            <h2 className="text-xs font-medium tracking-wider uppercase text-[#1D4A2E] dark:text-[#E5A94B]">
-              Historical &amp; Scientific Contribution
-            </h2>
-            <p className="mt-2 text-sm leading-relaxed text-[#241914] dark:text-stone-200">
-              {record.scientificSignificance}
-            </p>
-          </div>
-        </section>
-
-        {/* Right Column: Curatorial Identification & Accession Metadata Definition List */}
-        <section className="lg:col-span-6 space-y-6">
-          <div>
-            <div className="flex flex-wrap items-center gap-2 text-xs text-stone-600 dark:text-stone-400">
-              <span className="font-medium text-[#003B71] dark:text-[#7EB3E6]">
-                {record.disciplineLabel}
-              </span>
-              <span aria-hidden="true">·</span>
-              <span lang="sa" className="font-devanagari text-[#6B0F0F] dark:text-[#F4E3C1]">
-                {record.disciplineSanskrit}
-              </span>
-              <span aria-hidden="true">·</span>
-              <span>{record.era}</span>
-            </div>
-
-            <h1
-              id="record-heading"
-              className="mt-2 text-3xl sm:text-4xl lg:text-[2.75rem] font-serif font-semibold leading-tight text-[#6B0F0F] dark:text-[#F4E3C1] balance-text"
-            >
-              {record.titleIast}
-            </h1>
-            <p
-              lang="sa"
-              className="mt-1 text-xl sm:text-2xl font-devanagari text-[#241914] dark:text-stone-200"
-            >
-              {record.titleDevanagari}
-            </p>
-            <p className="mt-2 text-base text-stone-600 dark:text-stone-400 leading-relaxed">
-              {record.titleEnglish}
-            </p>
-          </div>
-
-          {/* Primary Record Actions — IIT Indore Blue Primary CTA */}
-          <div className="flex flex-wrap items-center gap-3 pt-1">
-            <a
-              href="#folios-heading"
-              className="inline-flex items-center gap-2 px-4 py-2.5 min-h-[44px] text-sm font-medium bg-[#003B71] text-white rounded-md hover:bg-[#002A52] transition-colors whitespace-nowrap shrink-0"
-            >
-              <BookOpen className="w-4 h-4" aria-hidden="true" />
-              <span>
-                {hasFullEdition
-                  ? parsedEdition
-                    ? `Read Complete Critical Edition (${parsedEdition.totalPassages.toLocaleString()})`
-                    : 'Read Complete Critical Edition'
-                  : 'Read Primary Passages'}
-              </span>
-            </a>
-
-            <button
-              type="button"
-              onClick={() => onToggleSave(record.id)}
-              className={`inline-flex items-center gap-2 px-4 py-2.5 min-h-[44px] text-sm font-medium rounded-md transition-colors whitespace-nowrap shrink-0 ${
-                isSaved
-                  ? 'bg-[#6B0F0F] text-[#FFFDF8] hover:bg-[#520A0A]'
-                  : 'border border-[#DFCFAF] dark:border-[#3A2E24] bg-white dark:bg-[#1E1713] text-[#241914] dark:text-stone-100 hover:border-[#003B71] hover:text-[#003B71] dark:hover:border-[#7EB3E6] dark:hover:text-[#7EB3E6]'
-              }`}
-            >
-              {isSaved ? (
-                <BookmarkCheck className="w-4 h-4" aria-hidden="true" />
-              ) : (
-                <Bookmark className="w-4 h-4" aria-hidden="true" />
-              )}
-              <span>
-                {isSaved
-                  ? isScholarly
-                    ? 'In Export Basket'
-                    : 'Saved'
-                  : isScholarly
-                    ? 'Save to Export Basket'
-                    : 'Bookmark'}
-              </span>
-            </button>
-
-            {isScholarly && (
-              <>
-                <button
-                  type="button"
-                  onClick={() =>
-                    handleCopy(
-                      `${origin}/?text=${record.id}`,
-                      'citation-link',
-                      `permanent citation link for ${record.titleIast}`
-                    )
-                  }
-                  className="inline-flex items-center gap-2 px-4 py-2.5 min-h-[44px] text-sm font-medium border border-[#DFCFAF] dark:border-[#3A2E24] bg-white dark:bg-[#1E1713] text-[#241914] dark:text-stone-200 rounded-md hover:border-[#003B71] hover:text-[#003B71] dark:hover:border-[#7EB3E6] dark:hover:text-[#7EB3E6] transition-colors whitespace-nowrap shrink-0"
-                >
-                  {copiedKey === 'citation-link' ? (
-                    <Check className="w-4 h-4 text-[#003B71] dark:text-[#7EB3E6]" aria-hidden="true" />
-                  ) : (
-                    <Link2 className="w-4 h-4" aria-hidden="true" />
-                  )}
-                  <span>{copiedKey === 'citation-link' ? 'Citation Link Copied' : 'Copy Citation Link'}</span>
-                </button>
-
-                <a
-                  href="#metadata-workbench"
-                  className="inline-flex items-center gap-2 px-4 py-2.5 min-h-[44px] text-sm font-medium border border-[#DFCFAF] dark:border-[#3A2E24] text-[#241914] dark:text-stone-200 rounded-md hover:border-[#003B71] hover:text-[#003B71] dark:hover:border-[#7EB3E6] dark:hover:text-[#7EB3E6] transition-colors whitespace-nowrap shrink-0"
-                >
-                  <Download className="w-4 h-4" aria-hidden="true" />
-                  <span>Cite &amp; Export Metadata</span>
-                </a>
-              </>
-            )}
-          </div>
-
-          <p className="text-[15px] leading-relaxed text-stone-700 dark:text-stone-300 max-w-prose">
-            {record.abstract}
+          <h1
+            id="record-heading"
+            className="mt-2 text-3xl sm:text-4xl lg:text-[2.65rem] font-serif font-semibold leading-tight text-[#003B71] dark:text-[#F3F4F6] balance-text"
+          >
+            {record.titleIast}
+          </h1>
+          <p
+            lang="sa"
+            className="mt-1 text-xl sm:text-2xl font-devanagari text-[#181A1F] dark:text-stone-200"
+          >
+            {record.titleDevanagari}
+          </p>
+          <p className="mt-1.5 text-sm sm:text-base text-stone-600 dark:text-stone-400 leading-relaxed max-w-3xl">
+            {record.titleEnglish}
           </p>
 
-          {/* Museum Accession Definition List */}
-          <dl className="border-t border-[#E5D7BC] dark:border-[#3A2E24] divide-y divide-[#E5D7BC] dark:divide-[#3A2E24] text-sm">
-            <div className="py-3 grid grid-cols-1 sm:grid-cols-3 gap-1 sm:gap-4">
-              <dt className="text-xs font-medium uppercase tracking-wider text-stone-500 dark:text-stone-400">
-                Author / Redactor
-              </dt>
-              <dd className="sm:col-span-2 text-[#241914] dark:text-stone-100">
-                <div>
-                  {record.author}{' '}
-                  <span className="text-stone-500 dark:text-stone-400">({record.authorDates})</span>
-                </div>
-                {isScholarly && (
-                  <div className="mt-1 flex flex-wrap gap-3 text-xs">
-                    <a
-                      href={record.authorViaf}
-                      target="_blank"
-                      rel="noreferrer"
-                      className="inline-flex items-center gap-1 text-[#003B71] dark:text-[#7EB3E6] hover:underline"
-                    >
-                      <span>VIAF Authority</span>
-                      <ExternalLink className="w-3 h-3" aria-hidden="true" />
-                    </a>
-                    <a
-                      href={record.authorWikidata}
-                      target="_blank"
-                      rel="noreferrer"
-                      className="inline-flex items-center gap-1 text-[#003B71] dark:text-[#7EB3E6] hover:underline"
-                    >
-                      <span>Wikidata ({record.identifiers.wikidataQid})</span>
-                      <ExternalLink className="w-3 h-3" aria-hidden="true" />
-                    </a>
-                  </div>
-                )}
-              </dd>
-            </div>
-
-            <div className="py-3 grid grid-cols-1 sm:grid-cols-3 gap-1 sm:gap-4">
-              <dt className="text-xs font-medium uppercase tracking-wider text-stone-500 dark:text-stone-400">
-                Date &amp; Provenance
-              </dt>
-              <dd className="sm:col-span-2 text-[#241914] dark:text-stone-100">
-                {record.dateLabel} · {record.provenanceRegion}
-                <div className="text-xs text-stone-500 dark:text-stone-400 mt-0.5">
-                  {record.schoolTradition}
-                </div>
-              </dd>
-            </div>
-
-            <div className="py-3 grid grid-cols-1 sm:grid-cols-3 gap-1 sm:gap-4">
-              <dt className="text-xs font-medium uppercase tracking-wider text-stone-500 dark:text-stone-400">
-                Physical Witness
-              </dt>
-              <dd className="sm:col-span-2 text-[#241914] dark:text-stone-100">
-                <div>
-                  {record.witness.material} · {record.witness.script} script ·{' '}
-                  <span className="tabular-nums">{record.witness.folioCount} folios</span> (
-                  {record.witness.dimensionsCm})
-                </div>
-                <div className="text-xs text-stone-500 dark:text-stone-400 mt-0.5">
-                  {record.holdingInstitution}
-                </div>
-              </dd>
-            </div>
-
+          {/* Compact Author / Redactor Line */}
+          <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-[#181A1F] dark:text-stone-200">
+            <span>
+              <span className="text-xs font-medium uppercase tracking-wider text-stone-500 dark:text-stone-400 mr-1.5">
+                Author:
+              </span>
+              {record.author}{' '}
+              <span className="text-stone-500 dark:text-stone-400">({record.authorDates})</span>
+            </span>
             {isScholarly && (
-              <>
+              <span className="inline-flex flex-wrap items-center gap-3 text-xs">
+                <a
+                  href={record.authorViaf}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-1 text-[#003B71] dark:text-[#7EB3E6] hover:underline"
+                >
+                  <span>VIAF</span>
+                  <ExternalLink className="w-3 h-3" aria-hidden="true" />
+                </a>
+                <a
+                  href={record.authorWikidata}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-1 text-[#003B71] dark:text-[#7EB3E6] hover:underline"
+                >
+                  <span>Wikidata ({record.identifiers.wikidataQid})</span>
+                  <ExternalLink className="w-3 h-3" aria-hidden="true" />
+                </a>
+              </span>
+            )}
+          </div>
+        </div>
+
+        {/* Primary Record Actions — IIT Indore Blue Primary CTA */}
+        <div className="flex flex-wrap items-center gap-2.5">
+          <a
+            href="#folios-heading"
+            className="inline-flex items-center gap-2 px-4 py-2.5 min-h-[44px] text-sm font-medium bg-[#003B71] text-white rounded-md hover:bg-[#002A52] transition-colors whitespace-nowrap shrink-0"
+          >
+            <BookOpen className="w-4 h-4" aria-hidden="true" />
+            <span>
+              {hasFullEdition
+                ? parsedEdition
+                  ? `Read Full Text (${parsedEdition.totalPassages.toLocaleString()})`
+                  : 'Read Complete Critical Edition'
+                : 'Read Primary Passages'}
+            </span>
+          </a>
+
+          <button
+            type="button"
+            onClick={() => onToggleSave(record.id)}
+            className={`inline-flex items-center gap-2 px-4 py-2.5 min-h-[44px] text-sm font-medium rounded-md transition-colors whitespace-nowrap shrink-0 ${
+              isSaved
+                ? 'bg-[#2E6B24] text-[#FFFFFF] hover:bg-[#23541B]'
+                : 'border border-[#D1D5DB] dark:border-[#2E333C] bg-white dark:bg-[#1B1E23] text-[#181A1F] dark:text-stone-100 hover:border-[#003B71] hover:text-[#003B71] dark:hover:border-[#7EB3E6] dark:hover:text-[#7EB3E6]'
+            }`}
+          >
+            {isSaved ? (
+              <BookmarkCheck className="w-4 h-4" aria-hidden="true" />
+            ) : (
+              <Bookmark className="w-4 h-4" aria-hidden="true" />
+            )}
+            <span>
+              {isSaved
+                ? isScholarly
+                  ? 'In Export Basket'
+                  : 'Saved'
+                : isScholarly
+                  ? 'Save to Export Basket'
+                  : 'Bookmark'}
+            </span>
+          </button>
+
+          <a
+            href="#archival-qr-bridge"
+            className="inline-flex items-center gap-2 px-3.5 py-2.5 min-h-[44px] text-sm font-medium border border-[#D1D5DB] dark:border-[#2E333C] bg-white dark:bg-[#1B1E23] text-[#181A1F] dark:text-stone-100 rounded-md hover:border-[#003B71] hover:text-[#003B71] dark:hover:border-[#7EB3E6] dark:hover:text-[#7EB3E6] transition-colors whitespace-nowrap shrink-0"
+          >
+            <QrCode className="w-4 h-4 text-[#003B71] dark:text-[#7EB3E6]" aria-hidden="true" />
+            <span>QR Code</span>
+          </a>
+
+          <a
+            href="#archival-context"
+            className="inline-flex items-center gap-2 px-3.5 py-2.5 min-h-[44px] text-sm font-medium border border-[#D1D5DB] dark:border-[#2E333C] bg-white dark:bg-[#1B1E23] text-[#181A1F] dark:text-stone-100 rounded-md hover:border-[#003B71] hover:text-[#003B71] dark:hover:border-[#7EB3E6] dark:hover:text-[#7EB3E6] transition-colors whitespace-nowrap shrink-0"
+          >
+            <Eye className="w-4 h-4 text-[#2E6B24] dark:text-[#7AC46B]" aria-hidden="true" />
+            <span>Plate &amp; Overview</span>
+          </a>
+
+          {isScholarly && (
+            <>
+              <button
+                type="button"
+                onClick={() =>
+                  handleCopy(
+                    `${origin}/?text=${record.id}`,
+                    'citation-link',
+                    `permanent citation link for ${record.titleIast}`
+                  )
+                }
+                className="inline-flex items-center gap-2 px-3.5 py-2.5 min-h-[44px] text-sm font-medium border border-[#D1D5DB] dark:border-[#2E333C] bg-white dark:bg-[#1B1E23] text-[#181A1F] dark:text-stone-200 rounded-md hover:border-[#003B71] hover:text-[#003B71] dark:hover:border-[#7EB3E6] dark:hover:text-[#7EB3E6] transition-colors whitespace-nowrap shrink-0"
+              >
+                {copiedKey === 'citation-link' ? (
+                  <Check className="w-4 h-4 text-[#003B71] dark:text-[#7EB3E6]" aria-hidden="true" />
+                ) : (
+                  <Link2 className="w-4 h-4" aria-hidden="true" />
+                )}
+                <span>{copiedKey === 'citation-link' ? 'Citation Link Copied' : 'Copy Citation Link'}</span>
+              </button>
+
+              <a
+                href="#metadata-workbench"
+                className="inline-flex items-center gap-2 px-3.5 py-2.5 min-h-[44px] text-sm font-medium border border-[#D1D5DB] dark:border-[#2E333C] text-[#181A1F] dark:text-stone-200 rounded-md hover:border-[#003B71] hover:text-[#003B71] dark:hover:border-[#7EB3E6] dark:hover:text-[#7EB3E6] transition-colors whitespace-nowrap shrink-0"
+              >
+                <Download className="w-4 h-4" aria-hidden="true" />
+                <span>Cite &amp; Export</span>
+              </a>
+            </>
+          )}
+        </div>
+
+        {/* Collapsible Dropdown for Date & Provenance through Rights & License (closed by default for text-first reading) */}
+        <div className="border border-[#E2E5E9] dark:border-[#2E333C] bg-[#F1F3F5]/70 dark:bg-[#1B1E23] rounded-md overflow-hidden">
+          <button
+            type="button"
+            onClick={() => setShowArchivalDetails((v) => !v)}
+            aria-expanded={showArchivalDetails}
+            aria-controls="archival-metadata-dropdown"
+            className="w-full px-4 py-3 min-h-[48px] flex items-center justify-between gap-3 text-left hover:bg-[#F1F3F5] dark:hover:bg-[#242830] transition-colors"
+          >
+            <div className="min-w-0">
+              <span className="text-xs font-semibold uppercase tracking-wider text-[#003B71] dark:text-[#7EB3E6]">
+                Provenance, Witness, IDs &amp; Rights
+              </span>
+              <p className="text-xs text-stone-600 dark:text-stone-400 truncate mt-0.5">
+                {record.dateLabel} · {record.provenanceRegion} · {record.witness.material} · {record.witness.license}
+              </p>
+            </div>
+            <span className="inline-flex items-center gap-1.5 text-xs font-medium text-[#003B71] dark:text-[#7EB3E6] shrink-0">
+              <span>{showArchivalDetails ? 'Hide details' : 'Show details'}</span>
+              <ChevronDown
+                className={`w-4 h-4 transition-transform duration-200 ${showArchivalDetails ? 'rotate-180' : ''}`}
+                aria-hidden="true"
+              />
+            </span>
+          </button>
+
+          {showArchivalDetails && (
+            <div
+              id="archival-metadata-dropdown"
+              className="px-4 sm:px-5 pb-4 bg-[#F8F9FA] dark:bg-[#121417] border-t border-[#E2E5E9] dark:border-[#2E333C]"
+            >
+              <dl className="divide-y divide-[#E2E5E9] dark:divide-[#2E333C] text-sm">
                 <div className="py-3 grid grid-cols-1 sm:grid-cols-3 gap-1 sm:gap-4">
                   <dt className="text-xs font-medium uppercase tracking-wider text-stone-500 dark:text-stone-400">
-                    Persistent IDs
+                    Date &amp; Provenance
                   </dt>
-                  <dd className="sm:col-span-2 font-mono text-xs text-stone-800 dark:text-stone-200 space-y-1.5 break-all">
-                    <div className="flex flex-wrap items-center gap-2">
-                      <span>DOI: {record.identifiers.doi}</span>
-                      <button
-                        type="button"
-                        onClick={() =>
-                          handleCopy(`https://doi.org/${record.identifiers.doi}`, 'doi-uri', 'DOI URI')
-                        }
-                        className="inline-flex items-center gap-1 font-sans text-[11px] font-medium text-[#003B71] dark:text-[#7EB3E6] hover:underline"
-                      >
-                        {copiedKey === 'doi-uri' ? (
-                          <Check className="w-3 h-3" aria-hidden="true" />
-                        ) : (
-                          <Copy className="w-3 h-3" aria-hidden="true" />
-                        )}
-                        <span>{copiedKey === 'doi-uri' ? 'Copied' : 'Copy DOI'}</span>
-                      </button>
+                  <dd className="sm:col-span-2 text-[#181A1F] dark:text-stone-100">
+                    {record.dateLabel} · {record.provenanceRegion}
+                    <div className="text-xs text-stone-500 dark:text-stone-400 mt-0.5">
+                      {record.schoolTradition}
                     </div>
-                    <div className="flex flex-wrap items-center gap-2">
-                      <span>Permalink: {origin}/?text={record.id}</span>
-                      <button
-                        type="button"
-                        onClick={() =>
-                          handleCopy(`${origin}/?text=${record.id}`, 'permalink-uri', 'permanent link')
-                        }
-                        className="inline-flex items-center gap-1 font-sans text-[11px] font-medium text-[#003B71] dark:text-[#7EB3E6] hover:underline"
-                      >
-                        {copiedKey === 'permalink-uri' ? (
-                          <Check className="w-3 h-3" aria-hidden="true" />
-                        ) : (
-                          <Copy className="w-3 h-3" aria-hidden="true" />
-                        )}
-                        <span>{copiedKey === 'permalink-uri' ? 'Copied' : 'Copy Link'}</span>
-                      </button>
+                  </dd>
+                </div>
+
+                <div className="py-3 grid grid-cols-1 sm:grid-cols-3 gap-1 sm:gap-4">
+                  <dt className="text-xs font-medium uppercase tracking-wider text-stone-500 dark:text-stone-400">
+                    Physical Witness
+                  </dt>
+                  <dd className="sm:col-span-2 text-[#181A1F] dark:text-stone-100">
+                    <div>
+                      {record.witness.material} · {record.witness.script} script ·{' '}
+                      <span className="tabular-nums">{record.witness.folioCount} folios</span> (
+                      {record.witness.dimensionsCm})
                     </div>
-                    <div>ARK: {record.identifiers.ark}</div>
-                    <div>OAI: {record.identifiers.oaiId}</div>
-                    <div className="text-stone-500 dark:text-stone-400">
-                      DDC {record.identifiers.ddc} · UDC {record.identifiers.udc}
+                    <div className="text-xs text-stone-500 dark:text-stone-400 mt-0.5">
+                      {record.holdingInstitution}
                     </div>
                   </dd>
                 </div>
@@ -686,7 +531,7 @@ export const TextDetailView: React.FC<TextDetailViewProps> = ({
                   <dt className="text-xs font-medium uppercase tracking-wider text-stone-500 dark:text-stone-400">
                     Critical Edition
                   </dt>
-                  <dd className="sm:col-span-2 text-[#241914] dark:text-stone-100">
+                  <dd className="sm:col-span-2 text-[#181A1F] dark:text-stone-100">
                     Ed. {record.criticalEdition.editors}. {record.criticalEdition.place}:{' '}
                     {record.criticalEdition.publisher},{' '}
                     <span className="tabular-nums">{record.criticalEdition.year}</span> (
@@ -694,14 +539,65 @@ export const TextDetailView: React.FC<TextDetailViewProps> = ({
                   </dd>
                 </div>
 
-                <div className="py-3 grid grid-cols-1 sm:grid-cols-3 gap-1 sm:gap-4">
-                  <dt className="text-xs font-medium uppercase tracking-wider text-stone-500 dark:text-stone-400">
-                    LCSH Subjects
-                  </dt>
-                  <dd className="sm:col-span-2 text-stone-800 dark:text-stone-200">
-                    {record.lcshSubjects.join(' · ')}
-                  </dd>
-                </div>
+                {isScholarly && (
+                  <>
+                    <div className="py-3 grid grid-cols-1 sm:grid-cols-3 gap-1 sm:gap-4">
+                      <dt className="text-xs font-medium uppercase tracking-wider text-stone-500 dark:text-stone-400">
+                        Persistent IDs
+                      </dt>
+                      <dd className="sm:col-span-2 font-mono text-xs text-stone-800 dark:text-stone-200 space-y-1.5 break-all">
+                        <div className="flex flex-wrap items-center gap-2">
+                          <span>DOI: {record.identifiers.doi}</span>
+                          <button
+                            type="button"
+                            onClick={() =>
+                              handleCopy(`https://doi.org/${record.identifiers.doi}`, 'doi-uri', 'DOI URI')
+                            }
+                            className="inline-flex items-center gap-1 font-sans text-[11px] font-medium text-[#003B71] dark:text-[#7EB3E6] hover:underline"
+                          >
+                            {copiedKey === 'doi-uri' ? (
+                              <Check className="w-3 h-3" aria-hidden="true" />
+                            ) : (
+                              <Copy className="w-3 h-3" aria-hidden="true" />
+                            )}
+                            <span>{copiedKey === 'doi-uri' ? 'Copied' : 'Copy DOI'}</span>
+                          </button>
+                        </div>
+                        <div className="flex flex-wrap items-center gap-2">
+                          <span>Permalink: {origin}/?text={record.id}</span>
+                          <button
+                            type="button"
+                            onClick={() =>
+                              handleCopy(`${origin}/?text=${record.id}`, 'permalink-uri', 'permanent link')
+                            }
+                            className="inline-flex items-center gap-1 font-sans text-[11px] font-medium text-[#003B71] dark:text-[#7EB3E6] hover:underline"
+                          >
+                            {copiedKey === 'permalink-uri' ? (
+                              <Check className="w-3 h-3" aria-hidden="true" />
+                            ) : (
+                              <Copy className="w-3 h-3" aria-hidden="true" />
+                            )}
+                            <span>{copiedKey === 'permalink-uri' ? 'Copied' : 'Copy Link'}</span>
+                          </button>
+                        </div>
+                        <div>ARK: {record.identifiers.ark}</div>
+                        <div>OAI: {record.identifiers.oaiId}</div>
+                        <div className="text-stone-500 dark:text-stone-400">
+                          DDC {record.identifiers.ddc} · UDC {record.identifiers.udc}
+                        </div>
+                      </dd>
+                    </div>
+
+                    <div className="py-3 grid grid-cols-1 sm:grid-cols-3 gap-1 sm:gap-4">
+                      <dt className="text-xs font-medium uppercase tracking-wider text-stone-500 dark:text-stone-400">
+                        LCSH Subjects
+                      </dt>
+                      <dd className="sm:col-span-2 text-stone-800 dark:text-stone-200">
+                        {record.lcshSubjects.join(' · ')}
+                      </dd>
+                    </div>
+                  </>
+                )}
 
                 <div className="py-3 grid grid-cols-1 sm:grid-cols-3 gap-1 sm:gap-4">
                   <dt className="text-xs font-medium uppercase tracking-wider text-stone-500 dark:text-stone-400">
@@ -721,25 +617,25 @@ export const TextDetailView: React.FC<TextDetailViewProps> = ({
                     </span>
                   </dd>
                 </div>
-              </>
-            )}
-          </dl>
-        </section>
-      </div>
+              </dl>
+            </div>
+          )}
+        </div>
+      </header>
 
-      {/* Parallel Critical Apparatus (Unified Structured Reader for Curated Folios & Complete Critical Editions) */}
+      {/* Parallel Critical Apparatus — PRIMARY TEXT FIRST (immediately accessible on mobile & desktop) */}
       <section
-        className="mt-14 pt-10 border-t border-[#1D4A2E]/30 dark:border-[#3A2E24]"
+        className="mt-8 pt-6 border-t-2 border-[#E0A82E]/70 dark:border-[#2E333C]"
         aria-labelledby="folios-heading"
       >
-        <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-6 border-b border-[#E5D7BC] dark:border-[#3A2E24]">
+        <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-6 border-b border-[#E2E5E9] dark:border-[#2E333C]">
           <div>
-            <p className="text-xs uppercase tracking-widest text-[#1D4A2E] dark:text-[#E5A94B]">
+            <p className="text-xs font-medium uppercase tracking-widest text-[#2E6B24] dark:text-[#7AC46B]">
               Parallel Critical Apparatus
             </p>
             <h2
               id="folios-heading"
-              className="mt-1 text-2xl sm:text-3xl font-serif font-semibold text-[#6B0F0F] dark:text-[#F4E3C1]"
+              className="mt-1 text-2xl sm:text-3xl font-serif font-semibold text-[#003B71] dark:text-[#F3F4F6]"
             >
               {editionScope === 'full' && parsedEdition
                 ? record.id === 'iks-krishi-parashara'
@@ -773,7 +669,7 @@ export const TextDetailView: React.FC<TextDetailViewProps> = ({
                 className={`px-3 py-1.5 min-h-[40px] text-xs font-medium rounded border transition-colors whitespace-nowrap shrink-0 ${
                   layer.state
                     ? 'border-[#003B71] bg-[#003B71] text-white'
-                    : 'border-[#DFCFAF] dark:border-[#3A2E24] bg-white dark:bg-[#1E1713] text-stone-700 dark:text-stone-300 hover:border-[#003B71] dark:hover:border-[#7EB3E6]'
+                    : 'border-[#D1D5DB] dark:border-[#2E333C] bg-white dark:bg-[#1B1E23] text-stone-700 dark:text-stone-300 hover:border-[#003B71] dark:hover:border-[#7EB3E6]'
                 }`}
               >
                 {layer.label}
@@ -784,11 +680,11 @@ export const TextDetailView: React.FC<TextDetailViewProps> = ({
 
         {/* Complete Critical Edition Scope & Chapter Navigator (Only for Treatises with Uploaded Critical Editions) */}
         {hasFullEdition && (
-          <div className="py-4 px-4 sm:px-5 bg-[#F3EBD8]/80 dark:bg-[#1E1713] border-b border-[#E5D7BC] dark:border-[#3A2E24] space-y-3">
+          <div className="py-4 px-4 sm:px-5 bg-[#F1F3F5]/80 dark:bg-[#1B1E23] border-b border-[#E2E5E9] dark:border-[#2E333C] space-y-3">
             <div className="flex flex-wrap items-center justify-between gap-3">
               {/* Edition Scope Segmented Toggle */}
               <div
-                className="inline-flex items-center p-1 bg-[#FBF6EC] dark:bg-[#16110E] border border-[#DFCFAF] dark:border-[#3A2E24] rounded-md"
+                className="inline-flex items-center p-1 bg-[#F8F9FA] dark:bg-[#121417] border border-[#D1D5DB] dark:border-[#2E333C] rounded-md"
                 role="tablist"
                 aria-label="Critical edition scope"
               >
@@ -845,7 +741,7 @@ export const TextDetailView: React.FC<TextDetailViewProps> = ({
                     id="critical-chapter-select"
                     value={selectedChapterIdx}
                     onChange={(e) => setSelectedChapterIdx(Number(e.target.value))}
-                    className="w-full min-h-[40px] px-3 py-1.5 text-xs sm:text-sm bg-white dark:bg-[#16110E] border border-[#DFCFAF] dark:border-[#3A2E24] rounded-md text-[#241914] dark:text-stone-100 focus:outline-none focus:border-[#003B71] dark:focus:border-[#7EB3E6]"
+                    className="w-full min-h-[40px] px-3 py-1.5 text-xs sm:text-sm bg-white dark:bg-[#121417] border border-[#D1D5DB] dark:border-[#2E333C] rounded-md text-[#181A1F] dark:text-stone-100 focus:outline-none focus:border-[#003B71] dark:focus:border-[#7EB3E6]"
                   >
                     <option value={-1}>
                       All Chapters ({parsedEdition.totalChapters} chapters ·{' '}
@@ -874,7 +770,7 @@ export const TextDetailView: React.FC<TextDetailViewProps> = ({
                         }
                         aria-label="Previous chapter"
                         title="Previous chapter"
-                        className="p-2 min-w-[40px] min-h-[40px] inline-flex items-center justify-center bg-white dark:bg-[#16110E] border border-[#DFCFAF] dark:border-[#3A2E24] rounded-md text-stone-700 dark:text-stone-300 hover:border-[#003B71] hover:text-[#003B71] dark:hover:border-[#7EB3E6] transition-colors"
+                        className="p-2 min-w-[40px] min-h-[40px] inline-flex items-center justify-center bg-white dark:bg-[#121417] border border-[#D1D5DB] dark:border-[#2E333C] rounded-md text-stone-700 dark:text-stone-300 hover:border-[#003B71] hover:text-[#003B71] dark:hover:border-[#7EB3E6] transition-colors"
                       >
                         <ChevronLeft className="w-4 h-4" />
                       </button>
@@ -887,7 +783,7 @@ export const TextDetailView: React.FC<TextDetailViewProps> = ({
                         }
                         aria-label="Next chapter"
                         title="Next chapter"
-                        className="p-2 min-w-[40px] min-h-[40px] inline-flex items-center justify-center bg-white dark:bg-[#16110E] border border-[#DFCFAF] dark:border-[#3A2E24] rounded-md text-stone-700 dark:text-stone-300 hover:border-[#003B71] hover:text-[#003B71] dark:hover:border-[#7EB3E6] transition-colors"
+                        className="p-2 min-w-[40px] min-h-[40px] inline-flex items-center justify-center bg-white dark:bg-[#121417] border border-[#D1D5DB] dark:border-[#2E333C] rounded-md text-stone-700 dark:text-stone-300 hover:border-[#003B71] hover:text-[#003B71] dark:hover:border-[#7EB3E6] transition-colors"
                       >
                         <ChevronRight className="w-4 h-4" />
                       </button>
@@ -907,7 +803,7 @@ export const TextDetailView: React.FC<TextDetailViewProps> = ({
                     onChange={(e) => setPassageSearch(e.target.value)}
                     placeholder="Jump to śloka # or search term…"
                     aria-label="Filter passages by verse number or keyword"
-                    className="w-full min-h-[40px] pl-8 pr-8 py-1.5 text-xs sm:text-sm bg-white dark:bg-[#16110E] border border-[#DFCFAF] dark:border-[#3A2E24] rounded-md text-[#241914] dark:text-stone-100 placeholder:text-stone-400 focus:outline-none focus:border-[#003B71] dark:focus:border-[#7EB3E6]"
+                    className="w-full min-h-[40px] pl-8 pr-8 py-1.5 text-xs sm:text-sm bg-white dark:bg-[#121417] border border-[#D1D5DB] dark:border-[#2E333C] rounded-md text-[#181A1F] dark:text-stone-100 placeholder:text-stone-400 focus:outline-none focus:border-[#003B71] dark:focus:border-[#7EB3E6]"
                   />
                   {passageSearch && (
                     <button
@@ -922,37 +818,6 @@ export const TextDetailView: React.FC<TextDetailViewProps> = ({
                 </div>
               </div>
             )}
-
-            {/* Active Chapter Banner */}
-            {editionScope === 'full' && activeChapter && (
-              <div className="pt-2 border-t border-[#E5D7BC] dark:border-[#3A2E24] flex flex-wrap items-baseline justify-between gap-2">
-                <div>
-                  <span className="text-xs font-mono text-[#003B71] dark:text-[#7EB3E6]">
-                    Chapter {String(activeChapter.index + 1).padStart(2, '0')} · {activeChapter.verseRange}
-                  </span>
-                  <div className="flex flex-wrap items-baseline gap-2.5 mt-0.5">
-                    {activeChapter.titleSanskrit && (
-                      <span
-                        lang="sa"
-                        className="font-devanagari text-base font-medium text-[#6B0F0F] dark:text-[#F4E3C1]"
-                      >
-                        {activeChapter.titleSanskrit}
-                      </span>
-                    )}
-                    <span className="font-serif text-sm font-semibold text-[#241914] dark:text-stone-100">
-                      {activeChapter.titleEnglish}
-                    </span>
-                  </div>
-                </div>
-                <button
-                  type="button"
-                  onClick={() => setSelectedChapterIdx(-1)}
-                  className="text-xs font-medium text-[#003B71] dark:text-[#7EB3E6] hover:underline"
-                >
-                  View all {parsedEdition?.totalChapters} chapters
-                </button>
-              </div>
-            )}
           </div>
         )}
 
@@ -965,14 +830,14 @@ export const TextDetailView: React.FC<TextDetailViewProps> = ({
         )}
 
         {editionError && (
-          <div className="my-4 p-4 bg-[#F3EBD8] dark:bg-[#1E1713] border border-[#E5D7BC] dark:border-[#3A2E24] text-xs text-stone-700 dark:text-stone-300">
+          <div className="my-4 p-4 bg-[#F1F3F5] dark:bg-[#1B1E23] border border-[#E2E5E9] dark:border-[#2E333C] text-xs text-stone-700 dark:text-stone-300">
             Note: {editionError} Showing curated primary passages below.
           </div>
         )}
 
-        {/* Parallel Critical Apparatus Passages List (Exact Caraka / Suśruta Format) */}
+        {/* Parallel Critical Apparatus Passages List */}
         {!editionLoading && (
-          <div className="divide-y divide-[#E5D7BC] dark:divide-[#3A2E24]">
+          <div className="divide-y divide-[#E2E5E9] dark:divide-[#2E333C]">
             {visiblePassages.length === 0 ? (
               <div className="py-12 text-center space-y-3">
                 <p className="text-sm font-serif text-stone-700 dark:text-stone-300">
@@ -991,102 +856,122 @@ export const TextDetailView: React.FC<TextDetailViewProps> = ({
                   <button
                     type="button"
                     onClick={() => setPassageSearch('')}
-                    className="px-3.5 py-2 text-xs font-medium border border-[#DFCFAF] dark:border-[#3A2E24] rounded text-stone-700 dark:text-stone-300 hover:border-[#003B71]"
+                    className="px-3.5 py-2 text-xs font-medium border border-[#D1D5DB] dark:border-[#2E333C] rounded text-stone-700 dark:text-stone-300 hover:border-[#003B71]"
                   >
                     Clear filter
                   </button>
                 </div>
               </div>
             ) : (
-              visiblePassages.map((folio, idx) => (
-                <div
-                  key={folio.id}
-                  className="py-8 grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10"
-                >
-                  <div className="lg:col-span-4 space-y-1.5">
-                    <div className="text-xs font-mono text-[#003B71] dark:text-[#7EB3E6]">
-                      {String(pageStartIdx + idx + 1).padStart(2, '0')} · {folio.folioRef}
-                    </div>
-                    <h3 className="text-lg font-serif font-semibold text-[#6B0F0F] dark:text-[#F4E3C1]">
-                      {folio.sectionTitle}
-                    </h3>
-                    {showCommentary && (
-                      <div className="pt-2 space-y-3">
-                        <p className="text-sm leading-relaxed text-stone-600 dark:text-stone-400 whitespace-pre-line">
-                          {folio.technicalNote}
-                        </p>
-                        {folio.manuscriptVariants && (
-                          <details className="group border border-[#E5D7BC] dark:border-[#3A2E24] bg-[#F3EBD8]/50 dark:bg-[#1E1713] rounded px-3 py-2">
-                            <summary className="cursor-pointer text-[11px] font-medium uppercase tracking-wider text-[#003B71] dark:text-[#7EB3E6] select-none">
-                              Manuscript Collation (MSS A–D)
-                            </summary>
-                            <p
-                              lang="sa"
-                              className="mt-2 pt-2 border-t border-[#E5D7BC] dark:border-[#3A2E24] font-devanagari text-xs leading-relaxed text-stone-700 dark:text-stone-300 whitespace-pre-line"
-                            >
-                              {folio.manuscriptVariants}
+              visiblePassages.map((folio, idx) => {
+                const prevFolio = idx > 0 ? visiblePassages[idx - 1] : null;
+                const hasNote = Boolean(showCommentary && folio.technicalNote);
+                const hasVariants = Boolean(showCommentary && folio.manuscriptVariants);
+                const isCuratedHeading = Boolean(folio.technicalNote);
+                const showHeading =
+                  editionScope === 'curated' ||
+                  isCuratedHeading ||
+                  !prevFolio ||
+                  prevFolio.sectionTitle !== folio.sectionTitle;
+
+                return (
+                  <div
+                    key={folio.id}
+                    className={`${
+                      showHeading || hasNote || hasVariants ? 'py-7' : 'py-5'
+                    } grid grid-cols-1 lg:grid-cols-12 gap-4 lg:gap-10`}
+                  >
+                    <div className="lg:col-span-4 space-y-1.5">
+                      <div className="text-xs font-mono text-[#003B71] dark:text-[#7EB3E6]">
+                        {String(pageStartIdx + idx + 1).padStart(2, '0')} · {folio.folioRef}
+                      </div>
+                      {showHeading && folio.sectionTitle && (
+                        <h3 className="text-base sm:text-lg font-serif font-semibold text-[#8A5A00] dark:text-[#F2C94C]">
+                          {folio.sectionTitle}
+                        </h3>
+                      )}
+                      {(hasNote || hasVariants) && (
+                        <div className="pt-2 space-y-3">
+                          {hasNote && (
+                            <p className="text-sm leading-relaxed text-stone-600 dark:text-stone-400 whitespace-pre-line">
+                              {folio.technicalNote}
                             </p>
-                          </details>
-                        )}
-                      </div>
-                    )}
+                          )}
+                          {hasVariants && (
+                            <details className="group border border-[#E2E5E9] dark:border-[#2E333C] bg-[#F1F3F5]/50 dark:bg-[#1B1E23] rounded px-3 py-2">
+                              <summary className="cursor-pointer text-[11px] font-medium uppercase tracking-wider text-[#003B71] dark:text-[#7EB3E6] select-none">
+                                {record.id === 'iks-krishi-parashara'
+                                  ? 'Manuscript Collation (MSS A–D)'
+                                  : 'Footnotes, Apparatus & Tables'}
+                              </summary>
+                              <p
+                                lang="sa"
+                                className="mt-2 pt-2 border-t border-[#E2E5E9] dark:border-[#2E333C] font-devanagari text-xs leading-relaxed text-stone-700 dark:text-stone-300 whitespace-pre-line"
+                              >
+                                {folio.manuscriptVariants}
+                              </p>
+                            </details>
+                          )}
+                        </div>
+                      )}
+                    </div>
+
+                    <div className="lg:col-span-8 space-y-4">
+                      {showDevanagari && folio.devanagari && (
+                        <div>
+                          <div className="text-[11px] font-medium uppercase tracking-wider text-[#2E6B24] dark:text-[#7AC46B] mb-1">
+                            Sanskrit (Devanāgarī · sa-Deva)
+                          </div>
+                          <p
+                            lang="sa"
+                            className="font-devanagari text-lg sm:text-xl leading-loose text-[#181A1F] dark:text-stone-100 whitespace-pre-line"
+                          >
+                            {folio.devanagari}
+                          </p>
+                        </div>
+                      )}
+
+                      {showIast && folio.iast && (
+                        <div>
+                          <div className="text-[11px] uppercase tracking-wider text-stone-500 dark:text-stone-400 mb-1">
+                            IAST Transliteration (sa-Latn)
+                          </div>
+                          <p
+                            lang="sa-Latn"
+                            className="font-serif italic text-base sm:text-lg leading-relaxed text-stone-800 dark:text-stone-200 whitespace-pre-line"
+                          >
+                            {folio.iast}
+                          </p>
+                        </div>
+                      )}
+
+                      {showTranslation && folio.translation && (
+                        <div>
+                          <div className="text-[11px] uppercase tracking-wider text-stone-500 dark:text-stone-400 mb-1">
+                            {folio.devanagari ? 'English Translation' : 'Critical Text (English)'}
+                          </div>
+                          <p className="text-[15px] leading-relaxed text-stone-700 dark:text-stone-300 max-w-prose whitespace-pre-line">
+                            {folio.translation}
+                          </p>
+                        </div>
+                      )}
+
+                      {!showDevanagari && !showIast && !showTranslation && (
+                        <p className="text-sm text-stone-500 dark:text-stone-400">
+                          Select at least one textual layer above to view the primary passage.
+                        </p>
+                      )}
+                    </div>
                   </div>
-
-                  <div className="lg:col-span-8 space-y-5">
-                    {showDevanagari && folio.devanagari && (
-                      <div>
-                        <div className="text-[11px] uppercase tracking-wider text-[#1D4A2E] dark:text-[#E5A94B] mb-1.5">
-                          Sanskrit (Devanāgarī · sa-Deva)
-                        </div>
-                        <p
-                          lang="sa"
-                          className="font-devanagari text-lg sm:text-xl leading-loose text-[#241914] dark:text-stone-100 whitespace-pre-line"
-                        >
-                          {folio.devanagari}
-                        </p>
-                      </div>
-                    )}
-
-                    {showIast && folio.iast && (
-                      <div>
-                        <div className="text-[11px] uppercase tracking-wider text-stone-500 dark:text-stone-400 mb-1.5">
-                          IAST Transliteration (sa-Latn)
-                        </div>
-                        <p
-                          lang="sa-Latn"
-                          className="font-serif italic text-base sm:text-lg leading-relaxed text-stone-800 dark:text-stone-200 whitespace-pre-line"
-                        >
-                          {folio.iast}
-                        </p>
-                      </div>
-                    )}
-
-                    {showTranslation && folio.translation && (
-                      <div>
-                        <div className="text-[11px] uppercase tracking-wider text-stone-500 dark:text-stone-400 mb-1.5">
-                          {folio.devanagari ? 'English Translation' : 'Critical Text (English)'}
-                        </div>
-                        <p className="text-[15px] leading-relaxed text-stone-700 dark:text-stone-300 max-w-prose whitespace-pre-line">
-                          {folio.translation}
-                        </p>
-                      </div>
-                    )}
-
-                    {!showDevanagari && !showIast && !showTranslation && (
-                      <p className="text-sm text-stone-500 dark:text-stone-400">
-                        Select at least one textual layer above to view the primary passage.
-                      </p>
-                    )}
-                  </div>
-                </div>
-              ))
+                );
+              })
             )}
           </div>
         )}
 
         {/* Pagination Bar for Full Critical Editions */}
         {!editionLoading && totalPages > 1 && (
-          <div className="pt-6 border-t border-[#E5D7BC] dark:border-[#3A2E24] flex flex-wrap items-center justify-between gap-4">
+          <div className="pt-6 border-t border-[#E2E5E9] dark:border-[#2E333C] flex flex-wrap items-center justify-between gap-4">
             <div className="text-xs font-mono tabular-nums text-stone-600 dark:text-stone-400">
               Page {safePage} of {totalPages} · Passages {pageStartIdx + 1}–
               {Math.min(pageStartIdx + PASSAGES_PER_PAGE, displayedPassages.length)} of{' '}
@@ -1100,7 +985,7 @@ export const TextDetailView: React.FC<TextDetailViewProps> = ({
                   setCurrentPage((p) => Math.max(1, p - 1));
                   scrollToApparatusTop();
                 }}
-                className="inline-flex items-center gap-1.5 px-3.5 py-2 min-h-[40px] text-xs font-medium border border-[#DFCFAF] dark:border-[#3A2E24] bg-white dark:bg-[#1E1713] rounded text-[#241914] dark:text-stone-200 hover:border-[#003B71] hover:text-[#003B71] dark:hover:border-[#7EB3E6] disabled:opacity-40 transition-colors"
+                className="inline-flex items-center gap-1.5 px-3.5 py-2 min-h-[40px] text-xs font-medium border border-[#D1D5DB] dark:border-[#2E333C] bg-white dark:bg-[#1B1E23] rounded text-[#181A1F] dark:text-stone-200 hover:border-[#003B71] hover:text-[#003B71] dark:hover:border-[#7EB3E6] disabled:opacity-40 transition-colors"
               >
                 <ChevronLeft className="w-3.5 h-3.5" />
                 <span>Previous</span>
@@ -1122,20 +1007,211 @@ export const TextDetailView: React.FC<TextDetailViewProps> = ({
         )}
       </section>
 
+      {/* Supporting Archival Materials (Placed Below Primary Text for Uninterrupted Reading) */}
+      <section
+        id="archival-context"
+        className="mt-14 pt-10 border-t border-[#E2E5E9] dark:border-[#2E333C] space-y-8"
+        aria-labelledby="archival-context-heading"
+      >
+        <div>
+          <p className="text-xs uppercase tracking-widest text-[#2E6B24] dark:text-[#7AC46B]">
+            Manuscript Witness, Context &amp; Physical-to-Digital Bridge
+          </p>
+          <h2
+            id="archival-context-heading"
+            className="mt-1 text-2xl sm:text-3xl font-serif font-semibold text-[#003B71] dark:text-[#F3F4F6]"
+          >
+            Archival Plate, Historical Overview &amp; QR Code
+          </h2>
+        </div>
+
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+          {/* Left Column: Interactive Archival Plate & Analytical Diagram Viewer */}
+          <div className="lg:col-span-6 space-y-4">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <div
+                className="inline-flex items-center p-1 bg-[#F1F3F5] dark:bg-[#1B1E23] border border-[#E2E5E9] dark:border-[#2E333C] rounded-md"
+                role="tablist"
+                aria-label="Plate view mode"
+              >
+                <button
+                  type="button"
+                  role="tab"
+                  aria-selected={plateMode === 'conservation'}
+                  onClick={() => setPlateMode('conservation')}
+                  className={`px-3 py-1.5 text-xs font-medium rounded transition-colors whitespace-nowrap shrink-0 min-h-[36px] ${
+                    plateMode === 'conservation'
+                      ? 'bg-white dark:bg-[#121417] text-[#003B71] dark:text-[#7EB3E6] shadow-sm'
+                      : 'text-stone-600 dark:text-stone-400 hover:text-[#181A1F] dark:hover:text-stone-200'
+                  }`}
+                >
+                  Archival Plate
+                </button>
+                <button
+                  type="button"
+                  role="tab"
+                  aria-selected={plateMode === 'diagram'}
+                  onClick={() => setPlateMode('diagram')}
+                  className={`px-3 py-1.5 text-xs font-medium rounded transition-colors whitespace-nowrap shrink-0 min-h-[36px] ${
+                    plateMode === 'diagram'
+                      ? 'bg-white dark:bg-[#121417] text-[#003B71] dark:text-[#7EB3E6] shadow-sm'
+                      : 'text-stone-600 dark:text-stone-400 hover:text-[#181A1F] dark:hover:text-stone-200'
+                  }`}
+                >
+                  Analytical Diagram
+                </button>
+              </div>
+
+              {plateMode === 'conservation' && (
+                <div className="flex items-center gap-1">
+                  <button
+                    type="button"
+                    onClick={() => setZoom((z) => Math.max(1, Number((z - 0.25).toFixed(2))))}
+                    disabled={zoom <= 1}
+                    aria-label="Zoom out plate"
+                    className="p-2 min-w-[40px] min-h-[40px] inline-flex items-center justify-center border border-[#D1D5DB] dark:border-[#2E333C] rounded text-stone-700 dark:text-stone-300 hover:border-[#003B71] dark:hover:border-[#7EB3E6] disabled:opacity-40 transition-colors"
+                  >
+                    <ZoomOut className="w-4 h-4" />
+                  </button>
+                  <span className="px-2 text-xs font-mono tabular-nums text-stone-600 dark:text-stone-400">
+                    {Math.round(zoom * 100)}%
+                  </span>
+                  <button
+                    type="button"
+                    onClick={() => setZoom((z) => Math.min(2.5, Number((z + 0.25).toFixed(2))))}
+                    disabled={zoom >= 2.5}
+                    aria-label="Zoom in plate"
+                    className="p-2 min-w-[40px] min-h-[40px] inline-flex items-center justify-center border border-[#D1D5DB] dark:border-[#2E333C] rounded text-stone-700 dark:text-stone-300 hover:border-[#003B71] dark:hover:border-[#7EB3E6] disabled:opacity-40 transition-colors"
+                  >
+                    <ZoomIn className="w-4 h-4" />
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setHighInkContrast((v) => !v)}
+                    aria-pressed={highInkContrast}
+                    title="Enhance manuscript ink contrast"
+                    className={`px-2.5 min-h-[40px] inline-flex items-center gap-1.5 border rounded text-xs font-medium transition-colors whitespace-nowrap shrink-0 ${
+                      highInkContrast
+                        ? 'border-[#003B71] bg-[#003B71] text-white'
+                        : 'border-[#D1D5DB] dark:border-[#2E333C] text-stone-700 dark:text-stone-300 hover:bg-[#F1F3F5] dark:hover:bg-[#1B1E23]'
+                    }`}
+                  >
+                    <Eye className="w-3.5 h-3.5" aria-hidden="true" />
+                    <span className="hidden sm:inline">Ink Clarity</span>
+                  </button>
+                  {zoom > 1 && (
+                    <button
+                      type="button"
+                      onClick={() => setZoom(1)}
+                      aria-label="Reset zoom"
+                      className="p-2 min-w-[40px] min-h-[40px] inline-flex items-center justify-center border border-[#D1D5DB] dark:border-[#2E333C] rounded text-stone-600 dark:text-stone-400 hover:border-[#003B71]"
+                    >
+                      <RotateCcw className="w-3.5 h-3.5" />
+                    </button>
+                  )}
+                </div>
+              )}
+            </div>
+
+            <figure className="border border-[#E2E5E9] dark:border-[#2E333C] bg-[#F1F3F5] dark:bg-[#1B1E23] overflow-hidden">
+              <div className="aspect-[4/3] overflow-auto">
+                {plateMode === 'conservation' ? (
+                  <div
+                    className="w-full h-full transition-transform duration-200 origin-center"
+                    style={{
+                      transform: `scale(${zoom})`,
+                      filter: highInkContrast ? 'contrast(1.38) saturate(0.75)' : undefined,
+                    }}
+                  >
+                    <ArchivalImage
+                      src={record.imageUrl}
+                      alt={record.imageCaption}
+                      title={record.titleIast}
+                      accessionNumber={record.accessionNumber}
+                      diagramType={record.diagramType}
+                      className="w-full h-full"
+                    />
+                  </div>
+                ) : (
+                  <ScientificDiagramPlate
+                    type={record.diagramType}
+                    title={`${record.titleIast} — ${record.titleEnglish}`}
+                    accessionNumber={record.accessionNumber}
+                  />
+                )}
+              </div>
+              <figcaption className="px-4 py-3 bg-[#F8F9FA] dark:bg-[#121417] border-t border-[#E2E5E9] dark:border-[#2E333C] flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+                <span className="text-xs font-serif italic text-stone-600 dark:text-stone-400">
+                  {record.imageCaption}
+                </span>
+                {isScholarly && (
+                  <button
+                    type="button"
+                    onClick={() =>
+                      handleCopy(
+                        `${origin}/api/iiif/${record.id}/manifest.json`,
+                        'iiif-uri',
+                        'IIIF 3.0 Manifest URI'
+                      )
+                    }
+                    className="inline-flex items-center gap-1.5 text-xs font-medium text-[#003B71] dark:text-[#7EB3E6] hover:underline whitespace-nowrap shrink-0 self-start sm:self-auto"
+                  >
+                    {copiedKey === 'iiif-uri' ? (
+                      <Check className="w-3.5 h-3.5" aria-hidden="true" />
+                    ) : (
+                      <Copy className="w-3.5 h-3.5" aria-hidden="true" />
+                    )}
+                    <span>{copiedKey === 'iiif-uri' ? 'Manifest URI Copied' : 'Copy IIIF 3.0 Manifest'}</span>
+                  </button>
+                )}
+              </figcaption>
+            </figure>
+          </div>
+
+          {/* Right Column: Curatorial Abstract, Scientific Contribution & QR Bridge */}
+          <div className="lg:col-span-6 space-y-5">
+            <div className="p-5 bg-white dark:bg-[#1B1E23] border border-[#E2E5E9] dark:border-[#2E333C]">
+              <h3 className="text-xs font-medium tracking-wider uppercase text-[#003B71] dark:text-[#7EB3E6]">
+                Curatorial Overview
+              </h3>
+              <p className="mt-2 text-sm leading-relaxed text-stone-700 dark:text-stone-300">
+                {record.abstract}
+              </p>
+            </div>
+
+            <div className="p-5 bg-[#F1F3F5] dark:bg-[#1B1E23] border border-[#E2E5E9] dark:border-[#2E333C] border-l-2 border-l-[#2E6B24] dark:border-l-[#7AC46B]">
+              <h3 className="text-xs font-medium tracking-wider uppercase text-[#2E6B24] dark:text-[#7AC46B]">
+                Historical &amp; Scientific Contribution
+              </h3>
+              <p className="mt-2 text-sm leading-relaxed text-[#181A1F] dark:text-stone-200">
+                {record.scientificSignificance}
+              </p>
+            </div>
+
+            {/* Physical-to-Digital Archival QR Code Bridge */}
+            <ArchivalQrBridge
+              record={record}
+              permalink={permanentUrl}
+              onAnnounce={onAnnounce}
+            />
+          </div>
+        </div>
+      </section>
+
       {/* Citation & Repository Metadata Export Workbench (Scholarly Version; compact toggle in Simple Version) */}
       {isScholarly ? (
         <section
           id="metadata-workbench"
-          className="mt-14 pt-10 border-t border-[#E5D7BC] dark:border-[#3A2E24] space-y-8"
+          className="mt-14 pt-10 border-t border-[#E2E5E9] dark:border-[#2E333C] space-y-8"
           aria-labelledby="workbench-heading"
         >
           <div>
-            <p className="text-xs uppercase tracking-widest text-[#1D4A2E] dark:text-[#E5A94B]">
+            <p className="text-xs uppercase tracking-widest text-[#8A5A00] dark:text-[#F2C94C]">
               Bibliographic &amp; Repository Interoperability
             </p>
             <h2
               id="workbench-heading"
-              className="mt-1 text-2xl sm:text-3xl font-serif font-semibold text-[#6B0F0F] dark:text-[#F4E3C1]"
+              className="mt-1 text-2xl sm:text-3xl font-serif font-semibold text-[#003B71] dark:text-[#F3F4F6]"
             >
               Cite, Harvest &amp; Export Metadata
             </h2>
@@ -1145,9 +1221,9 @@ export const TextDetailView: React.FC<TextDetailViewProps> = ({
           </div>
 
           {/* Formatted Academic Citations */}
-          <div className="p-5 sm:p-6 bg-white dark:bg-[#1E1713] border border-[#E5D7BC] dark:border-[#3A2E24] space-y-4">
+          <div className="p-5 sm:p-6 bg-white dark:bg-[#1B1E23] border border-[#E2E5E9] dark:border-[#2E333C] space-y-4">
             <div className="flex flex-wrap items-center justify-between gap-3">
-              <div className="inline-flex items-center p-1 bg-[#F3EBD8] dark:bg-[#16110E] rounded-md" role="tablist">
+              <div className="inline-flex items-center p-1 bg-[#F1F3F5] dark:bg-[#121417] rounded-md" role="tablist">
                 {(
                   [
                     { id: 'apa', label: 'APA 7th' },
@@ -1163,8 +1239,8 @@ export const TextDetailView: React.FC<TextDetailViewProps> = ({
                     onClick={() => setCitationStyle(st.id)}
                     className={`px-3 py-1.5 min-h-[36px] text-xs font-medium rounded transition-colors whitespace-nowrap shrink-0 ${
                       citationStyle === st.id
-                        ? 'bg-white dark:bg-[#1E1713] text-[#003B71] dark:text-[#7EB3E6] shadow-sm'
-                        : 'text-stone-600 dark:text-stone-400 hover:text-[#241914] dark:hover:text-stone-200'
+                        ? 'bg-white dark:bg-[#1B1E23] text-[#003B71] dark:text-[#7EB3E6] shadow-sm'
+                        : 'text-stone-600 dark:text-stone-400 hover:text-[#181A1F] dark:hover:text-stone-200'
                     }`}
                   >
                     {st.label}
@@ -1175,7 +1251,7 @@ export const TextDetailView: React.FC<TextDetailViewProps> = ({
               <button
                 type="button"
                 onClick={() => handleCopy(formattedCitation, 'citation', `${citationStyle.toUpperCase()} citation`)}
-                className="inline-flex items-center gap-1.5 px-3.5 py-2 min-h-[40px] text-xs font-medium border border-[#DFCFAF] dark:border-[#3A2E24] rounded hover:border-[#003B71] hover:text-[#003B71] dark:hover:border-[#7EB3E6] text-[#241914] dark:text-stone-200 transition-colors whitespace-nowrap shrink-0"
+                className="inline-flex items-center gap-1.5 px-3.5 py-2 min-h-[40px] text-xs font-medium border border-[#D1D5DB] dark:border-[#2E333C] rounded hover:border-[#003B71] hover:text-[#003B71] dark:hover:border-[#7EB3E6] text-[#181A1F] dark:text-stone-200 transition-colors whitespace-nowrap shrink-0"
               >
                 {copiedKey === 'citation' ? (
                   <Check className="w-3.5 h-3.5 text-[#003B71] dark:text-[#7EB3E6]" aria-hidden="true" />
@@ -1192,8 +1268,8 @@ export const TextDetailView: React.FC<TextDetailViewProps> = ({
           </div>
 
           {/* Machine-Readable Schema Inspector & Downloader */}
-          <div className="bg-white dark:bg-[#1E1713] border border-[#E5D7BC] dark:border-[#3A2E24] overflow-hidden">
-            <div className="px-4 sm:px-6 pt-4 border-b border-[#E5D7BC] dark:border-[#3A2E24]">
+          <div className="bg-white dark:bg-[#1B1E23] border border-[#E2E5E9] dark:border-[#2E333C] overflow-hidden">
+            <div className="px-4 sm:px-6 pt-4 border-b border-[#E2E5E9] dark:border-[#2E333C]">
               <div className="flex items-center gap-1 overflow-x-auto pb-3 -mb-px" role="tablist" aria-label="Metadata serialization format">
                 {FORMAT_TABS.map((tab) => (
                   <button
@@ -1205,7 +1281,7 @@ export const TextDetailView: React.FC<TextDetailViewProps> = ({
                     className={`px-3 py-2 min-h-[40px] text-xs font-medium border-b-2 transition-colors whitespace-nowrap shrink-0 ${
                       activeSchema === tab.id
                         ? 'border-[#003B71] text-[#003B71] dark:border-[#7EB3E6] dark:text-[#7EB3E6]'
-                        : 'border-transparent text-stone-600 dark:text-stone-400 hover:text-[#241914] dark:hover:text-stone-200'
+                        : 'border-transparent text-stone-600 dark:text-stone-400 hover:text-[#181A1F] dark:hover:text-stone-200'
                     }`}
                   >
                     {tab.label}
@@ -1217,7 +1293,7 @@ export const TextDetailView: React.FC<TextDetailViewProps> = ({
             <div className="p-4 sm:p-6 space-y-4">
               <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                 <div className="text-xs text-stone-600 dark:text-stone-400">
-                  <span className="font-medium text-[#241914] dark:text-stone-100">
+                  <span className="font-medium text-[#181A1F] dark:text-stone-100">
                     {activeFormatMeta?.label}
                   </span>
                   <span aria-hidden="true"> · </span>
@@ -1228,7 +1304,7 @@ export const TextDetailView: React.FC<TextDetailViewProps> = ({
                   <button
                     type="button"
                     onClick={() => handleCopy(schemaOutput.endpoint, 'endpoint', 'API endpoint URL')}
-                    className="inline-flex items-center gap-1.5 px-3 py-2 min-h-[40px] text-xs font-medium border border-[#DFCFAF] dark:border-[#3A2E24] rounded hover:border-[#003B71] dark:hover:border-[#7EB3E6] text-stone-700 dark:text-stone-300 transition-colors whitespace-nowrap shrink-0"
+                    className="inline-flex items-center gap-1.5 px-3 py-2 min-h-[40px] text-xs font-medium border border-[#D1D5DB] dark:border-[#2E333C] rounded hover:border-[#003B71] dark:hover:border-[#7EB3E6] text-stone-700 dark:text-stone-300 transition-colors whitespace-nowrap shrink-0"
                   >
                     {copiedKey === 'endpoint' ? <Check className="w-3.5 h-3.5" /> : <Copy className="w-3.5 h-3.5" />}
                     <span>{copiedKey === 'endpoint' ? 'Endpoint Copied' : 'Copy Endpoint URL'}</span>
@@ -1236,7 +1312,7 @@ export const TextDetailView: React.FC<TextDetailViewProps> = ({
                   <button
                     type="button"
                     onClick={() => handleCopy(schemaOutput.content, 'payload', `${activeFormatMeta?.label} metadata`)}
-                    className="inline-flex items-center gap-1.5 px-3 py-2 min-h-[40px] text-xs font-medium border border-[#DFCFAF] dark:border-[#3A2E24] rounded hover:border-[#003B71] dark:hover:border-[#7EB3E6] text-stone-700 dark:text-stone-300 transition-colors whitespace-nowrap shrink-0"
+                    className="inline-flex items-center gap-1.5 px-3 py-2 min-h-[40px] text-xs font-medium border border-[#D1D5DB] dark:border-[#2E333C] rounded hover:border-[#003B71] dark:hover:border-[#7EB3E6] text-stone-700 dark:text-stone-300 transition-colors whitespace-nowrap shrink-0"
                   >
                     {copiedKey === 'payload' ? <Check className="w-3.5 h-3.5" /> : <Copy className="w-3.5 h-3.5" />}
                     <span>{copiedKey === 'payload' ? 'Copied' : 'Copy Code'}</span>
@@ -1252,7 +1328,7 @@ export const TextDetailView: React.FC<TextDetailViewProps> = ({
                 </div>
               </div>
 
-              <div className="text-xs font-mono text-stone-500 dark:text-stone-400 bg-[#FBF6EC] dark:bg-[#16110E] px-3 py-2 border border-[#E5D7BC] dark:border-[#3A2E24] overflow-x-auto whitespace-nowrap">
+              <div className="text-xs font-mono text-stone-500 dark:text-stone-400 bg-[#F8F9FA] dark:bg-[#121417] px-3 py-2 border border-[#E2E5E9] dark:border-[#2E333C] overflow-x-auto whitespace-nowrap">
                 GET {schemaOutput.endpoint}
               </div>
 
@@ -1263,9 +1339,9 @@ export const TextDetailView: React.FC<TextDetailViewProps> = ({
           </div>
         </section>
       ) : (
-        <section className="mt-12 pt-8 border-t border-[#E5D7BC] dark:border-[#3A2E24] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+        <section className="mt-12 pt-8 border-t border-[#E2E5E9] dark:border-[#2E333C] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
           <div>
-            <p className="text-sm font-serif font-medium text-[#241914] dark:text-stone-100">
+            <p className="text-sm font-serif font-medium text-[#181A1F] dark:text-stone-100">
               Need academic citations, DOI/ARK links, or BibTeX / TEI P5 / IIIF exports?
             </p>
             <p className="text-xs text-stone-500 dark:text-stone-400 mt-0.5">
@@ -1275,7 +1351,7 @@ export const TextDetailView: React.FC<TextDetailViewProps> = ({
           <button
             type="button"
             onClick={() => onChangeViewMode('scholarly')}
-            className="px-4 py-2 min-h-[40px] text-xs font-medium border border-[#DFCFAF] dark:border-[#3A2E24] rounded text-[#241914] dark:text-stone-200 hover:border-[#003B71] hover:text-[#003B71] dark:hover:border-[#7EB3E6] dark:hover:text-[#7EB3E6] transition-colors whitespace-nowrap shrink-0"
+            className="px-4 py-2 min-h-[40px] text-xs font-medium border border-[#D1D5DB] dark:border-[#2E333C] rounded text-[#181A1F] dark:text-stone-200 hover:border-[#003B71] hover:text-[#003B71] dark:hover:border-[#7EB3E6] dark:hover:text-[#7EB3E6] transition-colors whitespace-nowrap shrink-0"
           >
             Open Scholarly Version
           </button>

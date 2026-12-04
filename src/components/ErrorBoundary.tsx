@@ -38,12 +38,12 @@ export class ErrorBoundary extends React.Component<
   render() {
     if (this.state.hasError) {
       return (
-        <div className="min-h-screen flex items-center justify-center bg-[#FBF6EC] dark:bg-[#16110E] text-[#241914] dark:text-stone-100 px-6">
-          <div className="max-w-lg w-full border border-[#E5D7BC] dark:border-[#3A2E24] bg-white dark:bg-[#1E1713] p-8 space-y-4">
-            <p className="text-xs uppercase tracking-widest text-[#1D4A2E] dark:text-[#E5A94B]">
+        <div className="min-h-screen flex items-center justify-center bg-[#F8F9FA] dark:bg-[#121417] text-[#181A1F] dark:text-stone-100 px-6">
+          <div className="max-w-lg w-full border border-[#E2E5E9] dark:border-[#2E333C] border-t-4 border-t-[#E0A82E] bg-white dark:bg-[#1B1E23] p-8 space-y-4">
+            <p className="text-xs uppercase tracking-widest text-[#2E6B24] dark:text-[#7AC46B]">
               Bhāratīya-Vijñāna-Kośa
             </p>
-            <h1 className="text-2xl font-serif font-semibold text-[#6B0F0F] dark:text-[#F4E3C1]">
+            <h1 className="text-2xl font-serif font-semibold text-[#003B71] dark:text-[#F3F4F6]">
               Unable to complete this view
             </h1>
             <p className="text-sm leading-relaxed text-stone-600 dark:text-stone-400">
@@ -55,7 +55,7 @@ export class ErrorBoundary extends React.Component<
                 this.setState({ hasError: false, message: '' });
                 window.location.href = '/';
               }}
-              className="px-4 py-2.5 min-h-[44px] text-sm font-medium bg-[#6B0F0F] text-[#FFFDF8] rounded hover:bg-[#520A0A] transition-colors"
+              className="px-4 py-2.5 min-h-[44px] text-sm font-medium bg-[#003B71] text-[#FFFFFF] rounded hover:bg-[#002A52] transition-colors"
             >
               Return to Homepage
             </button>

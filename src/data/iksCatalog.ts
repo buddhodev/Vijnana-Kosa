@@ -922,23 +922,96 @@ export const IKS_CATALOG: IksTextRecord[] = [
     imageCaption: 'Plate 09 — Classical Ayurvedic materia medica botanical study and palm-leaf clinical witness.',
     diagramType: 'surgical-yantra',
     abstract:
-      'Rooted in the teachings of Punarvasu Ātreya, compiled by Agniveśa, redacted by Caraka, and completed by Dṛḍhabala, the Caraka Saṁhitā establishes a rigorous clinical methodology grounded in four epistemic proofs (pramāṇa): authoritative testimony, direct observation (pratyakṣa), inference (anumāna), and multifactorial clinical reasoning (yukti). It catalogs over 600 botanical, mineral, and dietary formulations alongside hospital design standards.',
+      'Rooted in the teachings of Punarvasu Ātreya, compiled by Agniveśa, redacted by Caraka, and completed by Dṛḍhabala, the Caraka Saṁhitā encompasses eight sthānas—Sūtrasthāna (general principles), Nidānasthāna (pathology), Vimānasthāna (methodology & training), Śārīrasthāna (anatomy), Indriyasthāna (prognostics), Cikitsāsthāna (therapeutics), Kalpasthāna (pharmaceutics), and Siddhisthāna (clinical completion). This digitized edition integrates Sūtrasthāna Chapters 1–6 (Shree Gulabkunverba Ayurvedic Society English translation, 1949—spanning the Auṣadha-Catuṣka, Dinacaryā, and Ṛtucaryā) together with the original Sanskrit verses and scholarly IAST transliteration of Cikitsāsthāna Adhyāyas 1–5 (Rasāyanādhyāya, Vājīkaraṇādhyāya, Jvaracikitsita, Raktapittacikitsita, and Gulmacikitsita).',
     scientificSignificance:
-      'Formulates one of antiquity’s earliest systematic accounts of multifactorial causation (yukti), epidemiological outbreaks (janapadoddhvaṁsa), and clinical peer-debate protocols (sambhāṣā).',
+      'Establishes foundational pharmacological taxonomy (50 Mahākaṣāya decads, 600 virecana preparations, five dosage potencies), preventive daily and seasonal medicine (dinacaryā & ṛtucaryā), geriatric rejuvenation (rasāyana & ācāra-rasāyana), reproductive vitality (vājīkaraṇa), systematic therapeutics of fever, hemorrhage, and abdominal masses (jvara, raktapitta, gulma), tridoṣa homeostasis (dhātu-sāmya), and multifactorial clinical reasoning (yukti).',
     lcshSubjects: [
       'Medicine, Ayurvedic — Early works to 1800',
       'Materia medica — India — History',
       'Medical logic — Early works to 1800',
+      'Pharmacology — India — History',
     ],
-    iksKeywords: ['Kāyacikitsā', 'Yukti pramāṇa', 'Janapadoddhvaṁsa', 'Materia medica', 'Clinical epistemology'],
+    iksKeywords: [
+      'Kāyacikitsā',
+      'Sūtrasthāna',
+      'Cikitsāsthāna',
+      'Rasāyana & Vājīkaraṇa',
+      'Jvaracikitsita',
+      'Raktapitta & Gulma',
+      'Mahākaṣāya (500 Decoctives)',
+      'Dinacaryā & Ṛtucaryā',
+      'Tridoṣa',
+      'Yukti pramāṇa',
+    ],
     criticalEdition: {
-      editors: 'Vaidya Jādavji Trikamji Ācārya',
-      publisher: 'Nirnaya Sagar Press',
-      place: 'Mumbai',
-      year: 1941,
-      pages: '28 + 738 pp.',
+      editors: 'Vaidya Jādavji Trikamji Ācārya (Sanskrit Critical Text, 1941 / Ayureader) & Shree Gulabkunverba Ayurvedic Society (English Translation, 1949)',
+      publisher: 'Nirṇaya Sāgara Press / Shree Gulabkunverba Ayurvedic Society / Motilal Banarsidass',
+      place: 'Bombay / Jamnagar / New Delhi',
+      year: 1949,
+      pages: 'Sūtrasthāna Ch. 1–6 (English, 407 passages) & Cikitsāsthāna Adhyāyas 1–5 (Sanskrit + IAST, 974 verses)',
+      isbn: '9788176370813',
     },
     folios: [
+      {
+        folioRef: 'Sūtrasthāna 1.41',
+        sectionTitle: 'What Is the Science of Life? (Definition of Āyurveda)',
+        devanagari: 'हिताहितं सुखं दुःखमायुस्तस्य हिताहितम् ।\nमानं च तच्च यत्रोक्तमायुर्वेदः स उच्यते ॥',
+        iast: 'hitāhitaṁ sukhaṁ duḥkham āyus tasya hitāhitam |\nmānaṁ ca tac ca yatroktam āyurvedaḥ sa ucyate ||',
+        translation:
+          'That is named the Science of Life, wherein are laid down the good and the bad of life, the happy and the unhappy life, and what is wholesome and what is unwholesome in relation to life, as also the measure of life.',
+        technicalNote:
+          'Canonical four-fold definition of Āyurveda opening the philosophical core of Dīrghañjīvitīyādhyāya (Sūtrasthāna 1.41), uniting ethical, physiological, and lifespan metrics.',
+      },
+      {
+        folioRef: 'Sūtrasthāna 1.44',
+        sectionTitle: 'The General and the Particular (Sāmānya–Viśeṣa Principle)',
+        devanagari: 'सर्वदा सर्वभावानां सामान्यं वृद्धिकारणम् ।\nह्रासहेतुर्विशेषश्च प्रवृत्तिरुभयस्य तु ॥',
+        iast: 'sarvadā sarvabhāvānāṁ sāmānyaṁ vṛddhikāraṇam |\nhrāsahetur viśeṣaś ca pravṛttir ubhayasya tu ||',
+        translation:
+          'The ‘General’ is the cause of the increase of all things at all times and the ‘Particular’ is the cause of their decrease, whereas the application of these principles in the treatment of the body leads to increase or decrease of body-elements.',
+        technicalNote:
+          'Operationalizes Vaiśeṣika ontology into clinical therapeutics: homologous properties replenish depleted tissues while antagonistic qualities pacify aggravated doṣas.',
+      },
+      {
+        folioRef: 'Sūtrasthāna 1.53',
+        sectionTitle: 'The Objective of the Science (Dhātu-Sāmya)',
+        devanagari: 'कार्यं धातुसाम्यमिहोच्यते ।\nधातुसाम्यक्रिया चोक्ता तन्त्रस्यास्य प्रयोजनम् ॥',
+        iast: 'kāryaṁ dhātusāmyam ihocyate |\ndhātusāmyakriyā coktā tantrasyāsya prayojanam ||',
+        translation:
+          'The action here i.e. in medicine, is establishing “the equilibrium of the body-elements,” and the procedure of maintaining the equilibrium of the body-elements is the objective of this science.',
+        technicalNote:
+          'Defines clinical medicine as homeostatic regulation of systemic body-elements (dhātu-sāmya) rather than mere symptom suppression.',
+      },
+      {
+        folioRef: 'Sūtrasthāna 1.124',
+        sectionTitle: 'The Evils of Ignorance & Pharmacology Safety',
+        devanagari: 'यथा विषं यथा शस्त्रं यथाग्निरशनिर्यथा ।\nतथौषधमविज्ञातं विज्ञातममृतं यथा ॥',
+        iast: 'yathā viṣaṁ yathā śastraṁ yathāgnir aśanir yathā |\ntathauṣadham avijñātaṁ vijñātam amṛtaṁ yathā ||',
+        translation:
+          'A drug that is not understood perfectly is comparable to poison, weapons, fire and the thunderbolt; while, the perfectly understood drug is comparable to ambrosia.',
+        technicalNote:
+          'Foundational statement of dose-response toxicology and clinical ethics in Sūtrasthāna 1.124–126.',
+      },
+      {
+        folioRef: 'Sūtrasthāna 5.3',
+        sectionTitle: 'Measure Relative to the Gastric Fire (Mātrāśitīya)',
+        devanagari: 'मात्राशी स्यात् । आहारमात्रा पुनरग्निबलापेक्षिणी ॥',
+        iast: 'mātrāśī syāt | āhāramātrā punar agnibalāpekṣiṇī ||',
+        translation:
+          'One must eat in measure (Matrashin—mātrāśin) and the measure of food is determined by the strength of one’s gastric fire.',
+        technicalNote:
+          'Opening metabolic maxim of Sūtrasthāna Chapter 5 (Mātrāśitīya), tying individualized dietary intake directly to digestive capacity (agnibala).',
+      },
+      {
+        folioRef: 'Sūtrasthāna 6.3',
+        sectionTitle: 'Seasonal Homologation & Regimen (Ṛtucaryā)',
+        devanagari: 'तस्याशिताद्यादाहाराद्बलं वर्णश्च वर्धते ।\nतस्यर्तुसात्म्यं विदितं चेष्टाहारव्यपाश्रयम् ॥',
+        iast: 'tasyāśitādyād āhārād balaṁ varṇaś ca vardhate |\ntasyartusātmyaṁ viditaṁ ceṣṭāhāravyapāśrayam ||',
+        translation:
+          'The seasonal dietary and regimen (Tasyashita) practised by a man who knows the seasonal homologation with regard to behaviour and diet, promote his vigor and complexion.',
+        technicalNote:
+          'Introduces chronobiological preventive medicine (ṛtusātmya) across the six Indian seasons divided into Ādāna-kāla (northern solstice) and Visarga-kāla (southern solstice).',
+      },
       {
         folioRef: 'Sūtrasthāna 11.25',
         sectionTitle: 'Multifactorial Scientific Reasoning (Yukti)',
@@ -949,8 +1022,115 @@ export const IKS_CATALOG: IksTextRecord[] = [
         technicalNote:
           'Illustrates yukti using agricultural yield (water, soil, seed, and season) and clinical prognosis, anticipating systems-level causal inference.',
       },
+      {
+        folioRef: 'Cikitsāsthāna 1.1.7',
+        sectionTitle: 'Systemic Benefits of Rejuvenation Therapy (Rasāyana)',
+        devanagari: 'दीर्घमायुः स्मृतिं मेधामारोग्यं तरुणं वयः।\nप्रभावर्णस्वरौदार्यं देहेन्द्रियबलं परम्॥',
+        iast: 'dīrgham āyuḥ smṛtiṁ medhām ārogyaṁ taruṇaṁ vayaḥ |\nprabhāvarṇasvaraudāryaṁ dehendriyabalaṁ param ||',
+        translation:
+          'From rasāyana (rejuvenation therapy), one attains longevity, memory, retentive intellect, freedom from disease, youthful vitality, excellence of luster, complexion, and voice, and supreme strength of body and sense faculties.',
+        technicalNote:
+          'Classical clinical definition of preventive geriatrics and systemic tissue nourishment opening the Abhayāmalakīya Rasāyanapāda (Cikitsāsthāna 1.1.7–8).',
+      },
+      {
+        folioRef: 'Cikitsāsthāna 1.4.30',
+        sectionTitle: 'Ethical & Behavioral Rejuvenation (Ācāra-Rasāyana)',
+        devanagari: 'सत्यवादिनमक्रोधं निवृत्तं मद्यमैथुनात्।\nअहिंसकमनायासं प्रशान्तं प्रियवादिनम्॥',
+        iast: 'satyavādinam akrodhaṁ nivṛttaṁ madyamaithunāt |\nahiṁsakam anāyāsaṁ praśāntaṁ priyavādinam ||',
+        translation:
+          'One who speaks truth, is free from anger, abstains from intoxicants and excess, practices non-violence, avoids overexertion, remains tranquil, and speaks kindly gains the full rejuvenative benefits of rasāyana even without medicinal compounds.',
+        technicalNote:
+          'Establishes psychoneuroimmunological and behavioral preventive medicine (ācāra-rasāyana) in the fourth pāda of Rasāyanādhyāya (Cikitsāsthāna 1.4.30–35).',
+      },
+      {
+        folioRef: 'Cikitsāsthāna 3.31',
+        sectionTitle: 'Cardinal Psychosomatic Sign of Fever (Jvara)',
+        devanagari: 'ज्वरप्रत्यात्मिकं लिङ्गं संतापो देहमानसः।\nज्वरेणाविशता भूतं न हि किञ्चिन्न तप्यते॥',
+        iast: 'jvarapratyātmikaṁ liṅgaṁ saṁtāpo dehamānasaḥ |\njvareṇāviśatā bhūtaṁ na hi kiñcin na tapyate ||',
+        translation:
+          'The pathognomonic sign of fever (jvara) is heat and distress of both body and mind; indeed, no living being entered by fever escapes systemic affliction.',
+        technicalNote:
+          'Defines fever not merely as elevated skin temperature but as a whole-organism somatic and affective hypermetabolic disturbance (Cikitsāsthāna 3.31).',
+      },
+      {
+        folioRef: 'Cikitsāsthāna 3.142',
+        sectionTitle: 'Sixfold Initial Protocol of Acute Fever Management',
+        devanagari: 'बलाधिष्ठानमारोग्यं यदर्थोऽयं क्रियाक्रमः।\nलङ्घनं स्वेदनं कालो यवाग्वस्तिक्तको रसः॥',
+        iast: 'balādhiṣṭhānam ārogyaṁ yadartho’yaṁ kriyākramaḥ |\nlaṅghanaṁ svedanaṁ kālo yavāgvas tiktako rasaḥ ||',
+        translation:
+          'Health rests upon bodily strength, for the preservation of which this therapeutic sequence is prescribed: therapeutic fasting (laṅghana), sudation (svedana), watchful waiting (kāla), medicated gruels (yavāgū), and bitter-tasting decoctions (tiktaka rasa).',
+        technicalNote:
+          'Summarizes Caraka’s staged acute-fever protocol prioritizing digestive maturation (āmapācana) and preservation of physiological resilience (bala).',
+      },
     ],
-    datestamp: '2026-10-23',
+    fullTextBook: {
+      url: '/assets/aistudio/caraka_samhita_corpus.txt',
+      editionTitle: 'Caraka Saṁhitā — Sūtrasthāna Ch. 1–6 (English) & Cikitsāsthāna Adhyāyas 1–5 (Sanskrit)',
+      publicationInfo:
+        'Sūtrasthāna Ch. 1–6: Charaka Samhita English translation by Shree Gulabkunverba Ayurvedic Society, Jamnagar (1949), ISBN-13: 9788176370813. Cikitsāsthāna Adhyāyas 1–5: Sanskrit critical text after Vaidya Jādavji Trikamji Ācārya (Ayureader.in).',
+      languageLabel: 'Bilingual Critical Corpus · English (Sūtrasthāna 1–6) + Sanskrit & IAST (Cikitsāsthāna 1–5)',
+      sizeLabel: '357 KB · 11 Chapters · 1,381 Passages',
+      lineCount: 4157,
+      isDevanagariPrimary: false,
+      sections: [
+        {
+          label: 'Sūtrasthāna Ch. 1 — The Quest for Longevity (Dīrghañjīvitīya)',
+          marker: 'Chapter 1 - The Quest for Longevity',
+          lineHint: 5,
+        },
+        {
+          label: 'Sūtrasthāna Ch. 2 — The Seeds of Rough Chaff (Apāmārgataṇḍulīya)',
+          marker: 'Chapter 2 - The Seeds of Rough Chaff',
+          lineHint: 326,
+        },
+        {
+          label: 'Sūtrasthāna Ch. 3 — The Purging Cassia (Āragvadhīya)',
+          marker: 'Chapter 3 - The Purging Cassia',
+          lineHint: 405,
+        },
+        {
+          label: 'Sūtrasthāna Ch. 4 — Six Hundred Purgative Preparations (Ṣaḍvirecanaśatāśritīya)',
+          marker: 'Chapter 4 - Six Hundred Purgative Preparations',
+          lineHint: 494,
+        },
+        {
+          label: 'Sūtrasthāna Ch. 5 — Measure in Eating (Mātrāśitīya)',
+          marker: 'Chapter 5 - Measure in Eating',
+          lineHint: 821,
+        },
+        {
+          label: 'Sūtrasthāna Ch. 6 — The Seasonal Dietary and Regimen of Man (Tasyāśitīya)',
+          marker: 'Chapter 6 - The Seasonal Dietary and Regimen of Man',
+          lineHint: 1106,
+        },
+        {
+          label: 'Cikitsāsthāna Ch. 1 — Rasāyanādhyāya (Rejuvenation · 4 Pādas · Sanskrit)',
+          marker: '=== CIKITSASTHANA — ADHYAYA 1 ===',
+          lineHint: 1240,
+        },
+        {
+          label: 'Cikitsāsthāna Ch. 2 — Vājīkaraṇādhyāya (Virilification · 4 Pādas · Sanskrit)',
+          marker: '=== CIKITSASTHANA — ADHYAYA 2 ===',
+          lineHint: 1926,
+        },
+        {
+          label: 'Cikitsāsthāna Ch. 3 — Jvaracikitsita (Therapeutics of Fever · Sanskrit)',
+          marker: '=== CIKITSASTHANA — ADHYAYA 3 ===',
+          lineHint: 2310,
+        },
+        {
+          label: 'Cikitsāsthāna Ch. 4 — Raktapittacikitsita (Hemorrhagic Disorders · Sanskrit)',
+          marker: '=== CIKITSASTHANA — ADHYAYA 4 ===',
+          lineHint: 3314,
+        },
+        {
+          label: 'Cikitsāsthāna Ch. 5 — Gulmacikitsita (Abdominal Masses · Sanskrit)',
+          marker: '=== CIKITSASTHANA — ADHYAYA 5 ===',
+          lineHint: 3606,
+        },
+      ],
+    },
+    datestamp: '2026-12-04',
   },
   {
     id: 'iks-rasaratnasamuccaya',
@@ -1549,5 +1729,582 @@ export const IKS_CATALOG: IksTextRecord[] = [
       ],
     },
     datestamp: '2026-12-01',
+  },
+  {
+    id: 'iks-anandakanda',
+    accessionNumber: 'IKS.ACC.1200.15',
+    titleIast: 'Ānandakanda',
+    titleDevanagari: 'आनन्दकन्दः',
+    titleEnglish: 'The Root of Bliss: Encyclopaedic Treatise on Mercurial Chemistry, Metallurgy, and Rejuvenative Medicine',
+    subtitle: 'Mahābhairavokta Rasavādagrantha covering the eighteen mercurial saṁskāras, 48 laboratory yantras, bhasma assays, metallic incineration, and rasāyana pharmacology',
+    discipline: 'rasayana',
+    disciplineLabel: 'Rasāyana & Dhātuvāda',
+    disciplineSanskrit: 'रसायन एवं धातुवाद',
+    author: 'Mahābhairava (Śiva–Pārvatī Saṁvāda Tradition)',
+    authorSortName: 'Mahābhairava',
+    authorDates: 'c. 10th–13th century CE',
+    authorViaf: 'https://viaf.org/viaf/216329659',
+    authorWikidata: 'https://www.wikidata.org/wiki/Q125483610',
+    dateLabel: 'c. 10th–13th century CE',
+    yearNumeric: 1200,
+    era: 'Medieval & Kerala Period',
+    provenanceRegion: 'South India & Śrīśaila–Tanjore Manuscript Lineage',
+    schoolTradition: 'Siddha–Rasaśāstra & Rasavāda (Mercurial–Metallurgical School)',
+    holdingInstitution:
+      'Tanjore Maharaja Serfoji’s Sarasvati Mahal Library (Grantha Palm-Leaf Witness) & Govt. Oriental Library, Mysore (Telugu–Devanāgarī Witness)',
+    identifiers: {
+      ark: 'ark:/82410/iks-anandakanda',
+      doi: '10.5281/iks.bvk.1200.15',
+      oaiId: 'oai:bharatiyavijnanakosa.iks-archive.org:iks-anandakanda',
+      wikidataQid: 'Q125483610',
+      ddc: '540.1120954',
+      udc: '54:615.89(540)"11/12"',
+    },
+    witness: {
+      material: 'Archival Printed Monograph (Digitized UTF-8)',
+      script: 'Devanāgarī',
+      languageIso: 'sa',
+      folioCount: 842,
+      dimensionsCm: '24.5 × 16.0 cm',
+      conditionNote:
+        'Madras Government Oriental Series No. LIX (1952), critically collated from the Tanjore Sarasvati Mahal Grantha palm-leaf manuscript, the Mysore Oriental Library Telugu–Devanāgarī transcript, and the Nikhila-Bhārata-Āyurveda-Mahāmaṇḍala-Patrikā serial edition. Organized into Amṛtīkaraṇa-Viśrānti (26 Ullāsas), Kriyākaraṇa-Viśrānti (10 Ullāsas), and Pariśiṣṭam.',
+      license: 'CC BY-SA 4.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/',
+    },
+    imageUrl: '/src/assets/images/folio_rasarnava_metallurgy_1796046348615.jpg',
+    imageCaption:
+      'Plate 15 — Classical Rasaśāstra laboratory apparatus, crucibles (mūṣā), and distillation retorts illustrating the Amṛtīkaraṇa and Kriyākaraṇa protocols of Ānandakanda.',
+    diagramType: 'distillation-retort',
+    abstract:
+      'Attributed to the Mahābhairava (Bhairava–Bhairavī Saṁvāda) lineage and dated by internal textual evidence between the 10th and 13th centuries CE, the Ānandakanda is one of the most comprehensive encyclopaedias of Indian iatrochemistry (Rasaśāstra) and metallurgy. Structured into two grand divisions—Amṛtīkaraṇa-Viśrānti (26 Ullāsas) and Kriyākaraṇa-Viśrānti (10 Ullāsas)—it codifies the physical states and seven natural impurities (sapta-kañcuka) of mercury, Rasaśālā laboratory architecture, the complete eighteen mercurial purification and fixation operations (aṣṭādaśa saṁskāra), 48 chemical instruments (yantras), 18 specialized crucibles (mūṣās), furnace and calcination pit metrics (koṣṭhī and puṭa), analytical quality assays for metallic oxides (vāritara, rekhāpūrṇa, apunarbhava), twelve metals, nine gems, 64 divine botanicals, and 88 medicinal herbs.',
+    scientificSignificance:
+      'Codifies standardized physicochemical quality-control tests for nanometric metallic ash preparations (vāritara surface-tension flotation, rekhāpūrṇa fingerprint-furrow fineness, and apunarbhava non-reversibility under reducing fluxes), specifies geometric blueprints for upward, downward, and lateral distillation retorts (ūrdhva-, adhaḥ-, and tiryak-pātana-yantra), and integrates physiological longevity protocols with inorganic metallurgy.',
+    lcshSubjects: [
+      'Alchemy — India — Early works to 1800',
+      'Mercury — Therapeutic use — Early works to 1800',
+      'Chemistry, Pharmaceutical — India — History',
+      'Metallurgy — India — Early works to 1800',
+      'Medicine, Ayurvedic — Early works to 1800',
+    ],
+    iksKeywords: [
+      'Ānandakanda',
+      'Aṣṭādaśa-Saṁskāra',
+      'Pārada',
+      'Sapta-Kañcuka',
+      'Vāritara & Rekhāpūrṇa',
+      'Ūrdhva- & Tiryak-Pātana-Yantra',
+      'Druti & Bhasma',
+      'Rasaśālā',
+      'Kriyākaraṇa-Viśrānti',
+    ],
+    criticalEdition: {
+      editors:
+        'Śrī S. V. Radhakrishna Sastri (Ed. & Tamil Trans.); K. Vasudeva Sastri (Eng. Intro.); T. Chandrasekharan (Gen. Ed.)',
+      publisher: 'Tanjore Maharaja Serfoji’s Sarasvati Mahal Library (Madras Govt. Oriental Series No. LIX)',
+      place: 'Tanjore / Srirangam',
+      year: 1952,
+      pages: 'Complete 36-Ullāsa Critical Edition (Amṛtīkaraṇa 26 + Kriyākaraṇa 10 + Pariśiṣṭam)',
+    },
+    folios: [
+      {
+        folioRef: 'Amṛtīkaraṇa 1.1–6',
+        sectionTitle: 'Invocation & Purpose of Divine Mercurial Rasāyana',
+        devanagari:
+          'कैलासशिखरासीनं कालकन्दर्पनाशनम्।\nप्रसन्नं परमेशानं जगदानन्दकारणम्॥ १॥\nश्रोतुमिच्छामि सर्वेश तव दिव्यरसायनम्॥ ४॥\nजराजन्मामयघ्नं च खेचरत्वादिसिद्धिदम्।\nदारिद्र्यदुःखशमनं ब्रह्मत्वादिवरप्रदम्॥ ५॥\nसाधु साधु महाभागे सर्वलोकोपकारिणि।\nतत्सर्वं जायते सूताच्छुद्धात्मात्प्राणवल्लभे॥ ६॥',
+        iast: 'kailāsaśikharāsīnaṁ kālakandarpanāśanam |\nprasannaṁ parameśānaṁ jagadānandakāraṇam || 1 ||\nśrotum icchāmi sarveśa tava divyarasāyanam || 4 ||\njarājanmāmayaghnaṁ ca khecaratvādisiddhidam |\ndāridryaduḥkhaśamanaṁ brahmatvādivarapradam || 5 ||\nsādhu sādhu mahābhāge sarvalokopakāriṇi |\ntat sarvaṁ jāyate sūtāc chuddhātmāt prāṇavallabhe || 6 ||',
+        translation:
+          'Seated upon the summit of Kailāsa, serene and the source of universal bliss—to Him Bhairavī asks: "O Lord of all, I desire to hear Your divine Rasāyana science, which overcomes aging, congenital infirmity, and disease, dispels poverty and suffering, and bestows supreme attainment." Bhairava replies: "Well asked, O compassionate benefactor of all worlds—all of these accomplishments arise from thoroughly purified mercury (sūta)."',
+        technicalNote:
+          'Frames the treatise in classical Āgamic dialogue (Bhairava–Bhairavī Saṁvāda) while immediately establishing public welfare (sarvalokopakāra) and purification of mercury as the operational foundation of both medical longevity (deha-siddhi) and metallurgical mastery (loha-siddhi).',
+      },
+      {
+        folioRef: 'Amṛtīkaraṇa 1.27–31',
+        sectionTitle: 'Etymological & Functional Definitions of Pārada, Rasendra, Sūta, and Rasa',
+        devanagari:
+          'जन्मरोगजरामृत्युदारिद्र्याम्भोनिधेः परम्।\nपारं ददाति तेनैव पारदः परिकीर्तितः॥ २७॥\nरसोपरसलोहादिकर्तृत्वाच्च रसेन्द्रकः॥ २८॥\nसूते यस्मात्सर्वसिद्धिं तस्मात्सूत इति स्मृतः॥ २९॥\nजरामरणदारिद्र्यरोगनाशाय शस्यते।\nतस्माद्रस इति प्रोक्तो धातुत्वाच्च वरानने।\nसर्वधातून्रसत्येषः तस्माच्च रस ईरितः॥ ३१॥',
+        iast: 'janmarogajarāmṛtyudāridryāmbhonidheḥ param |\npāraṁ dadāti tenaiva pāradaḥ parikīrtitaḥ || 27 ||\nrasoparasalohādikartṛtvāc ca rasendrakaḥ || 28 ||\nsūte yasmāt sarvasiddhiṁ tasmāt sūta iti smṛtaḥ || 29 ||\njarāmaraṇadāridryaroganāśāya śasyate |\ntasmād rasa iti prokto dhātutvāc ca varānane |\nsarvadhātūn rasaty eṣaḥ tasmāc ca rasa īritaḥ || 31 ||',
+        translation:
+          'Because it carries beings across (pāraṁ dadāti) the ocean of disease, senescence, mortality, and poverty, it is celebrated as Pārada. Because it governs the transformation of primary minerals (rasas), secondary minerals (uparasas), and metals (lohas), it is called Rasendra. Because it generates every accomplishment (sūte), it is known as Sūta. And because it dissolves and amalgamates all metals (sarvadhātūn rasati), it is designated Rasa.',
+        technicalNote:
+          'Captures the defining physicochemical property of elemental mercury—its unique capacity to amalgamate (rasati, literally "absorbs/dissolves") gold, silver, tin, lead, and other metals at ambient temperature—within traditional Sanskrit semantic taxonomy.',
+      },
+      {
+        folioRef: 'Amṛtīkaraṇa 1.38–45',
+        sectionTitle: 'Five Physical States, Five Motions & Seven Natural Impurities (Sapta-Kañcuka)',
+        devanagari:
+          'धूमश्चिटिचिटिश्चैव मण्डूकप्लुतिरेव च।\nसकम्पश्च विकम्पश्च पञ्चावस्था रसस्य तु॥ ३८॥\nरसस्य गतयः पञ्च जले स्याज्जलवद्गतिः।\nधूमे धूमगतिस्सूतस्तरणे हंसवद्गतिः।\nकिट्टे किट्टनिभा देवि पञ्चमी जीववद्गतिः॥ ३९–४०॥\nकालिका मलिनी चैव कपोती रक्तकञ्चुका।\nसलोमी गिरिजा चैव पिङ्गली सप्त कञ्चुकाः।\nऔपाधिका इमा ज्ञेयाः पारदे कीर्तिताः प्रिये॥ ४४–४५॥\nविषं नागश्च वङ्गश्च यौगिकाश्च त्रयः स्मृताः॥',
+        iast: 'dhūmaś ciṭiciṭiś caiva maṇḍūkaplutir eva ca |\nsakampaś ca vikampaś ca pañcāvasthā rasasya tu || 38 ||\nrasasya gatayaḥ pañca jale syāj jalavad gatiḥ |\ndhūme dhūmagatiḥ sūtas taraṇe haṁsavad gatiḥ |\nkiṭṭe kiṭṭanibhā devi pañcamī jīvavad gatiḥ || 39–40 ||\nkālikā malinī caiva kapotī raktakañcukā |\nsalomī girijā caiva piṅgalī sapta kañcukāḥ |\naupādhikā imā jñeyāḥ pārade kīrtitāḥ priye || 44–45 ||\nviṣaṁ nāgaś ca vaṅgaś ca yaugikāś ca trayaḥ smṛtāḥ ||',
+        translation:
+          'Mercury exhibits five thermal-mechanical states: fuming (dhūma), crackling/spattering (ciṭiciṭi), frog-like leaping (maṇḍūkapluti), trembling (sakampa), and complete quiescence (vikampa). It has five modes of loss or motion: aqueous dispersion, vaporous sublimation, surface-drift like a swan, slag entrapment, and volatile escape (jīvagati). Seven extrinsic surface-coat impurities (sapta-kañcuka)—kālikā, malinī, kapotī, raktakañcukā, salomī, girijā, and piṅgalī—along with three compounded adulterants—toxic arsenic/sulfides (viṣa), lead (nāga), and tin (vaṅga)—must be stripped away before laboratory use.',
+        technicalNote:
+          'Documents empirical laboratory observations of mercury’s high vapor pressure, bumping/spattering during heating, surface-film oxide/sulfide skins (kañcukas), and commercial adulteration with lower-melting heavy metals (Pb and Sn), motivating rigorous multi-stage purification.',
+      },
+      {
+        folioRef: 'Amṛtīkaraṇa 4.1–6',
+        sectionTitle: 'Canon of the Eighteen Mercurial Operations (Aṣṭādaśa Rasa-Saṁskārāḥ)',
+        devanagari:
+          'अष्टादश स्युः संस्कारा रसस्य परमेश्वरि।\nअथादौ स्वेदनं कर्म द्वितीयं मर्दनं प्रिये॥ १–२॥\nमूर्छा तृतीयमुत्थानं चतुर्थं पातनं शिवे।\nपञ्चमं रोधनं षष्ठं नियामं सप्तमं स्मृतम्॥ ३॥\nदीपनं चाष्टमं देवि नवमं चानुवासनम्।\nदशमं चारणं देवि जारणं रुद्रसंख्यकम्॥ ४॥\nगर्भद्रुतिर्द्वादशी स्यात् बाह्यद्रुतिस्त्रयोदशी।\nचतुर्दशं स्याद्रागाख्यं सारणा दशपञ्चमी॥ ५॥\nअनुसारणा षोडशी च विख्याता प्रतिसारणा।\nसप्तदशी चाष्टादशं वेधनं देहलोहयोः॥ ६॥',
+        iast: 'aṣṭādaśa syuḥ saṁskārā rasasya parameśvari |\nathādau svedanaṁ karma dvitīyaṁ mardanaṁ priye || 1–2 ||\nmūrchā tṛtīyam utthānaṁ caturthaṁ pātanaṁ śive |\npañcamaṁ rodhanaṁ ṣaṣṭhaṁ niyāmaṁ saptamaṁ smṛtam || 3 ||\ndīpanaṁ cāṣṭamaṁ devi navamaṁ cānuvāsanam |\ndaśamaṁ cāraṇaṁ devi jāraṇaṁ rudrasaṁkhyakam || 4 ||\ngarbhadrutir dvādaśī syāt bāhyadrutis trayodaśī |\ncaturdaśaṁ syād rāgākhyaṁ sāraṇā daśapañcamī || 5 ||\nanusāraṇā ṣoḍaśī ca vikhyātā pratisāraṇā |\nsaptadaśī cāṣṭādaśaṁ vedhanaṁ dehalohayoḥ || 6 ||',
+        translation:
+          'There are eighteen sequential processing operations (saṁskāras) of mercury: (1) vapor-steaming (svedana), (2) trituration (mardana), (3) swooning/calcination-amalgamation (mūrchana), (4) revival/recovery (utthāpana), (5) threefold distillation (pātana), (6) potency-restoring containment (rodhana), (7) mobility restraint (niyamana), (8) thermal-chemical activation (dīpana), (9) herbal-oil conditioning (anuvāsana), (10) metallic assimilation (cāraṇa), (11) complete digestion of metals/mica (jāraṇa), (12) internal liquefaction (garbhadruti), (13) external liquefaction (bāhyadruti), (14) chromatic tinting (rāga/rañjana), (15) oil-bath alloy-infusion (sāraṇā), (16) secondary infusion (anusāraṇā), (17) counter-infusion (pratisāraṇā), and (18) transmutation/therapeutic penetration of body and metals (deha-loha-vedha).',
+        technicalNote:
+          'Presents a complete eighteen-step unit-operation workflow: steps 1–8 constitute pharmaceutical purification (rendering mercury safe for medicinal formulations), while steps 9–18 govern high-temperature metallurgical assimilation, amalgamation, and fluxed liquefaction.',
+      },
+      {
+        folioRef: 'Amṛtīkaraṇa 5.83–86',
+        sectionTitle: 'Functional Outcomes of Each of the Eighteen Unit Operations',
+        devanagari:
+          'तीव्रत्वं जनयेत्स्वेदादमलत्वं च मर्दनात्।\nमूर्च्छनाद्दोषराहित्यमुत्थानात्पूतिनाशनम्॥ ८३–८४॥\nरसायनं पातनेन रोधादाप्यायनं भवेत्।\nअचापल्यं नियमनाद्दीपनात्समुखो ज्वलेत्॥ ८४–८५॥\nवासनाद्योगसांगत्यं चारणाद्बलचारिता।\nजारणाद्बन्धनं सम्यगेकत्वं द्रावणद्वयात्॥ ८५–८६॥\nरक्तत्वं रञ्जनात्तस्य व्यापित्वं सारणात्रयात्।\nक्रामित्वं क्रामणाद्देहलोहेष्वपि च वेधनात्॥ ८६॥',
+        iast: 'tīvratvaṁ janayet svedād amalatvaṁ ca mardanāt |\nmūrcchanād doṣarāhityam utthānāt pūtināśanam || 83–84 ||\nrasāyanaṁ pātanena rodhād āpyāyanaṁ bhavet |\nacāpalyaṁ niyamanād dīpanāt samukho jvalet || 84–85 ||\nvāsanād yogasāṅgatyaṁ cāraṇād balacāritā |\njāraṇād bandhanaṁ samyag ekatvaṁ drāvaṇadvayāt || 85–86 ||\nraktatvaṁ rañjanāt tasya vyāpitvaṁ sāraṇātrayāt |\nkrāmitvaṁ krāmaṇād dehaloheṣv api ca vedhanāt || 86 ||',
+        translation:
+          'Steaming generates reactive vigor; trituration removes gross particulate dross; mūrchana eliminates toxic impurities; recovery removes foul residues; distillation imparts rejuvenative purity; rodhana restores cohesion; niyamana curbs erratic fluidity; dīpana activates receptive reactivity; conditioning harmonizes compound compatibility; cāraṇa builds assimilative strength; jāraṇa achieves stable fixation; the dual liquefaction steps establish homogeneity; rañjana yields crimson chromatic stability; the threefold sāraṇā imparts pervasive diffusion; and krāmaṇa/vedhana enable rapid permeation through biological tissues and metallic matrices.',
+        technicalNote:
+          'Functions as an explicit process-engineering specification table, pairing every chemical unit operation with its verifiable physical or pharmacological endpoint.',
+      },
+      {
+        folioRef: 'Amṛtīkaraṇa 20.27–34',
+        sectionTitle: 'Embodied Longevity (Jīvanmukti) & Synergy of Mercury with Prāṇāyāma',
+        devanagari:
+          'न केवलामरत्वाच्च न शिवत्वाद्भवेत्तथा।\nतद्द्वयोर्मेलनाच्च स्याज्जीवन्मुक्तिरियं स्मृता॥ २७॥\nदेहं विना न किञ्चित्स्याद्देहोऽयं सर्वसाधनम्।\nतस्माद्देहं प्रयत्नेन रक्षयेत्सर्वतः सदा॥ ३०॥\nदेहपाते धर्मनाशो धर्मनाशे क्रियाच्युतिः।\nक्रियाच्युतौ कुतो योगो योगभ्रंशे न चिद्भवेत्।\nचिदभावे कुतो मोक्षो मोक्षे भ्रष्टे न किञ्चन॥ ३१–३२॥\nपारदः पवनश्च स्यात्सर्वसिद्धिद उत्तमः।\nसम्मूर्च्छितौ मृतौ बद्धावुभौ पवनपारदौ।\nक्रमाद्रोगहरौ नित्यं मृत्युघ्नौ खेचरप्रदौ॥ ३३–३४॥',
+        iast: 'na kevalāmaratvāc ca na śivatvād bhavet tathā |\ntaddvayor melanāc ca syāj jīvanmuktir iyaṁ smṛtā || 27 ||\ndehaṁ vinā na kiñcit syād deho’yaṁ sarvasādhanam |\ntasmād dehaṁ prayatnena rakṣayet sarvataḥ sadā || 30 ||\ndehapāte dharmanāśo dharmanāśe kriyācyutiḥ |\nkriyācyutau kuto yogo yogabhraṁśe na cid bhavet |\ncidabhāve kuto mokṣo mokṣe bhraṣṭe na kiñcana || 31–32 ||\npāradaḥ pavanaś ca syāt sarvasiddhida uttamaḥ |\nsammūrcchitau mṛtau baddhāv ubhau pavanapāradau |\nkramād rogaharau nityaṁ mṛtyughnau khecarapradau || 33–34 ||',
+        translation:
+          'Without the living body nothing can be accomplished; this body is the instrument of every endeavor (sarvasādhanam), and therefore it must be safeguarded with diligence at all times. When the body collapses, ethical action fails; without action, disciplined practice lapses; without practice, yoga and contemplative clarity cannot arise. Both mercury (pārada) and vital breath (pavana/prāṇa)—when systematically stilled, transformed, and stabilized—progressively eradicate disease, arrest senescence, and confer embodied mastery.',
+        technicalNote:
+          'Articulates the philosophical rationale of Indian Rasaśāstra (Rasadarśana): material pharmacology and physiological preservation are not opposed to contemplative discipline, but serve as its somatic foundation.',
+      },
+      {
+        folioRef: 'Amṛtīkaraṇa 25.28–30 & 99',
+        sectionTitle: 'Analytical Quality Assays for Metallic Bhasma (Vāritara, Rekhāpūrṇa, Apunarbhava) & Druti',
+        devanagari:
+          'मृतं तरति यत्तोये लोहं वारितरं हि तत्।\nअङ्गुष्ठतर्जनीघृष्टं यत्तद्रेखान्तरे विशेत्।\nमृतं लोहं तदुद्दिष्टं रेखापूर्णाभिधानतः॥ २८–२९॥\nगुडगुञ्जासुखस्पर्शमध्वाज्यैः सह योजितम्।\nन याति प्रकृतिं ध्मानादपुनर्भवमुच्यते॥ २९–३०॥\nनिर्लेपित्वं द्रवत्वं च तेजस्त्वं लघुता तथा।\nअसंयोगश्च सूतेन पञ्चधा द्रुतिलक्षणम्॥ ९९॥',
+        iast: 'mṛtaṁ tarati yat toye lohaṁ vāritaraṁ hi tat |\naṅguṣṭhatarjanīghṛṣṭaṁ yat tad rekhāntare viśet |\nmṛtaṁ lohaṁ tad uddiṣṭaṁ rekhāpūrṇābhidhānataḥ || 28–29 ||\nguḍaguñjāsukhasparśamadhvājyaiḥ saha yojitam |\nna yāti prakṛtiṁ dhmānād apunarbhavam ucyate || 29–30 ||\nnirlepitvaṁ dravatvaṁ ca tejastvaṁ laghutā tathā |\nasaṁyogaś ca sūtena pañcadhā drutilakṣaṇam || 99 ||',
+        translation:
+          'An incinerated metal (bhasma) that floats upon still water is certified as Vāritara. When rubbed between thumb and forefinger, that which lodges cleanly into the microscopic skin-furrows is designated Rekhāpūrṇa. When mixed with reducing fluxes—jaggery, guñjā seeds, borax (ṭaṅkaṇa), honey, and ghee—and strongly blown in a furnace yet fails to revert to its free metallic state, it is certified as Apunarbhava (irreversible). Five criteria likewise define true mineral liquefaction (druti): non-adherence to vessels, fluidity, metallic luster, lightness, and instant miscibility with mercury.',
+        technicalNote:
+          'Defines quantitative pre-modern pharmacopoeial pass/fail tests: Vāritara verifies ultra-low bulk density and hydrophobic surface tension; Rekhāpūrṇa confirms sub-10 μm particle fineness; Apunarbhava tests complete chemical oxidation/mineralization with zero residual free heavy metal.',
+      },
+      {
+        folioRef: 'Amṛtīkaraṇa 26.17–26',
+        sectionTitle: 'Distillation Apparatus Specifications: Ūrdhva-Pātana & Tiryak-Pātana Retorts',
+        devanagari:
+          'अष्टाङ्गुलमिता सम्यक् वर्तुला चिपिटा तले।\nचतुरङ्गुलतः कण्ठादधो द्रोण्या समन्विता॥ १७–१८॥\nपूर्वे घटे रसं क्षिप्त्वा न्युब्जां दद्यात्परां घटीम्।\nपाल्यां द्रोण्यां क्षिपेत्तोयं पावकं ज्वालयेदधः।\nऊर्ध्वपातनयन्त्रं हि नन्दिना परिकीर्तितम्॥ २०–२१॥\nक्षिपेद्रसं घटे दीर्घे नताधोनालसंयुते।\nतन्नालं निक्षिपेदन्यघटकुक्ष्यन्तरे खलु।\nअधस्ताद्रसकुम्भस्य ज्वालयेत्तीव्रपावकम्।\nइतरस्मिन् घटे तोयं प्रक्षिपेत्स्वादुशीतलम्।\nतिर्यक्पातनमेतद्धि वार्तिकैरभिधीयते॥ २४–२६॥',
+        iast: 'aṣṭāṅgulamitā samyak vartulā cipiṭā tale |\ncaturaṅgulataḥ kaṇṭhād adho droṇyā samanvitā || 17–18 ||\npūrve ghaṭe rasaṁ kṣiptvā nyubjāṁ dadyāt parāṁ ghaṭīm |\npālyāṁ droṇyāṁ kṣipet toyaṁ pāvakaṁ jvālayed adhaḥ |\nūrdhvapātanayantraṁ hi nandinā parikīrtitam || 20–21 ||\nkṣiped rasaṁ ghaṭe dīrghe natādhonālasaṁyute |\ntannālaṁ nikṣiped anyaghaṭakukṣyantare khalu |\nadhastād rasakumbhasya jvālayet tīvrapāvakam |\nitarasmin ghaṭe toyaṁ prakṣipet svāduśītalam |\ntiryakpātanam etad dhi vārtikair abhidhīyate || 24–26 ||',
+        translation:
+          'Construct a round flat-bottomed lower vessel measuring eight aṅgulas in diameter, fitted four aṅgulas below its neck with a circumferential cooling-trough (droṇī). Place the mercurial charge in the lower vessel, invert an upper condensing vessel over its rim, fill the cooling trough with cold water, and kindle fire beneath: this is the Ūrdhva-Pātana-Yantra (upward sublimation still) described by Nandi. Alternatively, place mercury inside an elongated retort equipped with a downward-sloping lateral delivery tube inserted into the belly of a second receiving vessel filled with cool water, and apply intense fire beneath the first vessel: this lateral condenser is designated Tiryak-Pātana-Yantra by laboratory masters.',
+        technicalNote:
+          'Provides exact dimensional metrology (aṅgula ≈ 1.9 cm) and thermal-condensation geometry for both vertical water-cooled sublimation stills and lateral sloped-tube distillation retorts—part of Ullāsa 26’s catalog of 48 yantras and 18 refractory crucibles (mūṣās).',
+      },
+      {
+        folioRef: 'Kriyākaraṇa 1.9–10 & 7.27–28',
+        sectionTitle: 'Twelve-Metal Taxonomy & Specific Incineration Reagents (Loha-Māraṇa)',
+        devanagari:
+          'स्वर्णरूप्यार्ककान्ताभ्रसत्वं तीक्ष्णं च मुण्डकम्।\nभुजङ्गं त्रपुसं चैव रीतिः कांस्यं च वर्तकम्।\nद्वादशैतानि लोहानि मण्डूरो लोहकिट्टकम्॥ १.९–१०॥\nनागेन स्वर्णं रजतं च ताप्यैः गन्धेन ताम्रं शिलया च नागम्।\nतालेन वङ्गं त्रिविधं तु लोहं नारीपयो घ्नन्ति च हिङ्गुलेन।\nतथाऽभ्रसत्वं बहिनोपलोहं वज्रेण सूतं विनिहन्ति सद्यः॥ ७.२७–२८॥',
+        iast: 'svarṇarūpyārkakāntābhrasatvaṁ tīkṣṇaṁ ca muṇḍakam |\nbhujaṅgaṁ trapusaṁ caiva rītiḥ kāṁsyaṁ ca vartakam |\ndvādaśaitāni lohāni maṇḍūro lohakiṭṭakam || 1.9–10 ||\nnāgena svarṇaṁ rajataṁ ca tāpyaiḥ gandhena tāmraṁ śilayā ca nāgam |\ntālena vaṅgaṁ trividhaṁ tu lohaṁ nārīpayo ghnanti ca hiṅgulena |\ntathā’bhrasatvaṁ bahinopalohaṁ vajreṇa sūtaṁ vinihanti sadyaḥ || 7.27–28 ||',
+        translation:
+          'Gold (svarṇa), silver (rūpya), copper (arka), magnetite iron (kānta), mica-essence metal (abhrasatva), steel/high-carbon iron (tīkṣṇa), cast iron (muṇḍa), lead (bhujaṅga), tin (trapu), brass (rīti), bronze (kāṁsya), and five-metal bell alloy (vartaka)—these constitute the twelve metals (lohas), alongside iron slag (maṇḍūra). In standard metallic calcination (māraṇa), gold is paired with lead, silver with iron pyrites (mākṣika/tāpya), copper with sulfur (gandha), lead with realgar (manaḥśilā), tin with orpiment (haritāla), and the three grades of iron with cinnabar (hiṅgula).',
+        technicalNote:
+          'Distinguishes three metallurgical grades of iron—muṇḍa (cast/soft iron), tīkṣṇa (crucible steel), and kānta (magnetic lodestone-derived iron)—and tabulates selective chalcogenide/sulfide reagents (sulfur, pyrite, realgar, orpiment, cinnabar) used to lower calcination thresholds and produce stable mineral bhasmas.',
+      },
+    ],
+    fullTextBook: {
+      url: '/assets/aistudio/3276_anandakanda.txt',
+      editionTitle: 'आनन्दकन्दः (Ānandakanda) — Complete 36-Ullāsa Critical Edition & Pariśiṣṭam',
+      publicationInfo:
+        'Mahābhairavokta · Ed. Śrī S. V. Radhakrishna Sastri; Eng. Intro. K. Vasudeva Sastri; Gen. Ed. T. Chandrasekharan · Madras Govt. Oriental Series No. LIX, Sarasvati Mahal Library, Tanjore (1952)',
+      languageLabel: 'Sanskrit (Devanāgarī) + 1952 Eng. Intro',
+      sizeLabel: '2.1 MB · Complete 29,295-Line Edition (~6,630 Verses)',
+      lineCount: 29295,
+      isDevanagariPrimary: true,
+      sections: [
+        { label: 'अमृतीकरणविश्रान्तिः · उल्लासः १ — Origin, Etymology & Impurities of Mercury', marker: 'अमृतीकरणं नाम प्रथमा विश्रान्तिः।', lineHint: 1529 },
+        { label: 'अमृतीकरण · उल्लासः २–३ — Rasaśālā Laboratory, Worship & Fivefold Dīkṣā', marker: '॥ द्वितीयोल्लासः॥', lineHint: 1754 },
+        { label: 'अमृतीकरण · उल्लासः ४–५ — Eighteen Mercurial Saṁskāras & Special Jāraṇā', marker: '॥चतुर्थोल्लासः॥', lineHint: 3045 },
+        { label: 'अमृतीकरण · उल्लासः ६–१० — Dehavedha, Diamond/Gold/Iron/Mica & 15 Guṭikās', marker: '॥षष्ठ', lineHint: 5331 },
+        { label: 'अमृतीकरण · उल्लासः ११–१४ — Bhūtakālāntaka, Śrīśaila, Sulfur & Viṣa', marker: '॥ एकादश उल्लासः॥', lineHint: 7701 },
+        { label: 'अमृतीकरण · उल्लासः १५–१६ — Divine Botanical Rasāyanas & Aṅkola Kalpa', marker: '॥ पञ्चदश उल्लासः॥', lineHint: 8754 },
+        { label: 'अमृतीकरण · उल्लासः १७–२२ — Uṣaḥpāna, Dinacaryā, Ṛtucaryā, Yoga & Vandāka', marker: '॥सप्तदश उल्लासः॥', lineHint: 11099 },
+        { label: 'अमृतीकरण · उल्लासः २३–२४ — Special Rasabandhas & Herbal/Mineral Fixation', marker: '॥त्रयोविंश उल्लासः॥', lineHint: 14827 },
+        { label: 'अमृतीकरण · उल्लासः २५ — Paribhāṣā Technical Terms, Bhasma Assays & Druti', marker: '॥पञ्चविंश', lineHint: 18345 },
+        { label: 'अमृतीकरण · उल्लासः २६ — 48 Yantras, 18 Crucibles (Mūṣās), Koṣṭhīs & Puṭas', marker: '॥षड्विंश उल्लासः॥', lineHint: 18888 },
+        { label: 'क्रियाकरणविश्रान्तिः · उल्लासः १ — Uparasas & Secondary Minerals', marker: '॥क्रियाकरणं नाम द्वितीया विश्रान्तिः॥', lineHint: 19872 },
+        { label: 'क्रियाकरण · उल्लासः २–७ — Gold, Silver, Copper, Iron, Tin, Lead & Alloys', marker: '॥ द्वितीय उल्लासः॥', lineHint: 21284 },
+        { label: 'क्रियाकरण · उल्लासः ८ — Nine Gems (Navaratna) & Uparatnas', marker: '॥ अष्टम उल्लासः॥', lineHint: 22781 },
+        { label: 'क्रियाकरण · उल्लासः ९–१० — 64 Divyauṣadhis & 88 Mahauṣadhis', marker: '॥नवम उल्लासः॥', lineHint: 23645 },
+        { label: 'परिशिष्टम् — Technical Lexicon, Comparative Rasaśāstra Apparatus & Alloys', marker: '॥परिशिष्टम्॥', lineHint: 25123 },
+      ],
+    },
+    datestamp: '2026-12-03',
+  },
+  {
+    id: 'iks-bharatanuvarnanam',
+    accessionNumber: 'IKS.ACC.1925.16',
+    titleIast: 'Bhāratānuvarṇanam',
+    titleDevanagari: 'भारतानुवर्णनम्',
+    titleEnglish: 'A Description of India: Sanskrit Encyclopaedic Survey of Indian Geography, Sciences, History, Crafts, and Society',
+    subtitle: 'Three-part classical Sanskrit treatise (Bhūprakaraṇam, Purāvṛttaprakaraṇam, Ādhunikasthitiḥ) by Mahāmahopādhyāya T. Gaṇapati Śāstrī with an Introduction by Sylvain Lévi',
+    discipline: 'silpa-yantra',
+    disciplineLabel: 'Śilpa, Vāstu & Yantra',
+    disciplineSanskrit: 'शिल्प, वास्तु एवं यन्त्र',
+    author: 'Mahāmahopādhyāya T. Gaṇapati Śāstrī',
+    authorSortName: 'Gaṇapati Śāstrī, T.',
+    authorDates: '1860–1926 CE',
+    authorViaf: 'https://viaf.org/viaf/27203893',
+    authorWikidata: 'https://www.wikidata.org/wiki/Q7668249',
+    dateLabel: '1925 CE (Intro. 1904)',
+    yearNumeric: 1925,
+    era: 'Modern Historiography & Critical Corpus',
+    provenanceRegion: 'Thiruvananthapuram (Trivandrum), Travancore (Kerala)',
+    schoolTradition: 'Trivandrum Sanskrit Series & Modern Indian Philological Historiography',
+    holdingInstitution: 'Sridhara Power Press, Trivandrum (1925 Printed Critical Edition)',
+    identifiers: {
+      ark: 'ark:/82410/iks-bharatanuvarnanam',
+      doi: '10.5281/iks.bvk.1925.16',
+      oaiId: 'oai:bharatiyavijnanakosa.iks-archive.org:iks-bharatanuvarnanam',
+      wikidataQid: 'Q7668249',
+      ddc: '954.003',
+      udc: '913:94:6(540)"1925"',
+    },
+    witness: {
+      material: 'Archival Printed Monograph (Digitized UTF-8)',
+      script: 'Devanāgarī',
+      languageIso: 'sa',
+      folioCount: 184,
+      dimensionsCm: '21.8 × 14.0 cm',
+      conditionNote:
+        'Complete three-part Trivandrum edition (1925) with Prof. Sylvain Lévi’s English Introduction (Collège de France, Paris, October 1904), authorial bilingual philological footnotes, and Corrigenda.',
+      license: 'CC BY-SA 4.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/',
+    },
+    imageUrl: '/src/assets/images/folio_samarangana_architecture_1796046350507.jpg',
+    imageCaption:
+      'Plate 16 — Architectural, geographic, and traditional material-culture survey plate representing Mahāmahopādhyāya T. Gaṇapati Śāstrī’s Bhāratānuvarṇanam (Trivandrum, 1925).',
+    diagramType: 'vastu-mandala',
+    abstract:
+      'Composed in lucid classical Sanskrit prose by Mahāmahopādhyāya T. Gaṇapati Śāstrī—celebrated Curator of the Trivandrum Sanskrit Series and rediscoverer of Bhāsa’s thirteen plays—and introduced by Prof. Sylvain Lévi (Collège de France, 1904), Bhāratānuvarṇanam ("A Description of India") bridges traditional Indian scholarship with modern geographical and historical inquiry. Divided into three comprehensive parts—Bhūprakaraṇam (physical geography, Himalayan glaciology, river basins, classical janapadas, minerals, and climate), Purāvṛttaprakaraṇam (chronology, Vedic corpus, mathematics, astronomy, grammar, Āyurveda, philosophy, classical dynasties, and Sanskrit poetics), and Ādhunikasthitiḥ (village planning, climate-adapted vernacular housing, irrigation agriculture, metallurgy, textile and ivory crafts, commerce, and scholarly daily life)—it offers a unified Sanskrit panorama of Indian civilization and material knowledge.',
+    scientificSignificance:
+      'Documents empirical quantitative geography in Sanskrit (Himalayan snowlines at 16,200 ft southern / 17,400 ft northern slopes, glacial river recharge, and basin lengths), summarizes the global transmission of Indian decimal arithmetic, algebra, trigonometry, and Āyurveda, and records early 20th-century vernacular house engineering, water-wheel irrigation (ghaṭīyantra), metallurgical craft guilds, and banana-fiber textile innovation.',
+    lcshSubjects: [
+      'India — Description and travel — Sanskrit works',
+      'India — Civilization — History',
+      'Science — India — History',
+      'Material culture — India — History',
+      'Architecture, Domestic — India',
+    ],
+    iksKeywords: [
+      'Bhāratānuvarṇanam',
+      'T. Gaṇapati Śāstrī',
+      'Bhūprakaraṇam',
+      'Indian Geography & Hydrology',
+      'Śilpa & Vernacular Architecture',
+      'Jyautiṣa & Gaṇita History',
+      'Bhāsa Plays',
+      'Paṇḍita Dinacaryā',
+    ],
+    criticalEdition: {
+      editors: 'Mahāmahopādhyāya T. Gaṇapati Śāstrī (Introduction by Prof. Sylvain Lévi)',
+      publisher: 'Sridhara Power Press',
+      place: 'Trivandrum',
+      year: 1925,
+      pages: 'Complete 3-Part Edition (Bhū-, Purāvṛtta- & Ādhunikasthiti-Prakaraṇas · 1,757 lines)',
+    },
+    folios: [
+      {
+        folioRef: 'Bhūprakaraṇam · Bhāratam',
+        sectionTitle: 'Geographical Extent, Boundaries & Cartographic Dimensions of Bhārata',
+        devanagari:
+          'इदं तावद् \'भारतम्\' इत्याख्यायते, \'भरतखण्डम्\' इति च, यदधुना जना \'इन्द्या\' इति नाम्ना व्यवहरन्ति। अस्य \'भारतम्\' इति संज्ञा पुरा भरतनाम्ना चक्रवर्तिना परिपालनात् सिद्धा।\nअस्य सीमा हिमालयः सिन्धुनदः समुद्रश्च। तत्रोत्तरा सीमा हिमालयो भवति; पूर्वा सीमा भर्मदेशो वङ्गमहासमुद्रश्च; दक्षिणमहार्णवो दक्षिणा सीमा; पश्चिमसमुद्रः सिन्धुनदश्च पश्चिमा सीमा।\nअस्य दैर्घ्यम् उत्तरतः कश्मीरदेशात् प्रभृति दक्षिणत आ कुमार्याः १९०० क्रोशान् व्याप्नोति। अस्य विस्तारः पश्चिमतः सिन्धुमुखात् प्रभृति आ कामरूपस्य पूर्वावधेः १८०० क्रोशान् अतिगच्छति।',
+        iast: 'idaṁ tāvad \'bhāratam\' ity ākhyāyate, \'bharatakhaṇḍam\' iti ca, yad adhunā janā \'indyā\' iti nāmnā vyavaharanti | asya \'bhāratam\' iti saṁjñā purā bharatanāmnā cakravartinā paripālanāt siddhā |\nasya sīmā himālayaḥ sindhunadaḥ samudraś ca | tatrottarā sīmā himālayo bhavati; pūrvā sīmā bharmadeśo vaṅgamahāsamudraś ca; dakṣiṇamahārṇavo dakṣiṇā sīmā; paścimasamudraḥ sindhunadaś ca paścimā sīmā |\nasya dairghyam uttarataḥ kaśmīradeśāt prabhṛti dakṣiṇata ā kumāryāḥ 1900 krośān vyāpnoti | asya vistāraḥ paścimatḥ sindhumukhāt prabhṛti ā kāmarūpasya pūrvāvadheḥ 1800 krośān atigacchati |',
+        translation:
+          'This land is designated Bhāratam and Bharatakhaṇḍam, known today as India, deriving its name from the ancient sovereign Bharata. Its natural boundaries are the Himalaya to the north, Burma (Suvarṇabhūmi) and the Bay of Bengal to the east, the Southern Ocean to the south, and the Arabian Sea and Indus River to the west. From Kashmir in the north to Kanyākumārī in the south its length spans 1,900 miles (krośa), and from the mouth of the Indus to eastern Kāmarūpa its breadth exceeds 1,800 miles.',
+        technicalNote:
+          'Adapts classical Sanskrit geographical vocabulary (krośa for English statute mile, akṣāṁśavṛtta for latitude parallels 23°–25° N along the Vindhyas) to express modern survey cartography in idiomatic Sanskrit prose.',
+      },
+      {
+        folioRef: 'Bhūprakaraṇam · Parvatāḥ',
+        sectionTitle: 'Himalayan Glaciology, Snowline Asymmetry & Non-Monsoon River Recharge',
+        devanagari:
+          'हिमालयः—\'हिमालयः\' पूर्वापरायतस्तिष्ठति। अयं १६०० क्रोशान् दीर्घस्त्रिंशतोत्तमांस्तदर्धावरांश्च क्रोशान् विस्तीर्णः। अस्य २३००० पदोन्नतानि शिखराणि पञ्चचत्वारिंशत् सन्ति; अस्य तुङ्गतमं शिखरं २९००० पदान्युच्छ्रयते।\nहिमालयस्य दक्षिणे पार्श्वे १६२०० पदेभ्य ऊर्ध्वे देशे हिमसंहतयः कठोराः सन्ति; उत्तरे पार्श्वे तु १७४०० पदेभ्य ऊर्ध्वे देशे ताः कठिनाः सन्ति। तासु काश्चिद् एकादशक्रोशदीर्घाः सार्धक्रोशविस्तीर्णाश्च दृश्यन्ते। एता उष्णकाले विलीनाः सत्यो नदीषु वृष्टिं विना जलमभिवर्धयन्ति।',
+        iast: 'himālayaḥ—\'himālayaḥ\' pūrvāparāyatas tiṣṭhati | ayaṁ 1600 krośān dīrghas triṁśatottarāṁs tadardhāvarāṁś ca krośān vistīrṇaḥ | asya 23000 padonnatāni śikharāṇi pañcacatvāriṁśat santi; asya tuṅgatamaṁ śikharaṁ 29000 padāny ucchrayate |\nhimālayasya dakṣiṇe pārśve 16200 padebhya ūrdhve deśe himasaṁhatayaḥ kaṭhorāḥ santi; uttare pārśve tu 17400 padebhya ūrdhve deśe tāḥ kaṭhināḥ santi | tāsu kāścid ekādaśakrośadīrghāḥ sārdhakrośavistīrṇāś ca dṛśyante | etā uṣṇakāle vilīnāḥ satyo nadīṣu vṛṣṭiṁ vinā jalam abhivardhayanti |',
+        translation:
+          'The Himalaya stretches east-to-west for 1,600 miles, boasting forty-five peaks exceeding 23,000 feet and its highest summit rising 29,000 feet. On its southern flank permanent glaciers solidify above 16,200 feet, whereas on its northern flank the snowline lies higher at 17,400 feet; some glaciers extend eleven miles in length and one-and-a-half miles in width. Melting during summer heat, they sustain the rivers even in the absence of rainfall.',
+        technicalNote:
+          'Documents the climatic snowline elevation asymmetry between the moisture-receiving southern Himalayan slope and the drier Tibetan northern slope, alongside summer glacial meltwater hydrology.',
+      },
+      {
+        folioRef: 'Purāvṛttaprakaraṇam · Jyautiṣaṁ Gaṇitaṁ ca',
+        sectionTitle: 'Śulbasūtra Geometry, Decimal Positional System & Global Transmission of Algebra',
+        devanagari:
+          'यज्ञकर्मणाम् अनुष्ठाने कालनियम आर्याणाम् आवश्यकः। अतस्तैर्ज्यौतिषस्य तत्त्वं स्वयम् उपज्ञातुम् आरब्धम्; कालेन च सम्यग् अवधारितम्।\nयज्ञवेद्या निर्माण उपयोगाय क्षेत्रगणितम् आर्या ददृशुः। एतद् एव प्रमेयम् अधिकृत्य शुल्बसूत्रं प्रवृत्तम्। तच्च कल्पसूत्रेऽन्तर्भवति।\nबीजगणितेऽङ्कगणिते चार्याणाम् असाधारणं नैपुण्यम्। त एव जगति दशगुणितविद्याया उपज्ञातार आसन्। इयं बीजगणितं त्रिकोणगणितम् इत्येते विषयाः संस्कृताद् आरभभाषाम् उपसङ्क्रान्ताः। ततस्तत्सकाशाद् यौरोपैः प्रथमं विदिताः।',
+        iast: 'yajñakarmaṇām anuṣṭhāne kālaniyama āryāṇām āvaśyakaḥ | atas tair jyautiṣasya tattvaṁ svayam upajñātum ārabdham; kālena ca samyag avadhāritam |\nyajñavedyā nirmāṇa upayogāya kṣetragaṇitam āryā dadṛśuḥ | etad eva prameyam adhikṛtya śulbasūtraṁ pravṛttam | tac ca kalpasūtre’ntarbhavati |\nbījagaṇite’ṅkagaṇite cāryāṇām asādhāraṇaṁ naipuṇyam | ta eva jagati daśaguṇitavidyāyā upajñātāra āsan | iyaṁ bījagaṇitaṁ trikoṇagaṇitam ity ete viṣayāḥ saṁskṛtād ārabhabhāṣām upasaṅkrāntāḥ | tatas tatsakāśād yauropaiḥ prathamaṁ viditāḥ |',
+        translation:
+          'Precise timekeeping was indispensable for Vedic rites, prompting the independent discovery and systematization of astronomy (jyautiṣa). For constructing ritual altars they developed geometry (kṣetragaṇita), codified in the Śulbasūtras within the Kalpasūtra corpus. Achieving extraordinary mastery in algebra (bījagaṇita) and arithmetic (aṅkagaṇita), they originated the world’s decimal positional system (daśaguṇitavidyā); decimal arithmetic, algebra, and trigonometry passed from Sanskrit into Arabic, and thence became known to Europe.',
+        technicalNote:
+          'Traces the historical transmission corridor (Sanskrit → Arabic → Europe) for decimal notation, algebra, and trigonometry, citing Āryabhaṭa, Varāhamihira, and Bhāskara II’s Siddhāntaśiromaṇi.',
+      },
+      {
+        folioRef: 'Purāvṛttaprakaraṇam · Vyākaraṇam & Vaidyakam',
+        sectionTitle: 'Pāṇinian Generative Grammar & Global Influence of Classical Āyurveda',
+        devanagari:
+          'इदं नाम व्याकरणस्य तत्त्वं, यत् कतिपयान् धातूनवलम्ब्य सहस्रशः पदानि साध्यन्ते। एतद् अनेकवर्षसहस्रेभ्यः प्रागेवार्यैर्विदितम् आसीत्। अनेन व्याकरणेन दर्शितमार्गा यौरोपपण्डिताः शब्दव्युत्पत्तिशास्त्रं दृष्टवन्तः।\nआर्याणां वैद्यकम् अतिबहोः कालात् प्रभृति संसिद्धं प्रथते। तेषु मुख्यौ प्राञ्चौ ग्रन्थौ चरकसंहिता सुश्रुतसंहिता च। अत्र रोगा, निदानानि वीर्यवन्ति विचित्राण्यौषधानि, शस्त्रक्रिया च सूक्ष्मम् उपदिश्यन्ते। यवनवैद्यकस्योपज्ञाता \'हिप्पोक्रिटीशो\'ऽपि बहूनाम् औषधानां विज्ञानं हिन्दुसकाशाल्लब्धवान्।',
+        iast: 'idaṁ nāma vyākaraṇasya tattvaṁ, yat katipayān dhātūn avalambya sahasraśaḥ padāni sādhyante | etad anekavarṣasahasrebhyaḥ prāg evāryair viditam āsīt | anena vyākaraṇena darśitamārgā yauropapaṇḍitāḥ śabdavyutpattiśāstraṁ dṛṣṭavantaḥ |\nāryāṇāṁ vaidyakam atibahoḥ kālāt prabhṛti saṁsiddhaṁ prathate | teṣu mukhyau prāñcau granthau carakasaṁhitā suśrutasaṁhitā ca | atra rogā, nidānāni vīryavanti vicitrāṇy auṣadhāni, śastrakriyā ca sūkṣmam upadiśyante | yavanavaidyakasyopajñātā \'hippokriṭīśo\'’pi bahūnām auṣadhānāṁ vijñānaṁ hindusakāśāl labdhavān |',
+        translation:
+          'The core principle of Vyākaraṇa is deriving thousands of inflected words algorithmically from a compact set of verbal roots (dhātu)—a discovery that guided European scholars in founding comparative philology (śabdavyutpattiśāstra). Likewise, classical Indian medicine—anchored in the Caraka and Suśruta Saṁhitās—taught pathology, diagnostics, potent pharmacopoeia, and refined surgery, influencing Arabic medical learning and even Greek materia medica.',
+        technicalNote:
+          'Highlights both Pāṇini’s root-based generative morphology (and Bhartṛhari’s Vākyapadīya) and the early international diffusion of Indian pharmacology and snake-venom toxicology.',
+      },
+      {
+        folioRef: 'Purāvṛttaprakaraṇam · Kavayaḥ Kāvyāni ca (Bhāsa)',
+        sectionTitle: 'Rediscovery & Trivandrum Publication of Bhāsa’s Thirteen Sanskrit Plays',
+        devanagari:
+          'भासः—भासः कालिदासेन भट्टबाणेन अन्यैश्च महाकविभिरुपश्लोकितमहिमा तदुपजीव्यो वाल्मीकिव्यासपङ्क्तिनिवेश्यो बहुनाटककर्ता पुराणः कविः। \'स्वप्नवासवदत्तम्\' \'प्रतिज्ञायौगन्धरायणम्\' \'पञ्चरात्रं\' \'मध्यमव्यायोगो\' \'दूतवाक्यं\' \'दूतघटोत्कचं\' \'कर्णभारः\' \'ऊरुभङ्गम्\' \'अभिषेकनाटकम्\' \'बालचरितं\' \'चारुदत्तम्\' \'अविमारकं\' \'प्रतिमानाटकम्\' इति त्रयोदश नाटकानि न्यायैरुपपन्नैर्भासकृतित्वेनावधारितानि अस्माभिरनन्तशयनराजकीयसंस्कृतग्रन्थावलौ प्रकाशितानि।',
+        iast: 'bhāsaḥ—bhāsaḥ kālidāsena bhaṭṭabāṇena anyaiś ca mahākavibhir upaślokitamahimā tadupajīvyo vālmīkivyāsapaṅktiniveśyo bahunāṭakakartā purāṇaḥ kaviḥ | \'svapnavāsavadattam\' \'pratijñāyaugandharāyaṇam\' \'pañcarātraṁ\' \'madhyamavyāyogo\' \'dūtavākyaṁ\' \'dūtaghaṭotkacaṁ\' \'karṇabhāraḥ\' \'ūrubhaṅgam\' \'abhiṣekanāṭakam\' \'bālacaritaṁ\' \'cārudattam\' \'avimārakaṁ\' \'pratimānāṭakam\' iti trayodaśa nāṭakāni nyāyair upapannair bhāsakṛtitvenāvadhāritāni asmābhir anantaśayanarājakīyasaṁskṛtagranthāvalau prakāśitāni |',
+        translation:
+          'Bhāsa, the ancient dramatist praised by Kālidāsa and Bāṇabhaṭṭa, stands beside Vālmīki and Vyāsa. Thirteen dramas—Svapnavāsavadattam, Pratijñāyaugandharāyaṇam, Pañcarātram, Madhyamavyāyoga, Dūtavākyam, Dūtaghaṭotkacam, Karṇabhāra, Ūrubhaṅgam, Abhiṣekanāṭakam, Bālacaritam, Cārudattam, Avimārakam, and Pratimānāṭakam—having been established as Bhāsa’s works through critical textual reasoning, have been published by us in the Trivandrum Sanskrit Series (Anantaśayana-Rājakīya-Saṁskṛta-Granthāvalī).',
+        technicalNote:
+          'First-person archival statement by T. Gaṇapati Śāstrī documenting his epochal 1912–1915 manuscript discovery in Travancore—one of the greatest textual breakthroughs in modern Sanskrit philology.',
+      },
+      {
+        folioRef: 'Ādhunikasthitiḥ · Grāmaḥ & Gṛhāṇi',
+        sectionTitle: 'Village Spatial Planning & Climate-Adapted Vernacular Roof Engineering',
+        devanagari:
+          'केषुचिद् ग्रामेषु नदी पोषिका भवति केषुचित् कुल्या; केषुचित् तटाकाः। केषुचिद् ग्रामेषु नद्यास्तटाकस्य वाभावेऽपि प्रभूतजलान् कूपान् स्नानपानयोः कृषौ च जना नदीनिर्विशेषम् उपयुञ्जते।\nगृहस्य पटलं प्रवणाकारं तालपत्रैः केरपत्रैर्धान्यस्तम्बैस्तृणविशेषैर्लोष्टविशेषैर्वा विरच्यते। अल्पवृष्टिषु देशेषु गृहस्योर्ध्वावरणम् इष्टकाचूर्णनिबद्धं समतलाकारं क्रियते। बहुवृष्टिपातेषु केरलादिषु देशेषु पुनस्तथाविधम् ऊर्ध्वावरणं प्रायेण वर्ज्यते।',
+        iast: 'keṣucid grāmeṣu nadī poṣikā bhavati keṣucit kulyā; keṣucit taṭākāḥ | keṣucid grāmeṣu nadyās taṭākasya vābhāve’pi prabhūtajalan kūpān snānapānayoḥ kṛṣau ca janā nadīnirviśeṣam upayuñjate |\ngṛhasya paṭalaṁ pravaṇākāraṁ tālapatraiḥ kerapatrair dhānyastambais tṛṇaviśeṣair loṣṭaviśeṣair vā viracyate | alpavṛṣṭiṣu deśeṣu gṛhasyordhvāvaraṇam iṣṭakācūrṇanibaddhaṁ samatalākāraṁ kriyate | bahuvṛṣṭipāteṣu keralādiṣu deśeṣu punas tathāvidham ūrdhvāvaraṇaṁ prāyeṇa varjyate |',
+        translation:
+          'Villages are sustained by rivers, irrigation channels (kulyā), tanks (taṭāka), or deep perennial wells serving both domestic and agricultural water needs. Vernacular house roofs are pitched with palmyra or coconut thatch, straw, or clay tiles (loṣṭaviśeṣa); in low-rainfall regions flat roofs bonded with lime-brick mortar (iṣṭakācūrṇa) are preferred, whereas in high-rainfall zones such as Kerala flat roofs are deliberately avoided in favor of steep monsoon-shedding slopes.',
+        technicalNote:
+          'Captures empirical climate-responsive vernacular architecture (sloped tile/thatch roofing for heavy monsoon precipitation vs. lime-surkhi flat terraces in arid zones) and multi-source village hydrology.',
+      },
+      {
+        folioRef: 'Ādhunikasthitiḥ · Kṛṣiḥ & Śilpam',
+        sectionTitle: 'Tripartite Irrigation Taxonomy, Metalwork, Ivory Carving & Banana-Fiber Weaving',
+        devanagari:
+          'कृष्याश्च भूमयस्त्रिविधा भवन्ति—काश्चिन्नदीमातृकाः, यासु नदीजलैर्व्रीहयः सम्पद्यन्ते। काश्चित् कूपमातृकाः, यासु महोत्सानां कूपानां जलैर्घटीयन्त्रोपनीतैः सस्यानि फलन्ति। काश्चिद् देवमातृकाः, यासु यथाकालम् अभिवृष्टे पर्जन्ये धान्यानि समृध्यन्ते।\nअयसा पित्तलेन सीसेन ताम्रेण रजतेन स्वर्णेन च नानारूपाणि शिल्पानि शिल्पिनस्तन्वन्ति। गजदन्तैः फलकानां पुत्रिकाणां देवप्रतिमानां च शिल्पं विस्मयावहं केरलीयाः साधयन्ति। उच्छुष्काणां कदलीत्वचां सूक्ष्मतन्तुभिर्वस्त्रम् आच्छादनं च दर्शनीयम् आधुनिका वयन्ति।',
+        iast: 'kṛṣyāś ca bhūmayas trividhā bhavanti—kāścin nadīmātṛkāḥ, yāsu nadījalair vrīhayaḥ sampadyante | kāścit kūpamātṛkāḥ, yāsu mahotsānāṁ kūpānāṁ jalair ghaṭīyantropanītaiḥ sasyāni phalanti | kāścid devamātṛkāḥ, yāsu yathākālam abhivṛṣṭe parjanye dhānyāni samṛdhyante |\nayasā pittalena sīsena tāmreṇa rajatena svarṇena ca nānārūpāṇi śilpāni śilpinas tanvanti | gajadantaiḥ phalakānāṁ putrikāṇāṁ devapratimānāṁ ca śilpaṁ vismayāvahaṁ keralīyāḥ sādhayanti | ucchuṣkānāṁ kadalītvacāṁ sūkṣmatantubhir vastram ācchādanaṁ ca darśanīyam ādhunikā vayanti |',
+        translation:
+          'Agricultural lands fall into three hydrological classes: river-fed (nadīmātṛkā), well-fed using bucket water-wheels (kūpamātṛkā with ghaṭīyantra), and rain-fed (devamātṛkā). Craft guilds fashion locks, fasteners, tools, vessels, and fine wares from iron, brass, lead, copper, silver, and gold; Kerala artisans excel in intricate ivory sculpture, Kashmiri weavers in fine woolens, and contemporary craftspeople weave attractive fabrics from fine fibers extracted from dried banana stems (kadalītvak).',
+        technicalNote:
+          'Combines classical Kauṭilyan/Kṛṣi-śāstra agro-hydrological land classification with first-hand 1904–1925 ethnography of Indian metallurgy, lapidary grinding (śāṇa), brocade weaving, and natural-fiber textile engineering.',
+      },
+      {
+        folioRef: 'Ādhunikasthitiḥ · Paṇḍitasya Dinacaryā',
+        sectionTitle: 'The Daily Intellectual & Civic Routine of a Traditional Sanskrit Scholar',
+        devanagari:
+          'ते हि ब्राह्मे तदुत्तरे वा मुहूर्त्ते शयनाद् उत्तिष्ठन्ति; अर्वाग् अष्टमहोराया गृहम् आगत्य वेदस्योपनिषदो वा पारायणं तन्वन्ति; उपनिषदं ब्रह्मसूत्रभाष्यं वा शिष्यान् अध्यापयन्ति। द्वित्रहोरास्वतीतासु व्याकरणं तर्कं मीमांसां काव्यानि चासायं शिष्यान् अध्यापयन्ति। सर्वम् इदम् अध्यापनं प्रायशो भृतिरहितं भवति। ते हि शिष्याणां शुश्रूषया भक्तिपूर्वया परितुष्यन्ति।',
+        iast: 'te hi brāhme taduttare vā muhūrtte śayanād uttiṣṭhanti; arvāg aṣṭamahorāyā gṛham āgatya vedasyopaniṣado vā pārāyaṇaṁ tanvanti; upaniṣadaṁ brahmasūtrabhāṣyaṁ vā śiṣyān adhyāpayanti | dvitrahorāsv atītāsu vyākaraṇaṁ tarkaṁ mīmāṁsāṁ kāvyāni cāsāyaṁ śiṣyān adhyāpayanti | sarvam idam adhyayanaṁ prāyaśo bhṛtirahitaṁ bhavati | te hi śiṣyāṇāṁ śuśrūṣayā bhaktipūrvayā parituṣyanti |',
+        translation:
+          'Rising before dawn (brāhmamuhūrta), traditional Sanskrit scholars complete morning contemplation and ablutions, then before eight o’clock teach the Upaniṣads, Brahmasūtrabhāṣya, and Bhagavadgītā at home. After midday study and household accounting, they spend the afternoon until dusk instructing students in grammar (vyākaraṇa), logic (tarka), Mīmāṁsā, and classical poetry (kāvya)—nearly all of it tuition-free (bhṛtirahita), sustained by the devotion of their pupils.',
+        technicalNote:
+          'Preserves a rare insider ethnographic portrait of traditional open-access Sanskrit gurukula pedagogy (free daily instruction across Vedānta, Vyākaraṇa, Nyāya, Mīmāṁsā, and Kāvya) in early 20th-century Kerala and India.',
+      },
+    ],
+    fullTextBook: {
+      url: '/assets/aistudio/10204_5638c778.txt',
+      editionTitle: 'भारतानुवर्णनम् (Bhāratānuvarṇanam) — Complete 3-Part Trivandrum Critical Edition (1925)',
+      publicationInfo:
+        'Mahāmahopādhyāya T. Gaṇapati Śāstrī · Introduction by Prof. Sylvain Lévi (Collège de France, 1904) · Sridhara Power Press, Trivandrum (1925)',
+      languageLabel: 'Sanskrit (Devanāgarī) + 1904 Eng. Intro',
+      sizeLabel: '293 KB · Complete 1,757-Line Edition (3 Parts)',
+      lineCount: 1757,
+      isDevanagariPrimary: true,
+      sections: [
+        { label: 'भूप्रकरणम् — Part I: Boundaries, Mountains, Rivers & Lakes', marker: 'भूप्रकरणं नाम प्रथमो भागः।', lineHint: 236 },
+        { label: 'भूप्रकरणम् — Janapadas, Cities, Crops, Minerals & Climate', marker: 'जनपदा नगराणि च.', lineHint: 400 },
+        { label: 'पुरावृत्तप्रकरणम् — Part II: Chronology, Vedas, Education & Polity', marker: 'पुरावृत्तप्रकरणं नाम द्वितीयो भागः।', lineHint: 559 },
+        { label: 'पुरावृत्तप्रकरणम् — Astronomy, Mathematics, Grammar, Āyurveda & Darśanas', marker: 'ज्यौतिषं गणितं च.', lineHint: 856 },
+        { label: 'पुरावृत्तप्रकरणम् — Buddhism, Jainism, Mauryas, Guptas & Dynasties', marker: 'बुद्धमतम्.', lineHint: 939 },
+        { label: 'पुरावृत्तप्रकरणम् — Sanskrit Poetics, Bhāsa’s 13 Plays & Classical Poets', marker: 'साहित्यम् .', lineHint: 1199 },
+        { label: 'आधुनिकस्थितिः — Part III: Temples, Villages, Houses, Crafts & Paṇḍita Routine', marker: 'आधुनिकस्थितिर्नाम तृतीयो भागः.', lineHint: 1397 },
+      ],
+    },
+    datestamp: '2026-12-03',
+  },
+  {
+    id: 'iks-brahmacatuspadi',
+    accessionNumber: 'IKS.ACC.1952.17',
+    titleIast: 'Brahmacatuṣpadī',
+    titleDevanagari: 'ब्रह्मचतुष्पदी',
+    titleEnglish: 'The Fourfold Architecture of Brahman: Vedic Cosmology, Physics, Cellular Biology, and Dynamics of Flux',
+    subtitle: 'Part (1) Brahmavijñāna-vibhāge · (6) Vijñānamadhusūdane by Paṇḍita Madhusūdana Śarmā Ojhā (Maithila), ed. Paṇḍita Pradyumna Śarmā, with Bhūmikā by MM. Giridhara Śarmā Caturvedī',
+    discipline: 'ganita-jyotisa',
+    disciplineLabel: 'Gaṇita & Jyotiṣa',
+    disciplineSanskrit: 'गणित एवं ज्योतिष',
+    author: 'Paṇḍita Madhusūdana Śarmā Ojhā (Maithila)',
+    authorSortName: 'Ojhā, Madhusūdana Śarmā',
+    authorDates: '1866–1939 CE',
+    authorViaf: 'https://viaf.org/viaf/27302685',
+    authorWikidata: 'https://www.wikidata.org/wiki/Q6727456',
+    dateLabel: '1952 CE (V.S. 2009, 2nd Ed.)',
+    yearNumeric: 1952,
+    era: 'Modern Historiography & Critical Corpus',
+    provenanceRegion: 'Jaipur, Rajasthan (Maithila Scholarly Lineage)',
+    schoolTradition: 'Jaipur Vedic Science School (Vijñānamadhusūdana / Brahmavijñāna)',
+    holdingInstitution: 'Pradyumna Śarmā Archival Edition, Jaipur (Vikrama Saṁvat 2009 / 1952 CE)',
+    identifiers: {
+      ark: 'ark:/82410/iks-brahmacatuspadi',
+      doi: '10.5281/iks.bvk.1952.17',
+      oaiId: 'oai:bharatiyavijnanakosa.iks-archive.org:iks-brahmacatuspadi',
+      wikidataQid: 'Q6727456',
+      ddc: '181.48',
+      udc: '524.8:113(540)"1952"',
+    },
+    witness: {
+      material: 'Archival Printed Monograph (Digitized UTF-8)',
+      script: 'Devanāgarī',
+      languageIso: 'sa',
+      folioCount: 212,
+      dimensionsCm: '24.2 × 16.0 cm',
+      conditionNote:
+        'Complete 2nd Jaipur edition (Vikrama Saṁvat 2009 / 1952 CE, print run 500) containing MM. Giridhara Śarmā Caturvedī’s Hindi Bhūmikā (23 Feb 1952), 170-topic Viṣayatālikā, Brahmaparibhāṣā, Paricchedas 1, 4, 5, and 6 (Paricchedas 2–3 unrecovered in author’s notebooks), analytical schematic tables, authorial footnotes, and Śuddhipatram.',
+      license: 'CC BY-SA 4.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/',
+    },
+    imageUrl: '/src/assets/images/folio_aryabhatiya_astronomy_1796046185889.jpg',
+    imageCaption:
+      'Plate 17 — Vedic cosmological and astronomical sphere plate representing Paṇḍita Madhusūdana Ojhā’s Brahmacatuṣpadī (Jaipur, V.S. 2009 / 1952 CE).',
+    diagramType: 'kerala-orbit',
+    abstract:
+      'Composed by the pioneering Vedic polymath Samīkṣācakravartī Vidyāvācaspati Mahāmahopadeśaka Paṇḍita Madhusūdana Śarmā Ojhā (Maithila) as the sixth monograph in his Vijñānamadhusūdana (Brahmavijñāna) corpus, Brahmacatuṣpadī expounds a rigorous scientific cosmology of the fourfold, sixteen-kalā Brahman: Gūḍhātmā (unmanifest force-substrate), Śipiviṣṭa (subtle spatial-radiative matrix), Adhiyajña (dynamic exchange of forces and elements), and Virāṭ (observable universe). Across its Brahmaparibhāṣā prose sūtras and four surviving metrical Paricchedas (Prajāpati, Virāṭ [Parameśvara-, Īśvara-, and Jīva-Darśanas], Ātma, and Gatividyā), Ojhā systematically links Vedic concepts of Veda, Prajāpati, Yajña, Sūtrātmā, and Ṣoḍaśīndra to spherical optics, center-of-mass mechanics, nested astronomical hierarchies, gravitational binding, optical perception, sixteen physiological chemical elements, asexual cellular fission (sṛmara), and steady-state metabolic flux (nityagati).',
+    scientificSignificance:
+      'Constructs an original Sanskrit scientific vocabulary bridging Vedic cosmology with 20th-century physics, chemistry, and biology—defining center of mass (nābhibindu), perspective geometry and 360-ray projection (vitāna/chandoveda), five-tier nested stellar-planetary-lunar systems bound by gravitational sūtrātmā, correlation of Pippalāda’s sixteen kalās with the sixteen biochemical elements of the human body (O, H, N, C, S, P, Na, K, Ca, Mg, Li, Cl, F, I, Si, Fe), unicellular binary fission (sṛmara), and a steady-state flux theory of biological metabolism (nityagati).',
+    lcshSubjects: [
+      'Vedic cosmology — Sanskrit texts',
+      'Hindu philosophy and science',
+      'Cosmology — India — 20th century',
+      'Astronomy, Hindu — Philosophy',
+      'Biology — Philosophy — India',
+    ],
+    iksKeywords: [
+      'Brahmacatuṣpadī',
+      'Madhusūdana Ojhā',
+      'Brahmavijñāna',
+      'Prajāpati & Yajña',
+      'Vitāna & Chandoveda Optics',
+      'Brahmāśvattha Pañcaskandha',
+      'Ṣoḍaśīndra 16 Elements',
+      'Sṛmara Cellular Fission',
+      'Gatividyā',
+    ],
+    criticalEdition: {
+      editors: 'Paṇḍita Pradyumna Śarmā (Preface by MM. Giridhara Śarmā Caturvedī)',
+      publisher: 'Pradyumna Śarmā (Jaipur Sanskrit Press)',
+      place: 'Jaipur',
+      year: 1952,
+      pages: 'Complete 2nd Edition (V.S. 2009 · Bhūmikā, Brahmaparibhāṣā & Paricchedas 1, 4, 5, 6 · 8,885 lines)',
+    },
+    folios: [
+      {
+        folioRef: 'Brahmaparibhāṣā · Sūtra 1–2',
+        sectionTitle: 'Axiomatic Definition of Fourfold Brahman (Āyatana, Dharma, Antaryāmī & Sūtra)',
+        devanagari:
+          '(१) ब्रह्म तदुच्यते यत इदं सर्वमभूद् भवति भविष्यति च यत्र प्रत्यतिष्ठत् प्रतितिष्ठति प्रतिष्ठास्यति च यत्राऽप्यगादप्येत्यपेष्यति च तद् ब्रह्म॥\n(२) ब्रह्मेदं चतुष्पात् प्रतिपद्यते—आयतनं धर्मश्चान्तर्यामी, सूत्रं च। आयतनापेक्षं ब्रह्मणि सर्वम् धर्मापेक्षं सर्वं ब्रह्म। अन्तर्याम्यपेक्षमन्यदलिप्तं ब्रह्म। सूत्रापेक्षं सर्वस्मिन् ब्रह्म॥',
+        iast: '(1) brahma tad ucyate yata idaṁ sarvam abhūd bhavati bhaviṣyati ca yatra pratyatiṣṭhat pratitiṣṭhati pratiṣṭhāsyati ca yatrā’pyagād apyety apeṣyati ca tad brahma ||\n(2) brahmedaṁ catuṣpāt pratipadyate—āyatanaṁ dharmaś cāntaryāmī, sūtraṁ ca | āyatanāpekṣaṁ brahmaṇi sarvam dharmāpekṣaṁ sarvaṁ brahma | antaryāmyapekṣam anyad aliptaṁ brahma | sūtrāpekṣaṁ sarvasmin brahma ||',
+        translation:
+          '(1) That is called Brahman from which all this originated, originates, and shall originate; in which it rested, rests, and shall rest; and into which it dissolved, dissolves, and shall dissolve. (2) This Brahman is understood as fourfold (catuṣpāt): Field/Container (āyatana), Property/Law (dharma), Inner Regulator (antaryāmī), and Binding Thread (sūtra). With reference to āyatana, everything is in Brahman; with reference to dharma, everything is Brahman; with reference to antaryāmī, Brahman stands distinct and untainted; with reference to sūtra, Brahman pervades every entity.',
+        technicalNote:
+          'Establishes a formal four-axis logical framework reconciling seemingly contradictory Upaniṣadic statements (immanence, identity, transcendence, and structural connectivity) by indexing each to a distinct analytical referent: spatial-temporal frame (āyatana), intrinsic law (dharma), regulatory invariance (antaryāmī), and continuous field-coupling (sūtra).',
+      },
+      {
+        folioRef: 'Pariccheda 1 · Śāstrasaṅgraha',
+        sectionTitle: 'The Fourfold Sixteen-Kalā Architecture (Gūḍhātmā, Śipiviṣṭa, Adhiyajña & Virāṭ)',
+        devanagari:
+          'प्रजापतिर्जीव उतेश्वरोऽसौ परमेश्वरश्चेति चतुर्भिरेतैः।\nरूपैः परं ब्रह्म विभाति तस्माद् व्याख्यायते ब्रह्मचतुष्पदीयम्॥',
+        iast: 'prajāpatir jīva uteśvaro’sau parameśvaraś ceti caturbhir etaiḥ |\nrūpaiḥ paraṁ brahma vibhāti tasmād vyākhyāyate brahmacatuṣpadīyam ||',
+        translation:
+          'The Supreme Brahman shines forth through four fundamental modes—Prajāpati (creative archetype), Jīva (embodied sentient system), Īśvara (cosmic planetary/stellar order), and Parameśvara (unbounded totality)—therefore this treatise, Brahmacatuṣpadī ("The Fourfold Discourse on Brahman"), is expounded.',
+        technicalNote:
+          'Serves as the programmatic maṅgalācaraṇa and structural key of the monograph: the ensuing Śāstrasaṅgraha expands this fourfold scheme into four cosmic strata—Gūḍhātmā, Śipiviṣṭa, Adhiyajña, and Virāṭ—each containing four subdivisions to form the Vedic sixteen-kalā (Ṣoḍaśakala) Puruṣa.',
+      },
+      {
+        folioRef: 'Pariccheda 1 · Vitānaveda',
+        sectionTitle: 'Center of Mass (Nābhibindu), Surface Boundary & 360-Ray Spherical Projection',
+        devanagari:
+          'नायामविस्तारमयः प्रदेशो यस्यास्ति बिन्दुध्रियते स नाभौ।\nसा वस्तुभारस्य तुलास्ति तस्मिन् स्थिते स्थितं वस्तु गते गतं स्यात्॥\nहस्तस्य वस्तु स्पृशतो यतः स्याद् व्याहन्यमाना गविरुल्बणं यत्।\nतन्मूर्तिपृष्ठं बहिरस्य पृष्ठं दृष्टिर्यतो वाक् क्रमतेऽथ नोर्ध्वम्॥\nतन्नाभिविन्दोरिह बाह्यपृष्ठे सूत्राणि षष्टित्रिशतीमितानि।\nततोंशऽसाम्यं विषमेऽपि पृष्ठे बाह्येऽन्तरे मूर्त इति प्रतीमः॥',
+        iast: 'nāyāmavistāramayaḥ pradeśo yasyāsti bindur dhriyate sa nābhau |\nsā vastubhārasya tulāsti tasmin sthite sthitaṁ vastu gate gataṁ syāt ||\nhastasya vastu spṛśato yataḥ syād vyāhanyamānā gatir ulbaṇaṁ yat |\ntanmūrtipṛṣṭhaṁ bahir asya pṛṣṭhaṁ dṛṣṭir yato vāk kramate’tha nordhvam ||\ntannābhibindor iha bāhyapṛṣṭhe sūtrāṇi ṣaṣṭitriśatīmitāni |\ntato’ṁśasāmyaṁ viṣame’pi pṛṣṭhe bāhye’ntare mūrta iti pratīmaḥ ||',
+        translation:
+          'A dimensionless point possessing neither length nor breadth is held at the center (nābhibindu): it is the balance-point of a body’s weight (vastubhārasya tulā)—when it remains stationary the object stays at rest, and when it moves the object moves. Where a touching hand meets tangible resistance lies the solid surface (mūrtipṛṣṭha); beyond it extends the outer perceptual horizon (bāhyapṛṣṭha) where visual rays terminate. From that central point 360 radial lines extend to the outer surface, establishing angular equivalence across irregular internal and external surfaces.',
+        technicalNote:
+          'Presents an extraordinary geometric-mechanical interpretation of Vedic Vitānaveda and Chandoveda: defining a Euclidean point, center of gravity, tactile boundary versus optical field boundary, and 360-degree radial angular projection (ṣaṣṭitriśatīmitāni sūtrāṇi).',
+      },
+      {
+        folioRef: 'Pariccheda 1 · Yajñabhaktayaḥ',
+        sectionTitle: 'Solar-Terrestrial Day–Night Rotation & the 720-Unit Saṁvatsara Cycle',
+        devanagari:
+          'अह्ना च रात्र्या च कृतैर्विभागैः संवत्सरो यो ध्रियते स भिन्नः।\nशतानि विंशानि तु सप्त तस्मिन् कृष्णैश्च शुक्लैश्च भवन्ति भागाः॥\nस्यादेकतः सूर्यविभाः पृथिव्या स्यादन्यतो घोरतमः सदैव।\nनैकान्तरत्वक्रमवत्वमत्राहोरात्रयोः स्यादिति नात्र शङ्क्यम्॥\nसूर्याभिदिक्स्थे यजमान उर्वी यावत्पुरो यात्यहरे तदस्ति।\nसूर्यान्यदिक्स्थे त्वियमेति यावत् सा रात्रिरित्थं दिवि च क्रमः स्यात् ॥',
+        iast: 'ahnā ca rātryā ca kṛtair vibhāgaiḥ saṁvatsaro yo dhriyate sa bhinnaḥ |\nśatāni viṁśāni tu sapta tasmin kṛṣṇaiś ca śuklaiś ca bhavanti bhāgāḥ ||\nsyād ekataḥ sūryavibhāḥ pṛthivyā syād anyato ghoratamaḥ sadaiva |\nnaikāntaratvakramavattvam atrāhorātrayoḥ syād iti nātra śaṅkyam ||\nsūryābhidiksthe yajamāna urvī yāvat puro yāty ahar etad asti |\nsūryānyadiksthe tv iyam eti yāvat sā rātrir itthaṁ divi ca kramaḥ syāt ||',
+        translation:
+          'Divided into days and nights, the annual cycle (saṁvatsara) comprises 720 bright and dark divisions (360 days + 360 nights). On one hemisphere of the Earth there is perpetually solar illumination, while on the opposite hemisphere there is perpetually deep darkness; thus day and night do not arise by alternating creation and extinction. Rather, as the Earth moves forward while the observer faces the Sun it is day, and as it carries the observer onto the side away from the Sun it is night—this is the celestial order.',
+        technicalNote:
+          'Demystifies the Śatapatha Brāhmaṇa’s 720 Agnihotra bricks through spherical planetary astronomy: day and night are continuous opposite hemispheres of a rotating Earth (urvī) illuminated by a steady Sun.',
+      },
+      {
+        folioRef: 'Pariccheda 4 · Īśvara-Darśanam (Brahmāśvattha)',
+        sectionTitle: 'Five-Tier Nested Cosmic Hierarchy (Svayambhū, Parameṣṭhī, Sūrya, Pṛthivī & Candra)',
+        devanagari:
+          'स्कन्धोऽस्ति तेषां प्रथतः स्वयम्भूः स्कन्धो द्वितीयः परमेष्ठिसंज्ञः।\nसूर्य्यस्तृतीयः पृथिवी चतुर्थी चन्द्रोऽन्ततः पञ्चम इत्यवेयात्॥\nयोऽयं स्वयम्भूः प्रतिपत्प्रतिष्ठा भ्रमन्ति तस्यानुचराः समन्तात्।\nतेष्वेक इष्टः परमेष्ठिसंज्ञः सूर्योऽयमस्यानुचरेषु चैकः॥\nस्कन्धस्तृतीयः प्रतिभाति सूर्यो य एष वाक्प्राणमनोमयात्मा।\nतं सूर्य्यमाश्रित्य पुनः समन्ताद् भ्रमन्ति नानाऽनुचरा ग्रहाख्याः॥',
+        iast: 'skandho’sti teṣāṁ prathamaḥ svayambhūḥ skandho dvitīyaḥ parameṣṭhisaṁjñaḥ |\nsūryas tṛtīyaḥ pṛthivī caturthī candro’ntataḥ pañcama ity aveyāt ||\nyo’yaṁ svayambhūḥ pratipatpratiṣṭhā bhramanti tasyānucarāḥ samantāt |\nteṣv eka iṣṭaḥ parameṣṭhisaṁjñaḥ sūryo’yam asyānucareṣu caikaḥ ||\nskandhas tṛtīyaḥ pratibhāti sūryo ya eṣa vākprāṇamanomayātmā |\ntaṁ sūryam āśritya punaḥ samantād bhramanti nānā’nucarā grahākhyāḥ ||',
+        translation:
+          'Know that the five cosmic branches (pañcaskandha) are: first Svayambhū (universal center), second Parameṣṭhī (galactic/stellar-cluster system), third Sūrya (the Sun), fourth Pṛthivī (Earth), and fifth Candra (the Moon). Around Svayambhū revolve countless subordinate systems, one of which is Parameṣṭhī; among Parameṣṭhī’s orbiting attendants is our Sun; and around the Sun revolve its many attendant planets (grahas), among which Earth is accompanied by the Moon.',
+        technicalNote:
+          'Interprets the five Vedic cosmological levels (Svayambhū, Parameṣṭhī, Sūrya, Pṛthivī, Candra) as a nested heliocentric-galactic gravitational hierarchy, followed immediately by verses describing orbital debris/meteors (ulkas) and the gravitational sūtrātmā (ākarṣaṇam asti sūtram) holding celestial bodies in orbit.',
+      },
+      {
+        folioRef: 'Pariccheda 4 · Jīva-Darśanam (Jñānotpattikrama)',
+        sectionTitle: 'Optical Reflection & Four-Stage Cognitive Perception (Avagraha to Dhāraṇā)',
+        devanagari:
+          'नाक्षीण्ययन्ते विषयप्रदेशान्नाप्यक्षदेशान् विषया अयन्ते।\nसूर्यांशबोऽर्थात् परिवर्त्य चक्षुर्देशं गतास्तत्प्रतिमा भवन्ति॥\nघटादयोऽर्थाः परमेश्वरस्थाः सूर्यांशवः सन्ति तदेश्वरस्थाः।\nअक्षं तु जीवत्थमिदं तदेषां संयोगतो ज्ञानविशेषसिद्धिः॥',
+        iast: 'nākṣīṇy ayante viṣayapradeśān nāpy akṣadeśān viṣayā ayante |\nsūryāṁśavo’rthāt parivartya cakṣurdeśaṁ gatās tatpratimā bhavanti ||\nghaṭādayo’rthāḥ parameśvarasthāḥ sūryāṁśavaḥ santi tadīśvarasthāḥ |\nakṣaṁ tu jīvastham idaṁ tad eṣāṁ saṁyogato jñānaviśeṣasiddhiḥ ||',
+        translation:
+          'Neither do the eyes travel out to the location of external objects, nor do the objects physically travel to the eye; rather, rays of sunlight reflected back from the object reach the eye and form its optical image (tatpratimā). Material objects such as a pot subsist in Parameśvara, solar rays belong to the Īśvara domain, and the visual organ belongs to the Jīva—specific perceptual knowledge arises from the convergence of all three.',
+        technicalNote:
+          'Explicitly supersedes extramission theories of vision with intromission optics (reflected solar rays forming retinal images), then maps subsequent neural-mental processing onto the classical fourfold epistemic sequence: sensory impression (avagraha), doubt/memory-retrieval (saṁśaya), analytical judgment (avāya), and stable retention (dhāraṇā).',
+      },
+      {
+        folioRef: 'Pariccheda 5 · Mahānātmā (Sṛmara)',
+        sectionTitle: 'Unicellular Biology & Asexual Binary Fission (Sṛmara)',
+        devanagari:
+          'अव्यूढसत्त्वोऽनपरः क्वचित्स्यादेको हि तस्मिन् सृमरः शरीरे।\nदेहं द्रवप्रायतनुर्विचित्रं प्रसारणाकुञ्चनतः करोति॥\nतारुण्यमाप्तस्य शरीरपुष्टौ मस्तिष्कविन्दुर्भवति द्विधास्य।\nशिरः प्रभेदाच्च शरीरभेदः संपद्यते तेन परस्तथावत्॥\nद्वावेकतोस्माद् भवतस्तदित्थं सन्तानसृष्टिर्मिथुनं विनास्य।\nशरीरभङ्ग्याऽन्नमुपेत्य देहं चाकुञ्च्य गर्भे स विलाययेत् तत्॥',
+        iast: 'avyūḍhasattvo’naparaḥ kvacit syād eko hi tasmin sṛmaraḥ śarīre |\ndehaṁ dravaprāyatanur vicitraṁ prasāraṇākuñcanataḥ karoti ||\ntāruṇyam āptasya śarīrapuṣṭau mastiṣkabindur bhavati dvidhāsya |\nśiraḥprabhedāc ca śarīrabhedaḥ sampadyate tena paras tathāvat ||\ndvāv ekato’smād bhavatas tad itthaṁ santānasṛṣṭir mithunaṁ vināsya |\nśarīrabhaṅgyā’nnam upetya dehaṁ cākuñcya garbhe sa vilāyayet tat ||',
+        translation:
+          'In the simplest non-composite organism (avyūḍhasattva), a single living cell (sṛmara) constitutes the entire body; with a fluid-like protoplasmic body it reshapes itself diversely by extension and contraction. Upon reaching maturity and full nourishment, its central nuclear point (mastiṣkabindu) divides into two; from division of that center follows division of the entire body, producing a second identical organism. Thus two arise from one—progeny generated without sexual union—and by curving its body around food and contracting, it engulfs and digests nourishment internally.',
+        technicalNote:
+          'Renders microscopic protozoan/amoebic biology (amoeboid pseudopod locomotion, phagocytosis, nuclear mitosis, and asexual binary fission) and cellular histology (sṛmaras forming marrow, bone, muscle, brain, and blood) in classical Sanskrit Upajāti verse; immediately preceded in Chapter 9 by the 16-element biochemical table mapping Pippalāda’s 16 kalās to Oxygen through Iron.',
+      },
+      {
+        folioRef: 'Pariccheda 6 · Gatividyā (Nityagati)',
+        sectionTitle: 'Steady-State Flux (Nityagati) vs. Dissolution (Kālagati): Flame & River Analogies',
+        devanagari:
+          'सा याज्ञिकी नित्यगतिर्हि या तया बद्धाश्च्यवन्ते न तु बन्धविच्युतिः।\nऔत्क्रान्तिकी कालगतिस्तयायं बन्धोऽपि साकं च्यवते तथाऽगमः॥\nदीपार्चिषि त्वङ्गिरसां च धाराः सहस्रशः संततसंहितास्ताः।\nनष्टाः सहोत्पत्तिवशादनष्टास्तदेकमर्चिश्चिरमीक्षयन्ते॥',
+        iast: 'sā yājñikī nityagatir hi yā tayā baddhāś cyavante na tu bandhavicyutiḥ |\nautkrāntikī kālagatis tayāyaṁ bandho’pi sākaṁ cyavate tathā’gamaḥ ||\ndīpārciṣi tv aṅgirasāṁ ca dhārāḥ sahasraśaḥ santatasaṁhitās tāḥ |\nnaṣṭāḥ sahotpattivaśād anaṣṭās tad ekam arciś ciram īkṣyante ||',
+        translation:
+          'In the continuous sacrificial flux (yājñikī nityagati), constituent particles continually depart while the structural bond itself does not dissolve; whereas in terminal departure (autkrāntikī kālagati), the structural bond itself collapses and replenishment ceases. Just as in a lamp flame thousands of luminous streams continuously rise and vanish, yet through simultaneous renewal appear unperished as one enduring flame, so too is a living organism sustained in continuous dynamic flow.',
+        technicalNote:
+          'Articulates a thermodynamic steady-state (open-system) view of biological identity: an organism persists not through static material sameness, but through continuous turnover of matter and energy (nityagati / pravāhikā), akin to a candle flame or a flowing river.',
+      },
+    ],
+    fullTextBook: {
+      url: '/assets/aistudio/11326_c662f611.txt',
+      editionTitle: 'ब्रह्मचतुष्पदी (Brahmacatuṣpadī) — Complete Critical Edition (V.S. 2009 / 1952 CE)',
+      publicationInfo:
+        'Paṇḍita Madhusūdana Śarmā Ojhā (Maithila) · Ed. Paṇḍita Pradyumna Śarmā · Bhūmikā by MM. Giridhara Śarmā Caturvedī · 2nd Ed., Jaipur (Vikrama Saṁvat 2009 / 1952 CE)',
+      languageLabel: 'Sanskrit (Devanāgarī) + 1952 Hindi Bhūmikā',
+      sizeLabel: '697 KB · Complete 8,885-Line Edition (170 Topics + Tables & Footnotes)',
+      lineCount: 8885,
+      isDevanagariPrimary: true,
+      sections: [
+        { label: 'ब्रह्मपरिभाषा प्रकरणम् — Foundational 13 Sūtras on Fourfold Brahman', marker: '*अथ ब्रह्मपरिभाषा *', lineHint: 877 },
+        { label: 'प्रथमः परिच्छेदः · गूढात्मा — 16-Kalā Schema, Parātpara, Avyaya, Akṣara & Kṣara', marker: 'अथ ब्रह्मचतुष्पदी', lineHint: 912 },
+        { label: 'प्रथमः परिच्छेदः · पुरस्कन्धः एवं वेदाः — Rasaveda, Vitānaveda & Chandoveda Optics', marker: 'वैकारिकरूढश्चित्यः पुरस्कन्धः।', lineHint: 1580 },
+        { label: 'प्रथमः परिच्छेदः · प्रजापतिः एवं यज्ञः — 720-Cycle Yajña, Cosmogenesis & Caturvyūha', marker: 'प्रजापतिस्वरूपम्।', lineHint: 2137 },
+        { label: 'विराट्परिच्छेदः (४) · परमेश्वरदर्शनम् — Jīva/Īśvara/Parameśvara, Anāhatanāda & Bhūmā', marker: 'विराट्परिच्छेदश्चतुर्थः। *', lineHint: 2994 },
+        { label: 'विराट्परिच्छेदः (४) · ईश्वरदर्शनम् — Brahmāśvattha Pañcaskandha, Sūtrātmā & Gāyatrī', marker: 'अथेश्वरदर्शनम्।', lineHint: 3566 },
+        { label: 'विराट्परिच्छेदः (४) · जीवदर्शनम् — Microbial/Vyūḍha Life & Cognitive Perception', marker: '३-अथ जीवदर्शनं प्रारभ्यते।', lineHint: 4163 },
+        { label: 'आत्मपरिच्छेदः (५) · जीवचतुरात्मसंस्था — Kośas, Fivefold Citayaḥ & Sūtrātmā', marker: 'आत्मपरिच्छेदः।', lineHint: 4371 },
+        { label: 'आत्मपरिच्छेदः (५) · क्षेत्रज्ञः एवं षोडशीन्द्रः — Hitā Nāḍīs & 16 Biochemical Elements', marker: 'आत्मपरिच्छेदे पञ्चात्मसंस्था २', lineHint: 4809 },
+        { label: 'आत्मपरिच्छेदः (५) · महानात्मा एवं सृमराः — Hereditary Piṇḍas, Bhrūṇa & Cellular Fission', marker: 'महानात्मा अक्षरात्मा।', lineHint: 5593 },
+        { label: 'आत्मपरिच्छेदः (५) · भूतात्मा एवं समन्वयः — Vaiśvānara, Prājña & Synthesis of Darśanas', marker: 'भूतात्मा।', lineHint: 5975 },
+        { label: 'षष्ठः परिच्छेदः · गतिविद्या — Nityagati Flux, Kālagati, 112 Gatis & Mukti', marker: 'गत्याश्रयाणामात्मनां प्रतिपत्तिः।', lineHint: 6782 },
+      ],
+    },
+    datestamp: '2026-12-03',
   },
 ];

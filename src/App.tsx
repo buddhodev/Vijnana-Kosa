@@ -54,6 +54,7 @@ import {
   FontScalePreference,
   ThemePreference,
 } from './components/AccessibilityDrawer';
+import logoEmblem from './assets/images/logo-emblem.png';
 
 type AppView = 'home' | 'tree' | 'catalog' | 'detail' | 'standards';
 type CatalogDisplayMode = 'grid' | 'table';
@@ -593,7 +594,7 @@ export default function App() {
         : 'Return to Home';
 
   return (
-    <div className="min-h-screen flex flex-col bg-[#FBF6EC] dark:bg-[#16110E] text-[#241914] dark:text-stone-100 transition-colors">
+    <div className="min-h-screen flex flex-col bg-[#F8F9FA] dark:bg-[#121417] text-[#181A1F] dark:text-stone-100 transition-colors">
       {/* WCAG Skip to Main Content */}
       <a
         href="#main-content"
@@ -607,25 +608,33 @@ export default function App() {
         {liveStatus}
       </div>
 
-      {/* Clean Single-Row Top Bar (<= 64px, Strict 3-Zone Balance) */}
-      <header className="sticky top-0 z-40 h-16 bg-[#FBF6EC]/95 dark:bg-[#16110E]/95 backdrop-blur-sm border-b border-[#E5D7BC] dark:border-[#3A2E24]">
-        <div className="max-w-6xl mx-auto h-full px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-4">
-          {/* Zone 1: Transparent Emblem + Brand Wordmark */}
+      {/* Clean Single-Row Top Bar with 3-Color Logo & IIT Indore Signature Hairline */}
+      <header className="sticky top-0 z-40 bg-[#F8F9FA]/95 dark:bg-[#121417]/95 backdrop-blur-sm border-b border-[#E2E5E9] dark:border-[#2E333C]">
+        <div
+          className="h-[3px] w-full bg-gradient-to-r from-[#E0A82E] via-[#003B71] to-[#2E6B24]"
+          aria-hidden="true"
+        />
+        <div className="max-w-6xl mx-auto h-16 px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-4">
+          {/* Zone 1: Bundled High-Visibility Emblem + Brand Wordmark */}
           <a
             href="/"
             onClick={(e) => {
               e.preventDefault();
               navigateToHome();
             }}
-            className="inline-flex items-center gap-2.5 font-serif text-base sm:text-lg lg:text-xl font-bold tracking-tight text-[#6B0F0F] dark:text-[#F4E3C1] whitespace-nowrap shrink-0"
+            className="inline-flex items-center gap-3 font-serif text-base sm:text-lg lg:text-xl font-bold tracking-tight text-[#003B71] dark:text-[#F3F4F6] whitespace-nowrap shrink-0"
           >
             <img
-              src="/logo-emblem.png"
-              alt=""
-              aria-hidden="true"
-              className="h-8 sm:h-9 w-auto object-contain shrink-0"
+              src={logoEmblem}
+              alt="Bhāratīya-Vijñāna-Kośa emblem"
+              className="h-10 sm:h-11 w-auto object-contain shrink-0 drop-shadow-[0_1px_1px_rgba(0,0,0,0.08)]"
             />
-            <span>Bhāratīya-Vijñāna-Kośa</span>
+            <span className="flex flex-col leading-none">
+              <span>Bhāratīya-Vijñāna-Kośa</span>
+              <span className="hidden sm:block text-[10px] font-sans font-medium uppercase tracking-[0.16em] text-[#8A5A00] dark:text-[#F2C94C] mt-0.5">
+                Indian Science &amp; Technology
+              </span>
+            </span>
           </a>
 
           {/* Zone 2: Minimal Primary Nav + Universal Search Button */}
@@ -669,7 +678,7 @@ export default function App() {
             <button
               type="button"
               onClick={() => setUniversalSearchOpen(true)}
-              className="inline-flex items-center gap-1.5 px-3 py-1.5 min-h-[36px] text-xs font-medium border border-[#DFCFAF] dark:border-[#3A2E24] bg-white dark:bg-[#1E1713] text-[#241914] dark:text-stone-200 rounded hover:border-[#003B71] hover:text-[#003B71] dark:hover:border-[#7EB3E6] dark:hover:text-[#7EB3E6] transition-colors whitespace-nowrap shrink-0"
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 min-h-[36px] text-xs font-medium border border-[#D1D5DB] dark:border-[#2E333C] bg-white dark:bg-[#1B1E23] text-[#181A1F] dark:text-stone-200 rounded hover:border-[#003B71] hover:text-[#003B71] dark:hover:border-[#7EB3E6] dark:hover:text-[#7EB3E6] transition-colors whitespace-nowrap shrink-0"
             >
               <Search className="w-3.5 h-3.5 text-[#003B71] dark:text-[#7EB3E6]" aria-hidden="true" />
               <span>Universal Search</span>
@@ -680,7 +689,7 @@ export default function App() {
           <div className="flex items-center gap-2 shrink-0">
             {/* Simple / Scholarly Segmented Control */}
             <div
-              className="hidden sm:inline-flex items-center p-0.5 bg-[#EFE4CE] dark:bg-[#261D17] border border-[#E5D7BC] dark:border-[#3A2E24] rounded"
+              className="hidden sm:inline-flex items-center p-0.5 bg-[#E9ECEF] dark:bg-[#242830] border border-[#E2E5E9] dark:border-[#2E333C] rounded"
               role="group"
               aria-label="Reading edition mode"
             >
@@ -690,7 +699,7 @@ export default function App() {
                 onClick={() => handleChangeViewMode('simple')}
                 className={`px-2.5 py-1.5 min-h-[34px] text-xs font-medium rounded-xs transition-colors whitespace-nowrap ${
                   viewMode === 'simple'
-                    ? 'bg-white dark:bg-[#16110E] text-[#003B71] dark:text-[#7EB3E6] shadow-xs'
+                    ? 'bg-white dark:bg-[#121417] text-[#003B71] dark:text-[#7EB3E6] shadow-xs'
                     : 'text-stone-700 dark:text-stone-400 hover:text-[#003B71] dark:hover:text-stone-200'
                 }`}
               >
@@ -715,14 +724,14 @@ export default function App() {
               type="button"
               onClick={() => setUniversalSearchOpen(true)}
               aria-label="Open Universal Search"
-              className="lg:hidden p-2 min-w-[40px] min-h-[40px] inline-flex items-center justify-center border border-[#DFCFAF] dark:border-[#3A2E24] rounded text-stone-700 dark:text-stone-300 hover:border-[#003B71] dark:hover:border-[#7EB3E6]"
+              className="lg:hidden p-2 min-w-[40px] min-h-[40px] inline-flex items-center justify-center border border-[#D1D5DB] dark:border-[#2E333C] rounded text-stone-700 dark:text-stone-300 hover:border-[#003B71] dark:hover:border-[#7EB3E6]"
             >
               <Search className="w-4 h-4" />
             </button>
 
             {/* Sign In / Signed-in Account Control */}
             {authLoading ? (
-              <div className="w-20 h-9 rounded bg-[#EFE4CE] dark:bg-[#261D17] animate-pulse hidden sm:block" />
+              <div className="w-20 h-9 rounded bg-[#E9ECEF] dark:bg-[#242830] animate-pulse hidden sm:block" />
             ) : user ? (
               <div className="flex items-center gap-1.5">
                 {user.photoURL ? (
@@ -730,7 +739,7 @@ export default function App() {
                     src={user.photoURL}
                     alt={user.displayName ?? 'Reader profile'}
                     referrerPolicy="no-referrer"
-                    className="w-8 h-8 rounded-full border border-[#DFCFAF] dark:border-[#3A2E24] object-cover shrink-0"
+                    className="w-8 h-8 rounded-full border border-[#D1D5DB] dark:border-[#2E333C] object-cover shrink-0"
                   />
                 ) : (
                   <span className="w-8 h-8 rounded-full bg-[#003B71] text-white text-xs font-semibold inline-flex items-center justify-center shrink-0">
@@ -742,7 +751,7 @@ export default function App() {
                   onClick={handleSignOut}
                   disabled={authBusy}
                   title={`Signed in as ${user.displayName ?? user.email ?? 'Reader'}`}
-                  className="hidden sm:inline-flex items-center gap-1.5 px-2.5 py-1.5 min-h-[38px] text-xs font-medium border border-[#DFCFAF] dark:border-[#3A2E24] rounded text-stone-700 dark:text-stone-300 hover:border-[#003B71] dark:hover:border-[#7EB3E6] whitespace-nowrap"
+                  className="hidden sm:inline-flex items-center gap-1.5 px-2.5 py-1.5 min-h-[38px] text-xs font-medium border border-[#D1D5DB] dark:border-[#2E333C] rounded text-stone-700 dark:text-stone-300 hover:border-[#003B71] dark:hover:border-[#7EB3E6] whitespace-nowrap"
                 >
                   <LogOut className="w-3.5 h-3.5" aria-hidden="true" />
                   <span>Sign Out</span>
@@ -777,20 +786,20 @@ export default function App() {
         {mobileMenuOpen && (
           <nav
             aria-label="Mobile navigation"
-            className="lg:hidden bg-[#FBF6EC] dark:bg-[#16110E] border-b border-[#E5D7BC] dark:border-[#3A2E24] px-4 py-4 space-y-2 shadow-lg"
+            className="lg:hidden bg-[#F8F9FA] dark:bg-[#121417] border-b border-[#E2E5E9] dark:border-[#2E333C] px-4 py-4 space-y-2 shadow-lg"
           >
             {/* Mobile Simple / Scholarly Toggle */}
-            <div className="sm:hidden pb-2 border-b border-[#E5D7BC] dark:border-[#3A2E24] flex items-center justify-between gap-3">
+            <div className="sm:hidden pb-2 border-b border-[#E2E5E9] dark:border-[#2E333C] flex items-center justify-between gap-3">
               <span className="text-xs font-medium text-stone-600 dark:text-stone-400">
                 Reading Version
               </span>
-              <div className="inline-flex items-center p-0.5 bg-[#EFE4CE] dark:bg-[#261D17] rounded">
+              <div className="inline-flex items-center p-0.5 bg-[#E9ECEF] dark:bg-[#242830] rounded">
                 <button
                   type="button"
                   onClick={() => handleChangeViewMode('simple')}
                   className={`px-3 py-1.5 text-xs font-medium rounded-xs ${
                     viewMode === 'simple'
-                      ? 'bg-white dark:bg-[#16110E] text-[#6B0F0F] dark:text-[#F4E3C1]'
+                      ? 'bg-white dark:bg-[#121417] text-[#003B71] dark:text-[#7EB3E6]'
                       : 'text-stone-700 dark:text-stone-400'
                   }`}
                 >
@@ -801,7 +810,7 @@ export default function App() {
                   onClick={() => handleChangeViewMode('scholarly')}
                   className={`px-3 py-1.5 text-xs font-medium rounded-xs ${
                     viewMode === 'scholarly'
-                      ? 'bg-[#6B0F0F] text-[#FFFDF8]'
+                      ? 'bg-[#003B71] text-[#FFFFFF]'
                       : 'text-stone-700 dark:text-stone-400'
                   }`}
                 >
@@ -965,14 +974,14 @@ export default function App() {
             </div>
 
             {/* Faceted Filter Bar */}
-            <div className="p-4 sm:p-5 bg-[#F3EBD8] dark:bg-[#1E1713] border border-[#E5D7BC] dark:border-[#3A2E24] space-y-4">
+            <div className="p-4 sm:p-5 bg-[#F1F3F5] dark:bg-[#1B1E23] border border-[#E2E5E9] dark:border-[#2E333C] space-y-4">
               <div className="grid grid-cols-1 md:grid-cols-12 gap-3">
                 <div className="md:col-span-5 relative">
                   <label htmlFor="catalog-search" className="sr-only">
                     Filter catalog volumes
                   </label>
                   <Search
-                    className="w-4 h-4 text-[#B87A1E] dark:text-[#E5A94B] absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"
+                    className="w-4 h-4 text-[#C88A0E] dark:text-[#F2C94C] absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"
                     aria-hidden="true"
                   />
                   <input
@@ -981,7 +990,7 @@ export default function App() {
                     value={query}
                     onChange={(e) => setQuery(e.target.value)}
                     placeholder="Filter by title, Devanāgarī, IAST, author…"
-                    className="w-full min-h-[44px] pl-10 pr-4 py-2 text-sm bg-white dark:bg-[#16110E] border border-[#DFCFAF] dark:border-[#3A2E24] rounded text-[#241914] dark:text-stone-100 placeholder:text-stone-400"
+                    className="w-full min-h-[44px] pl-10 pr-4 py-2 text-sm bg-white dark:bg-[#121417] border border-[#D1D5DB] dark:border-[#2E333C] rounded text-[#181A1F] dark:text-stone-100 placeholder:text-stone-400"
                   />
                 </div>
 
@@ -990,7 +999,7 @@ export default function App() {
                     aria-label="Filter by historical period"
                     value={activeEra}
                     onChange={(e) => setActiveEra(e.target.value)}
-                    className="w-full min-h-[44px] px-3 py-2 text-sm bg-white dark:bg-[#16110E] border border-[#DFCFAF] dark:border-[#3A2E24] rounded text-[#241914] dark:text-stone-100"
+                    className="w-full min-h-[44px] px-3 py-2 text-sm bg-white dark:bg-[#121417] border border-[#D1D5DB] dark:border-[#2E333C] rounded text-[#181A1F] dark:text-stone-100"
                   >
                     <option value="all">All Historical Periods</option>
                     {availableEras.map((era) => (
@@ -1006,7 +1015,7 @@ export default function App() {
                     aria-label="Filter by manuscript script"
                     value={activeScript}
                     onChange={(e) => setActiveScript(e.target.value)}
-                    className="w-full min-h-[44px] px-3 py-2 text-sm bg-white dark:bg-[#16110E] border border-[#DFCFAF] dark:border-[#3A2E24] rounded text-[#241914] dark:text-stone-100"
+                    className="w-full min-h-[44px] px-3 py-2 text-sm bg-white dark:bg-[#121417] border border-[#D1D5DB] dark:border-[#2E333C] rounded text-[#181A1F] dark:text-stone-100"
                   >
                     <option value="all">All Scripts</option>
                     {availableScripts.map((script) => (
@@ -1024,7 +1033,7 @@ export default function App() {
                     onChange={(e) =>
                       setSortBy(e.target.value as 'chronological' | 'title' | 'accession')
                     }
-                    className="w-full min-h-[44px] px-3 py-2 text-sm bg-white dark:bg-[#16110E] border border-[#DFCFAF] dark:border-[#3A2E24] rounded text-[#241914] dark:text-stone-100"
+                    className="w-full min-h-[44px] px-3 py-2 text-sm bg-white dark:bg-[#121417] border border-[#D1D5DB] dark:border-[#2E333C] rounded text-[#181A1F] dark:text-stone-100"
                   >
                     <option value="chronological">Chronological</option>
                     <option value="title">Title (A–Z)</option>
@@ -1047,7 +1056,7 @@ export default function App() {
                     className={`px-3 py-1.5 min-h-[38px] text-xs font-medium rounded transition-colors whitespace-nowrap shrink-0 ${
                       activeDiscipline === 'all'
                         ? 'bg-[#003B71] text-white'
-                        : 'bg-white dark:bg-[#16110E] text-stone-700 dark:text-stone-300 border border-[#E5D7BC] dark:border-[#3A2E24] hover:border-[#003B71]'
+                        : 'bg-white dark:bg-[#121417] text-stone-700 dark:text-stone-300 border border-[#E2E5E9] dark:border-[#2E333C] hover:border-[#003B71]'
                     }`}
                   >
                     All ({IKS_CATALOG.length})
@@ -1064,7 +1073,7 @@ export default function App() {
                         className={`px-3 py-1.5 min-h-[38px] text-xs font-medium rounded transition-colors whitespace-nowrap shrink-0 tabular-nums ${
                           activeDiscipline === disc.id
                             ? 'bg-[#003B71] text-white'
-                            : 'bg-white dark:bg-[#16110E] text-stone-700 dark:text-stone-300 border border-[#E5D7BC] dark:border-[#3A2E24] hover:border-[#003B71]'
+                            : 'bg-white dark:bg-[#121417] text-stone-700 dark:text-stone-300 border border-[#E2E5E9] dark:border-[#2E333C] hover:border-[#003B71]'
                         }`}
                       >
                         {disc.label} ({count})
@@ -1093,8 +1102,8 @@ export default function App() {
             </div>
 
             {filteredRecords.length === 0 ? (
-              <div className="py-16 px-6 text-center border border-[#E5D7BC] dark:border-[#3A2E24] bg-white dark:bg-[#1E1713] space-y-3">
-                <p className="text-lg font-serif font-semibold text-[#241914] dark:text-stone-100">
+              <div className="py-16 px-6 text-center border border-[#E2E5E9] dark:border-[#2E333C] bg-white dark:bg-[#1B1E23] space-y-3">
+                <p className="text-lg font-serif font-semibold text-[#181A1F] dark:text-stone-100">
                   No volumes match your current filters.
                 </p>
                 <button
@@ -1117,7 +1126,7 @@ export default function App() {
                   return (
                     <article
                       key={record.id}
-                      className="group flex flex-col bg-white dark:bg-[#1E1713] border border-[#E5D7BC] dark:border-[#3A2E24] transition-colors hover:border-[#003B71] dark:hover:border-[#7EB3E6]"
+                      className="group flex flex-col bg-white dark:bg-[#1B1E23] border border-[#E2E5E9] dark:border-[#2E333C] transition-colors hover:border-[#003B71] dark:hover:border-[#7EB3E6]"
                     >
                       <span
                         className="Z3988 sr-only"
@@ -1130,7 +1139,7 @@ export default function App() {
                       <button
                         type="button"
                         onClick={() => navigateToRecord(record.id)}
-                        className="block w-full aspect-[16/10] overflow-hidden border-b border-[#E5D7BC] dark:border-[#3A2E24] text-left focus-visible:outline-none"
+                        className="block w-full aspect-[16/10] overflow-hidden border-b border-[#E2E5E9] dark:border-[#2E333C] text-left focus-visible:outline-none"
                       >
                         <ArchivalImage
                           src={record.imageUrl}
@@ -1157,7 +1166,7 @@ export default function App() {
                             <span className="tabular-nums">{record.dateLabel}</span>
                           </div>
 
-                          <h2 className="text-2xl font-serif font-semibold text-[#241914] dark:text-stone-50 leading-snug">
+                          <h2 className="text-2xl font-serif font-semibold text-[#181A1F] dark:text-stone-50 leading-snug">
                             <button
                               type="button"
                               onClick={() => navigateToRecord(record.id)}
@@ -1197,7 +1206,7 @@ export default function App() {
                           )}
                         </div>
 
-                        <div className="pt-4 border-t border-[#EFE4CE] dark:border-[#3A2E24] flex flex-wrap items-center justify-between gap-2">
+                        <div className="pt-4 border-t border-[#E9ECEF] dark:border-[#2E333C] flex flex-wrap items-center justify-between gap-2">
                           <div className="flex items-center gap-2">
                             <button
                               type="button"
@@ -1211,7 +1220,7 @@ export default function App() {
                               className={`p-2 min-w-[40px] min-h-[40px] inline-flex items-center justify-center rounded border transition-colors ${
                                 isSaved
                                   ? 'border-[#003B71] bg-[#003B71] text-white'
-                                  : 'border-[#DFCFAF] dark:border-[#3A2E24] text-stone-600 dark:text-stone-400 hover:border-[#003B71]'
+                                  : 'border-[#D1D5DB] dark:border-[#2E333C] text-stone-600 dark:text-stone-400 hover:border-[#003B71]'
                               }`}
                             >
                               {isSaved ? (
@@ -1228,7 +1237,7 @@ export default function App() {
                               className={`inline-flex items-center gap-1.5 px-3 py-2 min-h-[40px] text-xs font-medium rounded border transition-colors whitespace-nowrap shrink-0 ${
                                 copiedCitationId === record.id
                                   ? 'border-[#003B71] bg-[#003B71]/10 text-[#003B71] dark:border-[#7EB3E6] dark:bg-[#7EB3E6]/15 dark:text-[#7EB3E6]'
-                                  : 'border-[#DFCFAF] dark:border-[#3A2E24] text-stone-700 dark:text-stone-300 hover:border-[#003B71] hover:text-[#003B71] dark:hover:border-[#7EB3E6] dark:hover:text-[#7EB3E6]'
+                                  : 'border-[#D1D5DB] dark:border-[#2E333C] text-stone-700 dark:text-stone-300 hover:border-[#003B71] hover:text-[#003B71] dark:hover:border-[#7EB3E6] dark:hover:text-[#7EB3E6]'
                               }`}
                             >
                               {copiedCitationId === record.id ? (
@@ -1259,10 +1268,10 @@ export default function App() {
                 })}
               </div>
             ) : (
-              <div className="bg-white dark:bg-[#1E1713] border border-[#E5D7BC] dark:border-[#3A2E24] overflow-x-auto">
+              <div className="bg-white dark:bg-[#1B1E23] border border-[#E2E5E9] dark:border-[#2E333C] overflow-x-auto">
                 <table className="w-full text-left border-collapse text-sm">
                   <thead>
-                    <tr className="border-b border-[#E5D7BC] dark:border-[#3A2E24] bg-[#F3EBD8] dark:bg-[#16110E] text-xs uppercase tracking-wider text-stone-600 dark:text-stone-400">
+                    <tr className="border-b border-[#E2E5E9] dark:border-[#2E333C] bg-[#F1F3F5] dark:bg-[#121417] text-xs uppercase tracking-wider text-stone-600 dark:text-stone-400">
                       {viewMode === 'scholarly' && (
                         <th className="py-3 px-4 font-medium whitespace-nowrap">Accession</th>
                       )}
@@ -1275,13 +1284,13 @@ export default function App() {
                       </th>
                     </tr>
                   </thead>
-                  <tbody className="divide-y divide-[#EFE4CE] dark:divide-[#3A2E24]">
+                  <tbody className="divide-y divide-[#E9ECEF] dark:divide-[#2E333C]">
                     {filteredRecords.map((record) => {
                       const isSaved = savedIds.includes(record.id);
                       return (
                         <tr
                           key={record.id}
-                          className="hover:bg-[#FBF6EC]/70 dark:hover:bg-[#261D17]/50 transition-colors"
+                          className="hover:bg-[#F8F9FA]/70 dark:hover:bg-[#242830]/50 transition-colors"
                         >
                           {viewMode === 'scholarly' && (
                             <td className="py-3.5 px-4 font-mono text-xs text-stone-500 dark:text-stone-400 whitespace-nowrap tabular-nums">
@@ -1299,7 +1308,7 @@ export default function App() {
                             <button
                               type="button"
                               onClick={() => navigateToRecord(record.id)}
-                              className="text-left font-serif font-semibold text-base text-[#241914] dark:text-stone-100 hover:text-[#003B71] dark:hover:text-[#7EB3E6]"
+                              className="text-left font-serif font-semibold text-base text-[#181A1F] dark:text-stone-100 hover:text-[#003B71] dark:hover:text-[#7EB3E6]"
                             >
                               {record.titleIast}
                             </button>
@@ -1371,25 +1380,36 @@ export default function App() {
              - Five Visual Discipline Buttons → Open Interactive Knowledge Tree
              - Zero always-visible technical strips or verbose copy
              ═══════════════════════════════════════════════════════════════════ */
-          <section className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 sm:pt-16 pb-16 sm:pb-24 space-y-12 sm:space-y-14">
-            {/* 1. Sacred Upaniṣadic Invocation */}
+          <section className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 sm:pt-12 pb-16 sm:pb-24 space-y-10 sm:space-y-12">
+            {/* 1. Prominent Institutional Logo Crest & Sacred Upaniṣadic Invocation */}
             <div className="text-center max-w-3xl mx-auto space-y-3.5">
-              <p className="text-[11px] uppercase tracking-[0.22em] text-[#1D4A2E] dark:text-[#E5A94B]">
+              <div className="flex justify-center pb-1">
+                <img
+                  src={logoEmblem}
+                  alt="Bhāratīya-Vijñāna-Kośa — Emblem of Indian Sciences"
+                  className="h-24 sm:h-28 md:h-32 w-auto object-contain drop-shadow-[0_2px_6px_rgba(0,59,113,0.10)]"
+                />
+              </div>
+
+              <p className="text-[11px] uppercase tracking-[0.22em] font-semibold text-[#003B71] dark:text-[#7EB3E6]">
                 Muṇḍaka Upaniṣad 1.1.4
               </p>
 
               <h1
                 lang="sa"
-                className="font-devanagari text-2xl sm:text-3xl lg:text-[2.15rem] font-medium leading-relaxed text-[#6B0F0F] dark:text-[#F4E3C1]"
+                className="font-devanagari text-2xl sm:text-3xl lg:text-[2.15rem] font-medium leading-relaxed text-[#003B71] dark:text-[#7EB3E6]"
               >
                 द्वे विद्ये वेदितव्ये इति ह स्म यद्ब्रह्मविदो वदन्ति परा चैवापरा च ॥
               </h1>
 
-              <div className="w-24 h-px mx-auto bg-[#1D4A2E]/60 dark:bg-[#E5A94B]/50" aria-hidden="true" />
+              <div
+                className="w-32 h-[2px] mx-auto bg-gradient-to-r from-[#E0A82E] via-[#003B71] to-[#2E6B24] rounded-full"
+                aria-hidden="true"
+              />
 
               <p
                 lang="sa-Latn"
-                className="font-serif italic text-base sm:text-lg text-stone-700 dark:text-stone-300"
+                className="font-serif italic text-base sm:text-lg text-[#003B71]/85 dark:text-[#A3C9EE]"
               >
                 dve vidye veditavye iti ha sma yad brahmavido vadanti — parā caivāparā ca
               </p>
@@ -1415,7 +1435,7 @@ export default function App() {
                   value={homeQuery}
                   onChange={(e) => setHomeQuery(e.target.value)}
                   placeholder="Search all books in any language — English, संस्कृतम्, हिन्दी, বাংলা, தமிழ், IAST…"
-                  className="w-full min-h-[54px] pl-12 pr-24 py-3 text-sm sm:text-base bg-white dark:bg-[#1E1713] border border-[#DFCFAF] dark:border-[#3A2E24] rounded shadow-xs text-[#241914] dark:text-stone-50 placeholder:text-stone-400 focus:border-[#003B71] dark:focus:border-[#7EB3E6] focus:outline-none transition-colors"
+                  className="w-full min-h-[54px] pl-12 pr-24 py-3 text-sm sm:text-base bg-white dark:bg-[#1B1E23] border border-[#D1D5DB] dark:border-[#2E333C] rounded shadow-xs text-[#181A1F] dark:text-stone-50 placeholder:text-stone-400 focus:border-[#003B71] dark:focus:border-[#7EB3E6] focus:outline-none transition-colors"
                 />
                 {homeQuery ? (
                   <button
@@ -1430,7 +1450,7 @@ export default function App() {
                   <button
                     type="button"
                     onClick={() => setUniversalSearchOpen(true)}
-                    className="hidden sm:inline-flex items-center gap-1.5 absolute right-2.5 top-1/2 -translate-y-1/2 px-2.5 py-1.5 text-[11px] font-medium text-[#003B71] dark:text-[#7EB3E6] hover:bg-[#003B71]/8 dark:hover:bg-[#7EB3E6]/10 border border-[#003B71]/25 dark:border-[#3A2E24] rounded transition-colors"
+                    className="hidden sm:inline-flex items-center gap-1.5 absolute right-2.5 top-1/2 -translate-y-1/2 px-2.5 py-1.5 text-[11px] font-medium text-[#003B71] dark:text-[#7EB3E6] hover:bg-[#003B71]/8 dark:hover:bg-[#7EB3E6]/10 border border-[#003B71]/25 dark:border-[#2E333C] rounded transition-colors"
                   >
                     <Globe className="w-3.5 h-3.5" aria-hidden="true" />
                     <span>All Books</span>
@@ -1469,26 +1489,32 @@ export default function App() {
             {/* 3. Five Scientific Discipline Category Buttons → Visual Knowledge Tree */}
             <div className="space-y-5 pt-2">
               <div className="text-center">
-                <p className="text-xs uppercase tracking-[0.18em] text-[#1D4A2E] dark:text-[#E5A94B]">
+                <p className="text-xs font-medium uppercase tracking-[0.18em] text-[#2E6B24] dark:text-[#7AC46B]">
                   Select a Branch to Open the Visual Knowledge Tree
                 </p>
               </div>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3.5">
-                {DISCIPLINES.map((disc) => {
+                {DISCIPLINES.map((disc, idx) => {
                   const count = IKS_CATALOG.filter((r) => r.discipline === disc.id).length;
+                  const topAccentClass =
+                    idx % 3 === 0
+                      ? 'border-t-[#E0A82E]'
+                      : idx % 3 === 1
+                        ? 'border-t-[#003B71] dark:border-t-[#7EB3E6]'
+                        : 'border-t-[#2E6B24] dark:border-t-[#7AC46B]';
                   return (
                     <button
                       key={disc.id}
                       type="button"
                       onClick={() => navigateToTree(disc.id)}
-                      className="group p-5 min-h-[144px] bg-white dark:bg-[#1E1713] border border-[#E5D7BC] dark:border-[#3A2E24] hover:border-[#003B71] dark:hover:border-[#7EB3E6] text-left flex flex-col justify-between transition-all hover:shadow-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#003B71]"
+                      className={`group p-5 min-h-[144px] bg-white dark:bg-[#1B1E23] border border-[#E2E5E9] dark:border-[#2E333C] border-t-[3px] ${topAccentClass} hover:border-[#003B71] dark:hover:border-[#7EB3E6] text-left flex flex-col justify-between transition-all hover:shadow-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#003B71]`}
                     >
                       <div className="flex items-start justify-between gap-2">
-                        <span className="text-[#003B71] group-hover:text-[#6B0F0F] dark:text-[#7EB3E6] dark:group-hover:text-[#E5A94B] transition-colors">
+                        <span className="text-[#003B71] group-hover:text-[#C88A0E] dark:text-[#7EB3E6] dark:group-hover:text-[#F2C94C] transition-colors">
                           <DisciplineIcon id={disc.id} />
                         </span>
-                        <span className="text-[11px] font-mono text-stone-500 dark:text-stone-400 tabular-nums">
+                        <span className="text-[11px] font-mono text-[#8A5A00] dark:text-[#F2C94C] tabular-nums">
                           {count} {count === 1 ? 'vol' : 'vols'}
                         </span>
                       </div>
@@ -1496,11 +1522,11 @@ export default function App() {
                       <div className="space-y-1 pt-4">
                         <div
                           lang="sa"
-                          className="font-devanagari text-sm text-[#1D4A2E] dark:text-[#D4BC8B]"
+                          className="font-devanagari text-sm text-[#2E6B24] dark:text-[#7AC46B]"
                         >
                           {disc.sanskrit}
                         </div>
-                        <div className="font-serif text-base font-semibold text-[#241914] dark:text-stone-50 group-hover:text-[#003B71] dark:group-hover:text-[#7EB3E6] leading-snug transition-colors">
+                        <div className="font-serif text-base font-semibold text-[#181A1F] dark:text-stone-50 group-hover:text-[#003B71] dark:group-hover:text-[#7EB3E6] leading-snug transition-colors">
                           {disc.label}
                         </div>
                       </div>
@@ -1519,7 +1545,7 @@ export default function App() {
                   <GitBranch className="w-3.5 h-3.5 text-[#003B71] dark:text-[#7EB3E6]" aria-hidden="true" />
                   <span>View Complete Knowledge Tree</span>
                 </button>
-                <span aria-hidden="true" className="text-[#D4BC8B] dark:text-[#4D3D2E]">
+                <span aria-hidden="true" className="text-[#CBD2D9] dark:text-[#4B5563]">
                   ·
                 </span>
                 <button
@@ -1536,22 +1562,22 @@ export default function App() {
         )}
       </main>
 
-      {/* Quiet Institutional Footer (Standards & Machine-Readable Endpoints Hidden Until Requested) */}
-      <footer className="border-t border-[#E5D7BC] dark:border-[#3A2E24] bg-[#F3EBD8] dark:bg-[#1E1713]">
+      {/* Quiet Institutional Footer (Logo Gold, IIT Indore Blue & Logo Green Harmony) */}
+      <footer className="border-t-2 border-t-[#E0A82E] bg-[#F1F3F5] dark:bg-[#1B1E23]">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-6 text-sm">
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-6">
-            {/* Emblem & Name */}
-            <div className="inline-flex items-center gap-3">
+            {/* Bundled Emblem & Name */}
+            <div className="inline-flex items-center gap-3.5">
               <img
-                src="/logo-emblem.png"
+                src={logoEmblem}
                 alt="Bhāratīya-Vijñāna-Kośa emblem"
-                className="h-10 w-auto object-contain shrink-0"
+                className="h-12 w-auto object-contain shrink-0"
               />
               <div>
-                <div className="font-serif text-lg font-bold text-[#6B0F0F] dark:text-[#F4E3C1] leading-tight">
+                <div className="font-serif text-lg font-bold text-[#003B71] dark:text-[#F3F4F6] leading-tight">
                   Bhāratīya-Vijñāna-Kośa
                 </div>
-                <div className="text-[11px] uppercase tracking-wider text-[#1D4A2E] dark:text-[#D4BC8B]">
+                <div className="text-[11px] font-medium uppercase tracking-wider text-[#2E6B24] dark:text-[#7AC46B]">
                   Indian Knowledge Systems · Open Archival Collection
                 </div>
               </div>
@@ -1596,13 +1622,13 @@ export default function App() {
 
           {/* Optional Expandable Standards & Machine-Readable Endpoints Drawer (Hidden by Default) */}
           {endpointsPanelOpen && (
-            <div className="p-5 bg-white dark:bg-[#16110E] border border-[#E5D7BC] dark:border-[#3A2E24] space-y-5">
+            <div className="p-5 bg-white dark:bg-[#121417] border border-[#E2E5E9] dark:border-[#2E333C] space-y-5">
               <div className="grid grid-cols-2 lg:grid-cols-4 gap-5 text-xs">
                 <div>
                   <div className="uppercase tracking-wider text-stone-500 dark:text-stone-400">
                     Indexed Corpus
                   </div>
-                  <div className="mt-1 font-serif text-base font-semibold text-[#241914] dark:text-stone-100 tabular-nums">
+                  <div className="mt-1 font-serif text-base font-semibold text-[#181A1F] dark:text-stone-100 tabular-nums">
                     {IKS_CATALOG.length} Archival Volumes
                   </div>
                   <div className="text-stone-500 dark:text-stone-400 tabular-nums">
@@ -1614,7 +1640,7 @@ export default function App() {
                   <div className="uppercase tracking-wider text-stone-500 dark:text-stone-400">
                     Metadata Schemas
                   </div>
-                  <div className="mt-1 font-serif text-base font-semibold text-[#241914] dark:text-stone-100">
+                  <div className="mt-1 font-serif text-base font-semibold text-[#181A1F] dark:text-stone-100">
                     7 Open Formats
                   </div>
                   <div className="text-stone-500 dark:text-stone-400">
@@ -1626,7 +1652,7 @@ export default function App() {
                   <div className="uppercase tracking-wider text-stone-500 dark:text-stone-400">
                     Harvest Protocols
                   </div>
-                  <div className="mt-1 font-serif text-base font-semibold text-[#241914] dark:text-stone-100">
+                  <div className="mt-1 font-serif text-base font-semibold text-[#181A1F] dark:text-stone-100">
                     OAI-PMH 2.0 &amp; IIIF 3.0
                   </div>
                   <div className="text-stone-500 dark:text-stone-400">
@@ -1652,7 +1678,7 @@ export default function App() {
                 </div>
               </div>
 
-              <div className="pt-4 border-t border-[#EFE4CE] dark:border-[#3A2E24] flex flex-wrap items-center gap-x-6 gap-y-2 text-xs font-mono">
+              <div className="pt-4 border-t border-[#E9ECEF] dark:border-[#2E333C] flex flex-wrap items-center gap-x-6 gap-y-2 text-xs font-mono">
                 <span className="font-sans uppercase tracking-wider text-[11px] text-stone-500 dark:text-stone-400">
                   Machine-Readable Endpoints:
                 </span>
@@ -1682,13 +1708,29 @@ export default function App() {
             </div>
           )}
 
+          {/* Institutional Acknowledgements */}
+          <div className="p-4 sm:p-5 bg-white dark:bg-[#121417] border border-[#E2E5E9] dark:border-[#2E333C] border-l-4 border-l-[#003B71] dark:border-l-[#7EB3E6] space-y-1.5">
+            <h2 className="text-[11px] font-semibold uppercase tracking-[0.18em] text-[#003B71] dark:text-[#7EB3E6]">
+              Acknowledgements
+            </h2>
+            <p className="text-xs sm:text-[13px] leading-relaxed text-stone-700 dark:text-stone-300">
+              We express our sincere gratitude to{' '}
+              <strong className="font-semibold text-[#181A1F] dark:text-stone-100">
+                Prof. Ganti Suryanarayana Murthy
+              </strong>
+              , National Coordinator of the Indian Knowledge Systems (IKS) Division, Ministry of
+              Education, Government of India, for his generous guidance and invaluable advice on this
+              initiative.
+            </p>
+          </div>
+
           {/* Curatorial & Engineering Attribution */}
-          <div className="pt-5 border-t border-[#1D4A2E]/30 dark:border-[#3A2E24] flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+          <div className="pt-5 border-t border-[#E0A82E]/50 dark:border-[#2E333C] flex flex-col sm:flex-row sm:items-end justify-between gap-4">
             <div className="space-y-1 max-w-3xl">
-              <p className="text-xs font-medium text-[#6B0F0F] dark:text-[#F4E3C1]">
+              <p className="text-xs font-semibold text-[#8A5A00] dark:text-[#F2C94C]">
                 Designed and made by Buddhodev Ghosh
               </p>
-              <p className="text-xs leading-relaxed text-[#1D4A2E] dark:text-stone-300">
+              <p className="text-xs leading-relaxed text-[#2E6B24] dark:text-[#7AC46B]">
                 Former PA-I, TKDL Unit, CSIR, New Delhi · Alumnus of IIT Bombay and RKMVERI, Belur Math.
               </p>
             </div>

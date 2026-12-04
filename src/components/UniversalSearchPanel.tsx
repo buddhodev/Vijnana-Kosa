@@ -61,11 +61,11 @@ export const UniversalSearchResults: React.FC<UniversalSearchResultsProps> = ({
   const totalCount = result.exactMatches.length + result.contextMatches.length;
 
   return (
-    <div className="border border-[#E5D7BC] dark:border-[#3A2E24] bg-white dark:bg-[#1E1713] divide-y divide-[#E5D7BC] dark:divide-[#3A2E24] text-left">
+    <div className="border border-[#E2E5E9] dark:border-[#2E333C] bg-white dark:bg-[#1B1E23] divide-y divide-[#E2E5E9] dark:divide-[#2E333C] text-left">
       {/* Summary Header */}
-      <div className="px-5 py-3.5 bg-[#F3EBD8]/75 dark:bg-[#16110E] flex flex-wrap items-center justify-between gap-3">
+      <div className="px-5 py-3.5 bg-[#F1F3F5]/75 dark:bg-[#121417] flex flex-wrap items-center justify-between gap-3">
         <div className="space-y-0.5">
-          <div className="text-xs font-medium text-[#241914] dark:text-stone-200 tabular-nums">
+          <div className="text-xs font-medium text-[#181A1F] dark:text-stone-200 tabular-nums">
             {totalCount === 0
               ? `No passages matched “${result.query}”`
               : `${result.exactMatches.length} word-by-word · ${result.contextMatches.length} context-wise matches for “${result.query}”`}
@@ -80,7 +80,7 @@ export const UniversalSearchResults: React.FC<UniversalSearchResultsProps> = ({
           <button
             type="button"
             onClick={onClear}
-            className="text-xs font-medium text-stone-600 dark:text-stone-400 hover:text-[#6B0F0F] dark:hover:text-[#E5A94B]"
+            className="text-xs font-medium text-stone-600 dark:text-stone-400 hover:text-[#003B71] dark:hover:text-[#7EB3E6]"
           >
             Clear search
           </button>
@@ -103,10 +103,10 @@ export const UniversalSearchResults: React.FC<UniversalSearchResultsProps> = ({
             <div className="flex items-center justify-between gap-2">
               <div className="flex items-center gap-2">
                 <BookOpen
-                  className="w-4 h-4 text-[#6B0F0F] dark:text-[#E5A94B] shrink-0"
+                  className="w-4 h-4 text-[#003B71] dark:text-[#7EB3E6] shrink-0"
                   aria-hidden="true"
                 />
-                <h3 className="text-xs font-semibold uppercase tracking-wider text-[#241914] dark:text-stone-100">
+                <h3 className="text-xs font-semibold uppercase tracking-wider text-[#181A1F] dark:text-stone-100">
                   1. Word-by-Word Matches ({result.exactMatches.length})
                 </h3>
               </div>
@@ -130,7 +130,7 @@ export const UniversalSearchResults: React.FC<UniversalSearchResultsProps> = ({
                     >
                       <div className="flex flex-wrap items-baseline justify-between gap-2">
                         <div className="flex flex-wrap items-baseline gap-2">
-                          <span className="font-serif font-semibold text-base text-[#241914] dark:text-stone-50 group-hover:text-[#6B0F0F] dark:group-hover:text-[#E5A94B] transition-colors">
+                          <span className="font-serif font-semibold text-base text-[#181A1F] dark:text-stone-50 group-hover:text-[#003B71] dark:group-hover:text-[#7EB3E6] transition-colors">
                             {hit.record.titleIast}
                           </span>
                           <span
@@ -147,7 +147,7 @@ export const UniversalSearchResults: React.FC<UniversalSearchResultsProps> = ({
                       <p className="text-xs sm:text-[13px] leading-relaxed text-stone-600 dark:text-stone-300">
                         <HighlightedSnippet text={hit.snippet} term={hit.matchedTerm} />
                       </p>
-                      <div className="inline-flex items-center gap-1 text-[11px] font-medium text-[#6B0F0F] dark:text-[#E5A94B]">
+                      <div className="inline-flex items-center gap-1 text-[11px] font-medium text-[#003B71] dark:text-[#7EB3E6]">
                         <span>Open treatise</span>
                         <ArrowRight className="w-3 h-3" aria-hidden="true" />
                       </div>
@@ -159,14 +159,14 @@ export const UniversalSearchResults: React.FC<UniversalSearchResultsProps> = ({
           </div>
 
           {/* TIER 2: CONTEXT-WISE & CONCEPTUAL MATCHES (ALWAYS SECOND) */}
-          <div className="p-5 space-y-3 bg-[#FBF6EC]/75 dark:bg-[#16110E]/60">
+          <div className="p-5 space-y-3 bg-[#F8F9FA]/75 dark:bg-[#121417]/60">
             <div className="flex items-center justify-between gap-2">
               <div className="flex items-center gap-2">
                 <Sparkles
-                  className="w-4 h-4 text-[#B87A1E] dark:text-[#E5A94B] shrink-0"
+                  className="w-4 h-4 text-[#C88A0E] dark:text-[#F2C94C] shrink-0"
                   aria-hidden="true"
                 />
-                <h3 className="text-xs font-semibold uppercase tracking-wider text-[#241914] dark:text-stone-100">
+                <h3 className="text-xs font-semibold uppercase tracking-wider text-[#181A1F] dark:text-stone-100">
                   2. Context-Wise &amp; Conceptual Matches ({result.contextMatches.length})
                 </h3>
               </div>
@@ -180,7 +180,7 @@ export const UniversalSearchResults: React.FC<UniversalSearchResultsProps> = ({
                 All related works in this subject are already shown in the word-by-word matches above.
               </p>
             ) : (
-              <ul className="divide-y divide-[#E5D7BC]/70 dark:divide-[#3A2E24]">
+              <ul className="divide-y divide-[#E2E5E9]/70 dark:divide-[#2E333C]">
                 {result.contextMatches.map((hit) => (
                   <li key={hit.id} className="py-3 first:pt-1 last:pb-0">
                     <button
@@ -190,7 +190,7 @@ export const UniversalSearchResults: React.FC<UniversalSearchResultsProps> = ({
                     >
                       <div className="flex flex-wrap items-baseline justify-between gap-2">
                         <div className="flex flex-wrap items-baseline gap-2">
-                          <span className="font-serif font-semibold text-base text-[#241914] dark:text-stone-50 group-hover:text-[#003B71] dark:group-hover:text-[#7EB3E6] transition-colors">
+                          <span className="font-serif font-semibold text-base text-[#181A1F] dark:text-stone-50 group-hover:text-[#003B71] dark:group-hover:text-[#7EB3E6] transition-colors">
                             {hit.record.titleIast}
                           </span>
                           <span className="text-xs text-stone-500 dark:text-stone-400">
@@ -198,7 +198,7 @@ export const UniversalSearchResults: React.FC<UniversalSearchResultsProps> = ({
                           </span>
                         </div>
                         {hit.reason && (
-                          <span className="text-[11px] font-medium text-[#1D4A2E] dark:text-[#E5A94B]">
+                          <span className="text-[11px] font-medium text-[#2E6B24] dark:text-[#7AC46B]">
                             {hit.reason}
                           </span>
                         )}
@@ -294,14 +294,14 @@ export const UniversalSearchModal: React.FC<UniversalSearchModalProps> = ({
         if (e.target === e.currentTarget) onClose();
       }}
     >
-      <div className="w-full max-w-3xl bg-[#FBF6EC] dark:bg-[#16110E] border border-[#DFCFAF] dark:border-[#3A2E24] shadow-2xl overflow-hidden">
+      <div className="w-full max-w-3xl bg-[#F8F9FA] dark:bg-[#121417] border border-[#D1D5DB] dark:border-[#2E333C] shadow-2xl overflow-hidden">
         {/* Modal Header */}
-        <div className="px-5 py-4 border-b border-[#E5D7BC] dark:border-[#3A2E24] flex items-center justify-between gap-4">
+        <div className="px-5 py-4 border-b border-[#E2E5E9] dark:border-[#2E333C] flex items-center justify-between gap-4">
           <div className="flex items-center gap-2">
-            <Globe className="w-4 h-4 text-[#6B0F0F] dark:text-[#E5A94B]" aria-hidden="true" />
+            <Globe className="w-4 h-4 text-[#C88A0E] dark:text-[#F2C94C]" aria-hidden="true" />
             <h2
               id="universal-search-title"
-              className="text-base font-serif font-semibold text-[#6B0F0F] dark:text-[#F4E3C1]"
+              className="text-base font-serif font-semibold text-[#003B71] dark:text-[#F3F4F6]"
             >
               Universal All-Book Search
             </h2>
@@ -310,7 +310,7 @@ export const UniversalSearchModal: React.FC<UniversalSearchModalProps> = ({
             type="button"
             onClick={onClose}
             aria-label="Close universal search"
-            className="p-2 min-w-[40px] min-h-[40px] inline-flex items-center justify-center text-stone-500 hover:text-[#6B0F0F] dark:hover:text-[#E5A94B] rounded"
+            className="p-2 min-w-[40px] min-h-[40px] inline-flex items-center justify-center text-stone-500 hover:text-[#003B71] dark:hover:text-[#7EB3E6] rounded"
           >
             <X className="w-4 h-4" />
           </button>
@@ -320,7 +320,7 @@ export const UniversalSearchModal: React.FC<UniversalSearchModalProps> = ({
         <div className="p-5 space-y-3">
           <div className="relative">
             <Search
-              className="w-4 h-4 text-[#B87A1E] dark:text-[#E5A94B] absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"
+              className="w-4 h-4 text-[#C88A0E] dark:text-[#F2C94C] absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"
               aria-hidden="true"
             />
             <input
@@ -329,7 +329,7 @@ export const UniversalSearchModal: React.FC<UniversalSearchModalProps> = ({
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               placeholder="Search all books in any language (English, संस्कृतम्, हिन्दी, বাংলা, தமிழ், IAST)…"
-              className="w-full min-h-[48px] pl-10 pr-10 py-2.5 text-sm sm:text-base bg-white dark:bg-[#1E1713] border border-[#DFCFAF] dark:border-[#3A2E24] rounded text-[#241914] dark:text-stone-50 placeholder:text-stone-400 focus:border-[#6B0F0F] dark:focus:border-[#E5A94B] focus:outline-none"
+              className="w-full min-h-[48px] pl-10 pr-10 py-2.5 text-sm sm:text-base bg-white dark:bg-[#1B1E23] border border-[#D1D5DB] dark:border-[#2E333C] rounded text-[#181A1F] dark:text-stone-50 placeholder:text-stone-400 focus:border-[#003B71] dark:focus:border-[#7EB3E6] focus:outline-none"
             />
             {query && (
               <button
@@ -350,7 +350,7 @@ export const UniversalSearchModal: React.FC<UniversalSearchModalProps> = ({
                 key={sample.label}
                 type="button"
                 onClick={() => setQuery(sample.query)}
-                className="px-2 py-1 border border-[#E5D7BC] dark:border-[#3A2E24] bg-white dark:bg-[#1E1713] hover:border-[#6B0F0F] dark:hover:border-[#E5A94B] text-[#241914] dark:text-stone-300 rounded-xs transition-colors"
+                className="px-2 py-1 border border-[#E2E5E9] dark:border-[#2E333C] bg-white dark:bg-[#1B1E23] hover:border-[#E0A82E] hover:text-[#003B71] dark:hover:border-[#F2C94C] dark:hover:text-[#F2C94C] text-[#181A1F] dark:text-stone-300 rounded-xs transition-colors"
               >
                 {sample.label}
               </button>
