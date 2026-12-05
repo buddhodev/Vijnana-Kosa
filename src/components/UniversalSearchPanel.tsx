@@ -1,7 +1,14 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { ArrowRight, BookOpen, Globe, Search, Sparkles, X } from 'lucide-react';
 import { IKS_CATALOG } from '../data/iksCatalog';
-import { runUniversalSearch, SearchHit, UniversalSearchResult } from '../lib/universalSearch';
+import {
+  isFullTextIndexReady,
+  preloadAllFullTexts,
+  runUniversalSearchSync,
+  SearchHit,
+  subscribeFullTextIndexUpdates,
+  UniversalSearchResult,
+} from '../lib/universalSearch';
 
 function escapeRegExp(str: string): string {
   return str.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
@@ -48,7 +55,7 @@ export const UniversalSearchResults: React.FC<UniversalSearchResultsProps> = ({
   onOpenHit,
   onClear,
 }) => {
-  if (searching) {
+  if (searching && !result) {
     return (
       <div className="p-6 text-center text-sm text-stone-500 dark:text-stone-400 border border-stone-200 dark:border-stone-800 bg-white dark:bg-stone-900">
         Searching across all {IKS_CATALOG.length} treatises and digitized full-text books…
@@ -67,8 +74,15 @@ export const UniversalSearchResults: React.FC<UniversalSearchResultsProps> = ({
         <div className="space-y-0.5">
           <div className="text-xs font-medium text-[#181A1F] dark:text-stone-200 tabular-nums">
             {totalCount === 0
-              ? `No passages matched “${result.query}”`
+              ? result.fullTextsLoaded
+                ? `No passages matched “${result.query}”`
+                : `Searching full-text editions for “${result.query}”…`
               : `${result.exactMatches.length} word-by-word · ${result.contextMatches.length} context-wise matches for “${result.query}”`}
+            {!result.fullTextsLoaded && totalCount > 0 && (
+              <span className="ml-2 font-normal text-stone-500 dark:text-stone-400">
+                · scanning full texts…
+              </span>
+            )}
           </div>
           {result.normalizedScriptHint && (
             <div className="text-[11px] text-stone-500 dark:text-stone-400">
@@ -230,7 +244,7 @@ const SAMPLE_QUERIES = [
   { label: 'zinc distillation', query: 'zinc' },
   { label: 'रसायन', query: 'रसायन' },
   { label: 'surgery', query: 'surgery' },
-  { label: 'কৃষি', query: 'কৃषि' },
+  { label: 'কৃষি', query: 'কৃষি' },
 ];
 
 export const UniversalSearchModal: React.FC<UniversalSearchModalProps> = ({
@@ -245,6 +259,8 @@ export const UniversalSearchModal: React.FC<UniversalSearchModalProps> = ({
 
   useEffect(() => {
     if (!open) return;
+    // Start warming full-text index immediately when modal opens
+    void preloadAllFullTexts();
     window.setTimeout(() => inputRef.current?.focus(), 40);
     const onKeyDown = (e: KeyboardEvent) => {
       if (e.key === 'Escape') onClose();
@@ -261,24 +277,33 @@ export const UniversalSearchModal: React.FC<UniversalSearchModalProps> = ({
       setSearching(false);
       return;
     }
+
     let cancelled = false;
-    setSearching(true);
     const timer = window.setTimeout(() => {
-      runUniversalSearch(trimmed)
-        .then((res) => {
-          if (!cancelled) {
-            setResult(res);
-            setSearching(false);
-          }
-        })
-        .catch(() => {
-          if (!cancelled) setSearching(false);
-        });
-    }, 180);
+      if (cancelled) return;
+      const instant = runUniversalSearchSync(trimmed);
+      setResult(instant);
+      setSearching(
+        !instant.fullTextsLoaded &&
+          instant.exactMatches.length === 0 &&
+          instant.contextMatches.length === 0
+      );
+      if (!isFullTextIndexReady()) {
+        void preloadAllFullTexts();
+      }
+    }, 45);
+
+    const unsubscribe = subscribeFullTextIndexUpdates(() => {
+      if (cancelled) return;
+      const updated = runUniversalSearchSync(trimmed);
+      setResult(updated);
+      setSearching(false);
+    });
 
     return () => {
       cancelled = true;
       window.clearTimeout(timer);
+      unsubscribe();
     };
   }, [query, open]);
 

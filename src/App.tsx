@@ -41,7 +41,14 @@ import {
   subscribeUserPreferences,
   ViewMode,
 } from './lib/firebase';
-import { runUniversalSearch, SearchHit, UniversalSearchResult } from './lib/universalSearch';
+import {
+  isFullTextIndexReady,
+  preloadAllFullTexts,
+  runUniversalSearchSync,
+  SearchHit,
+  subscribeFullTextIndexUpdates,
+  UniversalSearchResult,
+} from './lib/universalSearch';
 import { useDocumentMetadata } from './hooks/useDocumentMetadata';
 import { ArchivalImage } from './components/ArchivalImage';
 import { TextDetailView } from './components/TextDetailView';
@@ -54,6 +61,7 @@ import {
   FontScalePreference,
   ThemePreference,
 } from './components/AccessibilityDrawer';
+import { AnuvadaLanguage, DEFAULT_ANUVADA_LANGUAGE } from './lib/translationService';
 import logoEmblem from './assets/images/logo-emblem.png';
 
 type AppView = 'home' | 'tree' | 'catalog' | 'detail' | 'standards';
@@ -130,8 +138,9 @@ function readRouteFromUrl(): {
     return { view: 'catalog', textId: null, discipline: 'all' };
   }
   if (v === 'tree') {
-    const d = params.get('discipline');
-    const validDisc = DISCIPLINES.find((item) => item.id === d)?.id ?? 'all';
+    const rawD = params.get('discipline');
+    const normalizedD = rawD === 'krishi-vrksayurveda' ? 'krishi-vrsti' : rawD;
+    const validDisc = DISCIPLINES.find((item) => item.id === normalizedD)?.id ?? 'all';
     return { view: 'tree', textId: null, discipline: validDisc };
   }
   return { view: 'home', textId: null, discipline: 'all' };
@@ -147,7 +156,7 @@ function DisciplineIcon({ id }: { id: DisciplineId }) {
       return <FlaskConical className="w-5 h-5" aria-hidden="true" />;
     case 'silpa-yantra':
       return <Landmark className="w-5 h-5" aria-hidden="true" />;
-    case 'krishi-vrksayurveda':
+    case 'krishi-vrsti':
       return <Sprout className="w-5 h-5" aria-hidden="true" />;
   }
 }
@@ -181,9 +190,10 @@ export default function App() {
   const [sortBy, setSortBy] = useState<'chronological' | 'title' | 'accession'>('chronological');
   const [displayMode, setDisplayMode] = useState<CatalogDisplayMode>('grid');
 
-  // Persistent Reading Basket & Reader Accessibility Preferences
+  // Persistent Reading Basket, Reader Accessibility Preferences & Universal Anuvāda Language (English default)
   const [savedIds, setSavedIds] = useState<string[]>(readInitialBasket);
   const [prefs, setPrefs] = useState<ReaderPrefs>(readInitialPrefs);
+  const [anuvadaLang, setAnuvadaLang] = useState<AnuvadaLanguage>(DEFAULT_ANUVADA_LANGUAGE);
 
   // Overlays & Optional Drawers
   const [universalSearchOpen, setUniversalSearchOpen] = useState(false);
@@ -316,7 +326,15 @@ export default function App() {
     return () => window.clearTimeout(timer);
   }, [user, viewMode, savedIds, prefs]);
 
-  // Debounced Homepage All-Book Multi-Language Search
+  // Gently pre-warm full-text search index during browser idle time so first search is instant
+  useEffect(() => {
+    const timer = window.setTimeout(() => {
+      void preloadAllFullTexts();
+    }, 1800);
+    return () => window.clearTimeout(timer);
+  }, []);
+
+  // Instant Two-Phase Homepage All-Book Multi-Language Search (zero-wait catalog + live full-text upgrade)
   useEffect(() => {
     const trimmed = homeQuery.trim();
     if (!trimmed) {
@@ -324,24 +342,29 @@ export default function App() {
       setHomeSearching(false);
       return;
     }
+
     let cancelled = false;
-    setHomeSearching(true);
     const timer = window.setTimeout(() => {
-      runUniversalSearch(trimmed)
-        .then((res) => {
-          if (!cancelled) {
-            setHomeSearchResult(res);
-            setHomeSearching(false);
-          }
-        })
-        .catch(() => {
-          if (!cancelled) setHomeSearching(false);
-        });
-    }, 180);
+      if (cancelled) return;
+      const instant = runUniversalSearchSync(trimmed);
+      setHomeSearchResult(instant);
+      setHomeSearching(!instant.fullTextsLoaded && instant.exactMatches.length === 0 && instant.contextMatches.length === 0);
+      if (!isFullTextIndexReady()) {
+        void preloadAllFullTexts();
+      }
+    }, 45);
+
+    const unsubscribe = subscribeFullTextIndexUpdates(() => {
+      if (cancelled) return;
+      const updated = runUniversalSearchSync(trimmed);
+      setHomeSearchResult(updated);
+      setHomeSearching(false);
+    });
 
     return () => {
       cancelled = true;
       window.clearTimeout(timer);
+      unsubscribe();
     };
   }, [homeQuery]);
 
@@ -891,6 +914,8 @@ export default function App() {
             isSaved={savedIds.includes(activeRecord.id)}
             defaultShowDevanagari={prefs.defaultShowDevanagari}
             viewMode={viewMode}
+            anuvadaLang={anuvadaLang}
+            onChangeAnuvadaLang={setAnuvadaLang}
             initialSearchQuery={detailSearchQuery}
             backLabel={detailBackLabel}
             onChangeViewMode={handleChangeViewMode}
@@ -1433,6 +1458,7 @@ export default function App() {
                   id="homepage-universal-search"
                   type="search"
                   value={homeQuery}
+                  onFocus={() => void preloadAllFullTexts()}
                   onChange={(e) => setHomeQuery(e.target.value)}
                   placeholder="Search all books in any language — English, संस्कृतम्, हिन्दी, বাংলা, தமிழ், IAST…"
                   className="w-full min-h-[54px] pl-12 pr-24 py-3 text-sm sm:text-base bg-white dark:bg-[#1B1E23] border border-[#D1D5DB] dark:border-[#2E333C] rounded shadow-xs text-[#181A1F] dark:text-stone-50 placeholder:text-stone-400 focus:border-[#003B71] dark:focus:border-[#7EB3E6] focus:outline-none transition-colors"
@@ -1772,11 +1798,16 @@ export default function App() {
         theme={prefs.theme}
         fontScale={prefs.fontScale}
         defaultShowDevanagari={prefs.defaultShowDevanagari}
+        anuvadaLang={anuvadaLang}
         onThemeChange={(theme) => setPrefs((p) => ({ ...p, theme }))}
         onFontScaleChange={(fontScale) => setPrefs((p) => ({ ...p, fontScale }))}
         onDevanagariChange={(defaultShowDevanagari) =>
           setPrefs((p) => ({ ...p, defaultShowDevanagari }))
         }
+        onAnuvadaLangChange={(lang) => {
+          setAnuvadaLang(lang);
+          announce(`Anuvāda language set to ${lang.name}.`);
+        }}
         onClose={() => setA11yOpen(false)}
       />
 

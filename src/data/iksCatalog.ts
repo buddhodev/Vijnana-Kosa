@@ -3,7 +3,7 @@ export type DisciplineId =
   | 'ayurveda'
   | 'rasayana'
   | 'silpa-yantra'
-  | 'krishi-vrksayurveda';
+  | 'krishi-vrsti';
 
 export type DiagramType =
   | 'sine-chord'
@@ -134,11 +134,11 @@ export const DISCIPLINES: DisciplineMeta[] = [
   },
   {
     id: 'ayurveda',
-    label: 'Āyurveda & Śalya',
-    sanskrit: 'आयुर्वेद एवं शल्यतन्त्र',
-    oaiSetName: 'Medicine, Surgery & Clinical Epistemology',
+    label: 'Āyurveda, Vṛkṣāyurveda & Animal Husbandry',
+    sanskrit: 'आयुर्वेद, वृक्षायुर्वेद एवं पशुपालन',
+    oaiSetName: 'Human Medicine, Surgery, Plant Life (Vṛkṣāyurveda) & Animal Husbandry (Paśu-Āyurveda)',
     description:
-      'Surgical instrumentation, reconstructive procedures, anatomical nomenclature, pharmacology, and clinical inference.',
+      'Human medicine and surgery (Kāyacikitsā & Śalya), botanical health and arboriculture (Vṛkṣāyurveda), and veterinary science and animal husbandry (Paśu-Āyurveda / Paśupālana).',
   },
   {
     id: 'rasayana',
@@ -157,12 +157,12 @@ export const DISCIPLINES: DisciplineMeta[] = [
       'Proportional temple geometry, gnomon solar orientation, urban drainage grids, and hydraulic automata.',
   },
   {
-    id: 'krishi-vrksayurveda',
-    label: 'Kṛṣi & Vṛkṣāyurveda',
-    sanskrit: 'कृषि एवं वृक्षायुर्वेद',
-    oaiSetName: 'Agronomy, Arboriculture & Ecological Hydrology',
+    id: 'krishi-vrsti',
+    label: 'Kṛṣi & Vṛṣṭi-Vijñāna',
+    sanskrit: 'कृषि एवं वृष्टिविज्ञान',
+    oaiSetName: 'Agronomy, Monsoon Meteorology (Vṛṣṭi-Vijñāna) & Agricultural Hydrology',
     description:
-      'Soil taxonomy, fermented liquid bio-nutrients, plant pathology, grafting protocols, and groundwater indicators.',
+      'Paddy and dryland agronomy (Kṛṣi-Śāstra), empirical monsoon and rainfall forecasting (Vṛṣṭi-Vijñāna), wind-vane and river-gauge calibration, soil management, and agricultural hydrology.',
   },
 ];
 
@@ -272,8 +272,8 @@ export const IKS_CATALOG: IksTextRecord[] = [
     titleEnglish: 'Compendium of Suśruta on Surgery and Clinical Medicine',
     subtitle: 'Systematic classification of 121 surgical instruments, operative training, and reconstructive procedures',
     discipline: 'ayurveda',
-    disciplineLabel: 'Āyurveda & Śalya',
-    disciplineSanskrit: 'आयुर्वेद एवं शल्यतन्त्र',
+    disciplineLabel: 'Āyurveda, Vṛkṣāyurveda & Animal Husbandry',
+    disciplineSanskrit: 'आयुर्वेद, वृक्षायुर्वेद एवं पशुपालन',
     author: 'Suśruta (Redacted by Nāgārjuna)',
     authorSortName: 'Suśruta',
     authorDates: 'fl. c. 600 BCE – 3rd c. CE',
@@ -307,22 +307,126 @@ export const IKS_CATALOG: IksTextRecord[] = [
     imageCaption: 'Plate 02 — Reconstructed bronze and tempered iron śalya instruments alongside a palm-leaf surgical witness.',
     diagramType: 'surgical-yantra',
     abstract:
-      'One of the foundational texts of classical Āyurveda (Bṛhattrayī), the Suśruta Saṁhitā comprises 186 chapters across six sthānas detailing surgical pathology, anatomical dissection, 101 blunt instruments (yantra) and 20 sharp instruments (śastra), wound suturing, ocular cataract couching, lithotomy, and pedicle-flap rhinoplasty (nāsāsandhāna).',
+      'One of the foundational texts of classical Āyurveda (Bṛhattrayī), the Suśruta Saṁhitā comprises 186 chapters across six sthānas detailing surgical pathology, anatomical dissection, 101 blunt instruments (yantra) and 20 sharp instruments (śastra), wound suturing, ocular cataract couching (liṅganāśa-vedhana), lithotomy, toxicology (agada-tantra), and pedicle-flap rhinoplasty (nāsāsandhāna). This digital critical edition includes 124 complete chapters across four major sthānas (5,682 verses/units) with original Sanskrit Devanāgarī, automatic IAST, English translation (default), on-demand Bengali (বাংলা), Hindi, and multilingual Anuvāda, and chapter summaries: complete Śārīrasthāna (Ch. 1–10, 441 units: Sāṅkhya cosmogony, embryology & fetal organogenesis, 300 bones & cadaveric dissection, 107 vital marma points, 700 sirās & venesection, 24 dhamanīs, and obstetrics/pediatrics), complete Cikitsāsthāna (Ch. 1–40, 2,032 units: 60 wound procedures, orthopedics, lithotomy, Kṣārasūtra fistula therapy, obstetrics, Rasāyana/Soma rejuvenation, and Pañcakarma/Basti engineering), complete Kalpasthāna (Ch. 1–8, 555 units: royal food-poisoning safeguards, botanical/mineral & animal toxicology, snakebite envenomation stages, rabies/hydrophobia, and entomological venoms), and complete Uttaratantra (Ch. 1–66, 2,654 units: ophthalmology & cataract surgery, ENT, pediatrics, gynecology, internal medicine, 63 tastes, 32 Tantrayuktis, and 62 doṣa permutations).',
     scientificSignificance:
-      'Establishes experimental surgical simulation (yogyasūtrīya) on gourds, leather bags, and lotus stems prior to clinical practice, along with steel tempering and antiseptic fumigation protocols.',
+      'Establishes experimental surgical simulation (yogyasūtrīya), systematic cadaveric dissection (śavacchedana), 107 surgical vital-point anatomy (marma-śārīra) and 700-vessel angiology (sirā-dhamanī), sixty-step wound management (ṣaṣṭi-upakrama), perineal lithotomy (aśmarī), medicated alkaline-thread surgery (kṣārasūtra), seven-stage ophidian and rabies toxicology (Kalpasthāna), 76 ocular diseases with extracapsular cataract couching (śalākā-vedhana), and the 32 Tantrayuktis alongside combinatorial enumerations of 63 rasa and 62 doṣa permutations.',
     lcshSubjects: [
       'Medicine, Ayurvedic — Early works to 1800',
       'Surgery — India — History',
+      'Human anatomy — Early works to 1800',
+      'Ophthalmology — India — Early works to 1800',
+      'Toxicology — India — History',
       'Surgical instruments and apparatus — History',
       'Plastic surgery — History',
     ],
-    iksKeywords: ['Śalya-tantra', 'Yantra', 'Śastra', 'Nāsāsandhāna', 'Yogyasūtrīya', 'Anatomy'],
+    iksKeywords: [
+      'Śalya-tantra',
+      'Śārīrasthāna',
+      'Marma-śārīra (107 Vital Points)',
+      'Śavacchedana (Dissection)',
+      'Sirā & Dhamanī',
+      'Cikitsāsthāna',
+      'Kalpasthāna',
+      'Uttaratantra',
+      'Kṣārasūtra',
+      'Aśmarī (Lithotomy)',
+      'Agada-tantra (Toxicology)',
+      'Pañcakarma & Basti',
+      'Rasāyana & Soma',
+      'Śālākya-tantra',
+      'Liṅganāśa (Cataract)',
+      'Tantrayukti',
+      'Yantra & Śastra',
+      'Nāsāsandhāna',
+    ],
     criticalEdition: {
-      editors: 'Vaidya Jādavji Trikamji Ācārya & Nārāyaṇ Rām Ācārya',
-      publisher: 'Nirnaya Sagar Press (Chaukhambha Reprint)',
+      editors: 'Vaidya Jādavji Trikamji Ācārya & Nārāyaṇ Rām Ācārya (with Dalhaṇa’s Nibandhasaṅgraha & Kaviraj Kunja Lal Bhishagratna English Trans.)',
+      publisher: 'Nirnaya Sagar Press / Chaukhambha Orientalia (124-Chapter Multilingual Digital Corpus)',
       place: 'Mumbai / Varanasi',
       year: 1938,
-      pages: '24 + 824 pp.',
+      pages: '24 + 824 pp. (Digital Corpus: Śārīrasthāna Ch. 1–10, Cikitsāsthāna Ch. 1–40, Kalpasthāna Ch. 1–8 & Uttaratantra Ch. 1–66 · 5,682 Units)',
+    },
+    fullTextBook: {
+      url: '/assets/aistudio/susruta_samhita_corpus.txt',
+      editionTitle: 'Suśruta Saṁhitā — Complete Śārīrasthāna, Cikitsāsthāna, Kalpasthāna & Uttaratantra (124 Chapters · Multilingual Anuvāda)',
+      publicationInfo:
+        'Śārīrasthāna (10 ch. · 441 units) · Cikitsāsthāna (40 ch. · 2,032 units) · Kalpasthāna (8 ch. · 555 units) · Uttaratantra (66 ch. · 2,654 units) — 124 complete Adhyāyas (5,682 verses/units) with original Sanskrit Devanāgarī, automatic IAST transliteration, English translation (default), and on-demand Bengali, Hindi, and multilingual Anuvāda.',
+      languageLabel: 'Sanskrit (Devanāgarī) · IAST · English (Default) · Bengali / Hindi / Any Language Anuvāda',
+      sizeLabel: '5.35 MB',
+      lineCount: 33884,
+      isDevanagariPrimary: true,
+      sections: [
+        {
+          label: 'Śārīrasthāna I — Sāṅkhya Cosmogony, Embryology, Organogenesis & Prakṛti (Sa. Ch. 1–4)',
+          marker: '=== SARIRASTHANA — ADHYAYA 1 ===',
+          lineHint: 4,
+        },
+        {
+          label: 'Śārīrasthāna II — 300 Bones, Cadaveric Dissection & 107 Vital Marmas (Sa. Ch. 5–6)',
+          marker: '=== SARIRASTHANA — ADHYAYA 5 ===',
+          lineHint: 896,
+        },
+        {
+          label: 'Śārīrasthāna III — 700 Sirās, Venesection, 24 Dhamanīs & Antenatal/Pediatric Care (Sa. Ch. 7–10)',
+          marker: '=== SARIRASTHANA — ADHYAYA 7 ===',
+          lineHint: 1288,
+        },
+        {
+          label: 'Cikitsāsthāna I — 60 Wound Procedures, Trauma, Fractures & Vāta Disorders (Ci. Ch. 1–6)',
+          marker: '=== CIKITSASTHANA — ADHYAYA 1 ===',
+          lineHint: 1848,
+        },
+        {
+          label: 'Cikitsāsthāna II — Lithotomy (Aśmarī), Fistula-in-Ano, Kuṣṭha & Diabetes (Ci. Ch. 7–13)',
+          marker: '=== CIKITSASTHANA — ADHYAYA 7 ===',
+          lineHint: 4309,
+        },
+        {
+          label: 'Cikitsāsthāna III — Ascites, Obstructed Labor, Abscesses, Kṣārasūtra & Oral Surgery (Ci. Ch. 14–23)',
+          marker: '=== CIKITSASTHANA — ADHYAYA 14 ===',
+          lineHint: 5812,
+        },
+        {
+          label: 'Cikitsāsthāna IV — Prophylaxis, Vājīkaraṇa, Rasāyana & Soma Rejuvenation (Ci. Ch. 24–30)',
+          marker: '=== CIKITSASTHANA — ADHYAYA 24 ===',
+          lineHint: 8586,
+        },
+        {
+          label: 'Cikitsāsthāna V — Oleation, Sudation, Emesis, Purgation, Basti Engineering & Nasya (Ci. Ch. 31–40)',
+          marker: '=== CIKITSASTHANA — ADHYAYA 31 ===',
+          lineHint: 10595,
+        },
+        {
+          label: 'Kalpasthāna I — Royal Food Protection, Inanimate Plant/Mineral & Animate Poisons (Ka. Ch. 1–3)',
+          marker: '=== KALPASTHANA — ADHYAYA 1 ===',
+          lineHint: 14191,
+        },
+        {
+          label: 'Kalpasthāna II — Snakebite Taxonomy, 7 Envenomation Stages, Antidotes, Rabies & Insects (Ka. Ch. 4–8)',
+          marker: '=== KALPASTHANA — ADHYAYA 4 ===',
+          lineHint: 15308,
+        },
+        {
+          label: 'Uttaratantra I — Śālākya-tantra: Ophthalmology, Ocular Surgery & Cataract Couching (Ut. Ch. 1–19)',
+          marker: '=== UTTARATANTRA — ADHYAYA 1 ===',
+          lineHint: 17560,
+        },
+        {
+          label: 'Uttaratantra II — ENT, Cranial Disorders, Pediatrics (Kaumārabhṛtya) & Gynecology (Ut. Ch. 20–38)',
+          marker: '=== UTTARATANTRA — ADHYAYA 20 ===',
+          lineHint: 21274,
+        },
+        {
+          label: 'Uttaratantra III — Kāyacikitsā: Fevers, GI, Cardiac, Respiratory & Urological Medicine (Ut. Ch. 39–59)',
+          marker: '=== UTTARATANTRA — ADHYAYA 39 ===',
+          lineHint: 23691,
+        },
+        {
+          label: 'Uttaratantra IV — Bhūtavidyā, 63 Tastes, Svasthavṛtta, 32 Tantrayuktis & 62 Doṣas (Ut. Ch. 60–66)',
+          marker: '=== UTTARATANTRA — ADHYAYA 60 ===',
+          lineHint: 32095,
+        },
+      ],
     },
     folios: [
       {
@@ -336,17 +440,47 @@ export const IKS_CATALOG: IksTextRecord[] = [
           'Classifies instruments biomechanically by leverage and jaw geometry, often modeled on animal mandibles (e.g., siṁhamukha, kaṅkamukha) to optimize grip during foreign-body extraction.',
       },
       {
-        folioRef: 'Sūtrasthāna 16.27–29',
-        sectionTitle: 'Pedicle-Flap Nasal Reconstruction (Nāsāsandhāna)',
-        devanagari: 'विश्लेषितायास्त्वथ नासिकाया वक्ष्यामि सन्धानविधिं यथावत् ।\nनासाप्रमाणं पृथिवीरुहाणां पत्रं गृहीत्वा त्ववलम्बि तस्य ॥',
-        iast: 'viśleṣitāyās tv atha nāsikāyā vakṣyāmi sandhānavidhiṁ yathāvat |\nnāsāpramāṇaṁ pṛthivīruhāṇāṁ patraṁ gṛhītvā tv avalambi tasya ||',
+        folioRef: 'Cikitsāsthāna 17.29–31',
+        sectionTitle: 'Medicated Alkaline-Thread Surgery for Sinus Tracts (Kṣārasūtra)',
+        devanagari: 'कृशदुर्बलभीरूणां नाडी मर्माश्रिता च या।\nक्षारसूत्रेण तां च्छिन्द्यान्न तु शस्त्रेण बुद्धिमान्॥\nएषण्या गतिमन्विष्य क्षारसूत्रानुसारिणीम्।\nसूचीं निदध्याद्गत्यन्ते ततोन्नम्याशु निर्हरेत्॥\nसूत्रस्यान्तं समानीय गाढं बन्धं समाचरेत्।\nततः क्षारबलं वीक्ष्य सूत्रमन्यत् प्रवेशयेत्॥',
+        iast: 'kṛśadurbalabhīrūṇāṁ nāḍī marmāśritā ca yā |\nkṣārasūtreṇa tāṁ cchindyān na tu śastreṇa buddhimān ||\neṣaṇyā gatim anviṣya kṣārasūtrānusāriṇīm |\nsūcīṁ nidadhyād gatyante tatonnamyāśu nirharet ||\nsūtrasyāntaṁ samānīya gāḍhaṁ bandhaṁ samācaret |\ntataḥ kṣārabalaṁ vīkṣya sūtram anyat praveśayet ||',
         translation:
-          'I shall now describe accurately the method of reconstructing a severed nose: taking a leaf of a tree cut precisely to the dimensions of the nasal defect, apply it as a template upon the cheek, excise a living flap retaining its vascular pedicle, suture it securely, and insert two reed tubes to preserve the airways.',
+          'In emaciated, weak, or timid patients, or when a sinus tract lies situated upon a vital spot (marman), the wise surgeon should divide it using a medicated alkaline thread (kṣārasūtra) rather than a knife. Having mapped the tract with a probe, he passes a needle threaded with the alkaline ligature to its terminus, elevates and extracts it, draws both ends together into a firm knot, and periodically replaces the thread according to alkaline potency.',
         technicalNote:
-          'Documents the earliest systematic vascularized flap transfer in medical history, maintaining blood perfusion while shaping the reconstructed nasal bridge.',
+          'Foundational operative description of the medicated cutting seton (kṣārasūtra), combining chemical cauterization, progressive mechanical cutting, and simultaneous tissue healing; still clinically validated for complex fistula-in-ano.',
+      },
+      {
+        folioRef: 'Kalpasthāna 7.43–45',
+        sectionTitle: 'Clinical Pathophysiology of Rabies & Venomous Animal Bites (Alarka-viṣa)',
+        devanagari: 'श्वशृगालतरक्ष्वृक्षव्याघ्रादीनां यदाअनिलः।\nश्लेष्मप्रदुष्टो मुष्णाति संज्ञां संज्ञावहाश्रितः॥\nतदा प्रस्रस्तलाङ्गूलहनुस्कन्धोअतिलालवान्।\nअत्यर्थबधिरोअन्धश्च सोअन्योन्यमभिधावति॥\nतेनोन्मत्तेन दष्टस्य दंष्ट्रिणा सविषेण तु।\nसुप्तता जायते दंशे कृष्णं चातिस्रवत्यसृक्॥',
+        iast: 'śvaśṛgālatarakṣvṛkṣavyāghrādīnāṁ yadā anilaḥ |\nśleṣmapraduṣṭo muṣṇāti saṁjñāṁ saṁjñāvahāśritaḥ ||\ntadā prasrastalāṅgūlahanuskandho atilālavān |\natyarthabadhiro andhaś ca so anyonyam abhidhāvati ||\ntenonmattena daṣṭasya daṁṣṭriṇā saviṣeṇa tu |\nsuptatā jāyate daṁśe kṛṣṇaṁ cātisravaty asṛk ||',
+        translation:
+          'When vāyu vitiated by kapha lodges in the consciousness-carrying channels (saṁjñāvaha-srotas) of dogs, jackals, hyenas, bears, or tigers, depriving them of awareness, the afflicted animal exhibits drooping tail, jaw, and shoulders, profuse salivation, deafness, and blindness, running wildly at others. In a person bitten by such a rabid animal, numbness develops at the wound accompanied by profuse dark bleeding.',
+        technicalNote:
+          'Early systematic neuro-toxicological description of canine/wildlife rabies (alarka-viṣa) and subsequent hydrophobia (jalatrāsa) in Kalpasthāna Chapter 7 (Mūṣika-kalpa).',
+      },
+      {
+        folioRef: 'Uttaratantra 17.57',
+        sectionTitle: 'Operative Positioning for Cataract Couching (Liṅganāśa-vedhana)',
+        devanagari: 'स्निग्धस्विन्नस्य तस्याथ काले नात्युष्णशीतले।\nयन्त्रितस्योपविष्टस्य स्वां नासां पश्यतः समम्॥',
+        iast: 'snigdhasvinnasya tasyātha kāle nātyuṣṇaśītale |\nyantritasyopaviṣṭasya svāṁ nāsāṁ paśyataḥ samam ||',
+        translation:
+          'Then, when the patient has been properly oleated and fomented, in a season neither excessively hot nor cold, seated steadily and restrained while gazing evenly at the tip of his own nose, the ophthalmic surgeon introduces the yavamukhī śalākā needle.',
+        technicalNote:
+          'Key procedural verse from Uttaratantra Chapter 17 (Dṛṣṭigataroga-pratiṣedha), the earliest surviving clinical manual of extracapsular cataract couching with exact anatomical landmarks (daivakṛta-chidra) and post-operative bandaging.',
+      },
+      {
+        folioRef: 'Uttaratantra 65.3',
+        sectionTitle: 'The Thirty-Two Methodological Devices of Scientific Treatises (Tantrayukti)',
+        devanagari: 'द्वात्रिंशत्ततन्त्रयुक्तयो भवन्ति शास्त्रे।\nतद्यथा अधिकरणं, योगः, पदार्थः, हेत्वर्थः, उद्देशः, निर्देशः, उपदेशः, अपदेशः, प्रदेशः, अतिदेशः, अपवर्जः, वाक्यशेषः, अर्थापत्तिः, विपर्ययः, प्रसङ्गः, एकान्तः, अनेकान्तः, पूर्वपक्षः, निर्णयः, अनुमतं, विधानम्, अनागतावेक्षणम्, अतिक्रान्तावेक्षणम्, संशयः, व्याख्यानं, स्वसंज्ञा, निर्वचनं, निदर्शनं, नियोगः, विकल्पः, समुच्चयः, ऊह्यम्, इति॥',
+        iast: 'dvātriṁśattatantrayuktayo bhavanti śāstre |\ntadyathā adhikaraṇaṁ, yogaḥ, padārthaḥ, hetvarthaḥ, uddeśaḥ, nirdeśaḥ, upadeśaḥ, apadeśaḥ, pradeśaḥ, atideśaḥ, apavarjaḥ, vākyaśeṣaḥ, arthāpattiḥ, viparyayaḥ, prasaṅgaḥ, ekāntaḥ, anekāntaḥ, pūrvapakṣaḥ, nirṇayaḥ, anumataṁ, vidhānam, anāgatāvekṣaṇam, atikrāntāvekṣaṇam, saṁśayaḥ, vyākhyānaṁ, svasaṁjñā, nirvacanaṁ, nidarśanaṁ, niyogaḥ, vikalpaḥ, samuccayaḥ, ūhyam, iti ||',
+        translation:
+          'There are thirty-two technical devices (tantrayuktis) in scientific treatises: topic (adhikaraṇa), syntactical connection (yoga), textual meaning (padārtha), implication of cause (hetvartha), concise statement (uddeśa), elaboration (nirdeśa), authoritative instruction (upadeśa), citation of reason (apadeśa), partial reference (pradeśa), analogy/extension (atideśa), exception (apavarja), elliptical completion (vākyaśeṣa), presumption (arthāpatti), contrariety (viparyaya), contextual restatement (prasaṅga), categorical rule (ekānta), non-categorical statement (anekānta), prima facie objection (pūrvapakṣa), settled conclusion (nirṇaya), tacit approval (anumata), orderly arrangement (vidhānam), forward cross-reference (anāgatāvekṣaṇa), backward cross-reference (atikrāntāvekṣaṇa), doubt (saṁśaya), commentary (vyākhyāna), technical nomenclature (svasaṁjñā), etymological definition (nirvacana), illustration (nidarśana), injunction (niyoga), option (vikalpa), conjunction (samuccaya), and reasoned inference (ūhya).',
+        technicalNote:
+          'Canonical enumeration of the 32 formal hermeneutic and scientific-writing tools shared across Kauṭilya’s Arthaśāstra, Caraka Saṁhitā, and Suśruta Saṁhitā.',
       },
     ],
-    datestamp: '2026-10-14',
+    datestamp: '2026-12-05',
   },
   {
     id: 'iks-rasarnava',
@@ -887,8 +1021,8 @@ export const IKS_CATALOG: IksTextRecord[] = [
     titleEnglish: 'Compendium of Caraka on Internal Medicine and Clinical Logic',
     subtitle: 'Foundational text of kāyacikitsā, pharmacological taxonomy, medical ethics, and scientific epistemology (pramāṇa)',
     discipline: 'ayurveda',
-    disciplineLabel: 'Āyurveda & Śalya',
-    disciplineSanskrit: 'आयुर्वेद एवं शल्यतन्त्र',
+    disciplineLabel: 'Āyurveda, Vṛkṣāyurveda & Animal Husbandry',
+    disciplineSanskrit: 'आयुर्वेद, वृक्षायुर्वेद एवं पशुपालन',
     author: 'Agniveśa, Caraka & Dṛḍhabala',
     authorSortName: 'Caraka',
     authorDates: 'c. 100 BCE – 200 CE',
@@ -922,9 +1056,9 @@ export const IKS_CATALOG: IksTextRecord[] = [
     imageCaption: 'Plate 09 — Classical Ayurvedic materia medica botanical study and palm-leaf clinical witness.',
     diagramType: 'surgical-yantra',
     abstract:
-      'Rooted in the teachings of Punarvasu Ātreya, compiled by Agniveśa, redacted by Caraka, and completed by Dṛḍhabala, the Caraka Saṁhitā encompasses eight sthānas—Sūtrasthāna (general principles), Nidānasthāna (pathology), Vimānasthāna (methodology & training), Śārīrasthāna (anatomy), Indriyasthāna (prognostics), Cikitsāsthāna (therapeutics), Kalpasthāna (pharmaceutics), and Siddhisthāna (clinical completion). This digitized edition integrates Sūtrasthāna Chapters 1–6 (Shree Gulabkunverba Ayurvedic Society English translation, 1949—spanning the Auṣadha-Catuṣka, Dinacaryā, and Ṛtucaryā) together with the original Sanskrit verses and scholarly IAST transliteration of Cikitsāsthāna Adhyāyas 1–5 (Rasāyanādhyāya, Vājīkaraṇādhyāya, Jvaracikitsita, Raktapittacikitsita, and Gulmacikitsita).',
+      'Rooted in the teachings of Punarvasu Ātreya, compiled by Agniveśa, redacted by Caraka, and completed by Dṛḍhabala, the Caraka Saṁhitā encompasses all eight sthānas—Sūtrasthāna (general principles), Nidānasthāna (pathology), Vimānasthāna (methodology & training), Śārīrasthāna (anatomy), Indriyasthāna (prognostics), Cikitsāsthāna (therapeutics), Kalpasthāna (pharmaceutics), and Siddhisthāna (clinical completion). This complete 8-Sthāna bilingual critical edition spans all 120 chapters (5,845 structured passages): verse-by-verse Sanskrit Devanāgarī, automatic IAST, and Shree Gulabkunverba English translation (1949) across every sthāna—Sūtrasthāna (30 ch.), Nidānasthāna (8 ch.), Vimānasthāna (8 ch.), Śārīrasthāna (8 ch.), Indriyasthāna (12 ch.), Cikitsāsthāna (30 ch.), Kalpasthāna (12 ch.), and Siddhisthāna (12 ch.)—further enriched with Cakrapāṇidatta’s 11th-century Āyurvedadīpikā Sanskrit commentary on every passage of Nidāna, Vimāna, Śārīra, Indriya, Kalpa, and Siddhi Sthānas.',
     scientificSignificance:
-      'Establishes foundational pharmacological taxonomy (50 Mahākaṣāya decads, 600 virecana preparations, five dosage potencies), preventive daily and seasonal medicine (dinacaryā & ṛtucaryā), geriatric rejuvenation (rasāyana & ācāra-rasāyana), reproductive vitality (vājīkaraṇa), systematic therapeutics of fever, hemorrhage, and abdominal masses (jvara, raktapitta, gulma), tridoṣa homeostasis (dhātu-sāmya), and multifactorial clinical reasoning (yukti).',
+      'Establishes foundational pharmacological taxonomy (50 Mahākaṣāya decads, 600 virecana preparations, five dosage potencies), preventive daily and seasonal medicine (dinacaryā, ṛtucaryā), Pañcanidāna clinical diagnostics (Nidānasthāna), Indian epidemiology (Janapadoddhvaṁsa), srotas channel physiology & 44 rules of scholarly debate (Vimānasthāna), month-by-month embryology, 360-bone quantitative anatomy & obstetrics (Śārīrasthāna), terminal clinical prognostics (Indriyasthāna), systematic therapeutics across all 30 chapters of Cikitsāsthāna, standardized pharmaceutical compounding and classical weights & measures (Kalpasthāna), and Pañcakarma complication protocols alongside the 36 Tantrayukti scientific canons of exposition (Siddhisthāna).',
     lcshSubjects: [
       'Medicine, Ayurvedic — Early works to 1800',
       'Materia medica — India — History',
@@ -933,22 +1067,24 @@ export const IKS_CATALOG: IksTextRecord[] = [
     ],
     iksKeywords: [
       'Kāyacikitsā',
-      'Sūtrasthāna',
-      'Cikitsāsthāna',
-      'Rasāyana & Vājīkaraṇa',
-      'Jvaracikitsita',
-      'Raktapitta & Gulma',
-      'Mahākaṣāya (500 Decoctives)',
-      'Dinacaryā & Ṛtucaryā',
-      'Tridoṣa',
-      'Yukti pramāṇa',
+      'Sūtrasthāna (30 Ch. · Bilingual)',
+      'Nidānasthāna (8 Ch. · Bilingual & Āyurvedadīpikā)',
+      'Vimānasthāna (8 Ch. · Bilingual & Āyurvedadīpikā)',
+      'Śārīrasthāna (8 Ch. · Bilingual & Āyurvedadīpikā)',
+      'Indriyasthāna (12 Ch. · Bilingual & Āyurvedadīpikā)',
+      'Cikitsāsthāna (30 Ch. · Bilingual)',
+      'Kalpasthāna (12 Ch. · Bilingual & Āyurvedadīpikā)',
+      'Siddhisthāna (12 Ch. · Bilingual & Āyurvedadīpikā)',
+      '36 Tantrayukti & Pañcakarma',
+      'Cakrapāṇidatta Āyurvedadīpikā',
+      'Tridoṣa & Dhātu-Sāmya',
     ],
     criticalEdition: {
-      editors: 'Vaidya Jādavji Trikamji Ācārya (Sanskrit Critical Text, 1941 / Ayureader) & Shree Gulabkunverba Ayurvedic Society (English Translation, 1949)',
+      editors: 'Vaidya Jādavji Trikamji Ācārya & Cakrapāṇidatta (Sanskrit Critical Text & Āyurvedadīpikā) · Shree Gulabkunverba Ayurvedic Society (English Translation, 1949)',
       publisher: 'Nirṇaya Sāgara Press / Shree Gulabkunverba Ayurvedic Society / Motilal Banarsidass',
       place: 'Bombay / Jamnagar / New Delhi',
       year: 1949,
-      pages: 'Sūtrasthāna Ch. 1–6 (English, 407 passages) & Cikitsāsthāna Adhyāyas 1–5 (Sanskrit + IAST, 974 verses)',
+      pages: 'Complete 120 Chapters across all 8 Sthānas (Sūtra, Nidāna, Vimāna, Śārīra, Indriya, Cikitsā, Kalpa & Siddhi) — 5,845 structured passages',
       isbn: '9788176370813',
     },
     folios: [
@@ -1023,6 +1159,16 @@ export const IKS_CATALOG: IksTextRecord[] = [
           'Illustrates yukti using agricultural yield (water, soil, seed, and season) and clinical prognosis, anticipating systems-level causal inference.',
       },
       {
+        folioRef: 'Sūtrasthāna 30.26',
+        sectionTitle: 'The Twin Objective of Āyurveda (Preventive & Curative)',
+        devanagari: 'प्रयोजनं चास्य स्वस्थस्य स्वास्थ्यरक्षणमातुरस्य विकारप्रशमनं च ॥',
+        iast: 'prayojanaṁ cāsya svasthasya svāsthyarakṣaṇam āturasya vikārapraśamanaṁ ca ||',
+        translation:
+          'The utility of this science consists in the maintenance of health in the healthy and in the quieting of disorders in the ailing.',
+        technicalNote:
+          'Culminating programmatic maxim of Sūtrasthāna (Chapter 30.26), placing preventive public health alongside clinical therapeutics.',
+      },
+      {
         folioRef: 'Cikitsāsthāna 1.1.7',
         sectionTitle: 'Systemic Benefits of Rejuvenation Therapy (Rasāyana)',
         devanagari: 'दीर्घमायुः स्मृतिं मेधामारोग्यं तरुणं वयः।\nप्रभावर्णस्वरौदार्यं देहेन्द्रियबलं परम्॥',
@@ -1053,84 +1199,51 @@ export const IKS_CATALOG: IksTextRecord[] = [
           'Defines fever not merely as elevated skin temperature but as a whole-organism somatic and affective hypermetabolic disturbance (Cikitsāsthāna 3.31).',
       },
       {
-        folioRef: 'Cikitsāsthāna 3.142',
-        sectionTitle: 'Sixfold Initial Protocol of Acute Fever Management',
-        devanagari: 'बलाधिष्ठानमारोग्यं यदर्थोऽयं क्रियाक्रमः।\nलङ्घनं स्वेदनं कालो यवाग्वस्तिक्तको रसः॥',
-        iast: 'balādhiṣṭhānam ārogyaṁ yadartho’yaṁ kriyākramaḥ |\nlaṅghanaṁ svedanaṁ kālo yavāgvas tiktako rasaḥ ||',
+        folioRef: 'Cikitsāsthāna 15.3',
+        sectionTitle: 'Metabolic Fire (Agni) as Root of Longevity & Vitality',
+        devanagari: 'आयुर्वर्णो बलं स्वास्थ्यमुत्साहोपचयौ प्रभा।\nओजस्तेजोऽग्नयः प्राणाश्चोक्ता देहाग्निहेतुकाः॥',
+        iast: 'āyurvarṇo balaṁ svāsthyam utsāhopacayau prabhā |\nojastejo’gnayaḥ prāṇāś coktā dehāgnihetukāḥ ||',
         translation:
-          'Health rests upon bodily strength, for the preservation of which this therapeutic sequence is prescribed: therapeutic fasting (laṅghana), sudation (svedana), watchful waiting (kāla), medicated gruels (yavāgū), and bitter-tasting decoctions (tiktaka rasa).',
+          'Lifespan, complexion, strength, health, enthusiasm, nourishment, luster, ojas, metabolic radiance, elemental fires, and vital breaths—all are sustained by the body’s digestive and metabolic fire (dehāgni).',
         technicalNote:
-          'Summarizes Caraka’s staged acute-fever protocol prioritizing digestive maturation (āmapācana) and preservation of physiological resilience (bala).',
+          'Cornerstone of Ayurvedic gastroenterology and cellular metabolism opening Grahaṇīdoṣacikitsita (Cikitsāsthāna 15.3–4).',
+      },
+      {
+        folioRef: 'Cikitsāsthāna 28.3',
+        sectionTitle: 'Vāyu as Kinetic Sustainer of Organismal Physiology',
+        devanagari: 'वायुरायुर्बलं वायुर्वायुर्धाता शरीरिणाम्।\nवायुर्विश्वमिदं सर्वं प्रभुर्वायुश्च कीर्तितः॥',
+        iast: 'vāyur āyur balaṁ vāyur vāyur dhātā śarīriṇām |\nvāyur viśvam idaṁ sarvaṁ prabhur vāyuś ca kīrtitaḥ ||',
+        translation:
+          'Vāyu is life, vāyu is strength, vāyu is the sustainer of all embodied beings; vāyu pervades this entire cosmos and is acclaimed as the sovereign kinetic regulator.',
+        technicalNote:
+          'Opening neurophysiological synthesis of Vātavyādhicikitsita (Cikitsāsthāna 28.3), introducing the fivefold functional specialization of vāta.',
       },
     ],
     fullTextBook: {
       url: '/assets/aistudio/caraka_samhita_corpus.txt',
-      editionTitle: 'Caraka Saṁhitā — Sūtrasthāna Ch. 1–6 (English) & Cikitsāsthāna Adhyāyas 1–5 (Sanskrit)',
+      editionTitle: 'Caraka Saṁhitā — Complete 8-Sthāna Bilingual Critical Edition (All 120 Chapters): Sūtra through Siddhi',
       publicationInfo:
-        'Sūtrasthāna Ch. 1–6: Charaka Samhita English translation by Shree Gulabkunverba Ayurvedic Society, Jamnagar (1949), ISBN-13: 9788176370813. Cikitsāsthāna Adhyāyas 1–5: Sanskrit critical text after Vaidya Jādavji Trikamji Ācārya (Ayureader.in).',
-      languageLabel: 'Bilingual Critical Corpus · English (Sūtrasthāna 1–6) + Sanskrit & IAST (Cikitsāsthāna 1–5)',
-      sizeLabel: '357 KB · 11 Chapters · 1,381 Passages',
-      lineCount: 4157,
-      isDevanagariPrimary: false,
+        'Sanskrit Critical Text & Āyurvedadīpikā Commentary: Vaidya Jādavji Trikamji Ācārya / Cakrapāṇidatta (Nirṇaya Sāgara / NIIMH e-Saṁhitā / IITK). Complete English Translation (all 8 Sthānas): Shree Gulabkunverba Ayurvedic Society, Jamnagar (1949).',
+      languageLabel: 'Sanskrit (Devanāgarī) + IAST + Complete English (All 8 Sthānas) & Āyurvedadīpikā Commentary (6 Sthānas)',
+      sizeLabel: '7.25 MB · 120 Chapters · 5,845 Passages · All 8 Sthānas',
+      lineCount: 37880,
+      isDevanagariPrimary: true,
       sections: [
-        {
-          label: 'Sūtrasthāna Ch. 1 — The Quest for Longevity (Dīrghañjīvitīya)',
-          marker: 'Chapter 1 - The Quest for Longevity',
-          lineHint: 5,
-        },
-        {
-          label: 'Sūtrasthāna Ch. 2 — The Seeds of Rough Chaff (Apāmārgataṇḍulīya)',
-          marker: 'Chapter 2 - The Seeds of Rough Chaff',
-          lineHint: 326,
-        },
-        {
-          label: 'Sūtrasthāna Ch. 3 — The Purging Cassia (Āragvadhīya)',
-          marker: 'Chapter 3 - The Purging Cassia',
-          lineHint: 405,
-        },
-        {
-          label: 'Sūtrasthāna Ch. 4 — Six Hundred Purgative Preparations (Ṣaḍvirecanaśatāśritīya)',
-          marker: 'Chapter 4 - Six Hundred Purgative Preparations',
-          lineHint: 494,
-        },
-        {
-          label: 'Sūtrasthāna Ch. 5 — Measure in Eating (Mātrāśitīya)',
-          marker: 'Chapter 5 - Measure in Eating',
-          lineHint: 821,
-        },
-        {
-          label: 'Sūtrasthāna Ch. 6 — The Seasonal Dietary and Regimen of Man (Tasyāśitīya)',
-          marker: 'Chapter 6 - The Seasonal Dietary and Regimen of Man',
-          lineHint: 1106,
-        },
-        {
-          label: 'Cikitsāsthāna Ch. 1 — Rasāyanādhyāya (Rejuvenation · 4 Pādas · Sanskrit)',
-          marker: '=== CIKITSASTHANA — ADHYAYA 1 ===',
-          lineHint: 1240,
-        },
-        {
-          label: 'Cikitsāsthāna Ch. 2 — Vājīkaraṇādhyāya (Virilification · 4 Pādas · Sanskrit)',
-          marker: '=== CIKITSASTHANA — ADHYAYA 2 ===',
-          lineHint: 1926,
-        },
-        {
-          label: 'Cikitsāsthāna Ch. 3 — Jvaracikitsita (Therapeutics of Fever · Sanskrit)',
-          marker: '=== CIKITSASTHANA — ADHYAYA 3 ===',
-          lineHint: 2310,
-        },
-        {
-          label: 'Cikitsāsthāna Ch. 4 — Raktapittacikitsita (Hemorrhagic Disorders · Sanskrit)',
-          marker: '=== CIKITSASTHANA — ADHYAYA 4 ===',
-          lineHint: 3314,
-        },
-        {
-          label: 'Cikitsāsthāna Ch. 5 — Gulmacikitsita (Abdominal Masses · Sanskrit)',
-          marker: '=== CIKITSASTHANA — ADHYAYA 5 ===',
-          lineHint: 3606,
-        },
+        { label: 'Sūtrasthāna (Ch. 1–30 · Bilingual) — General Principles, Pharmacology, Dietetics & Clinical Foundations', marker: '=== SUTRASTHANA — ADHYAYA 1 ===', lineHint: 5 },
+        { label: 'Sūtrasthāna Ch. 13–16 — Oleation, Sudation & The Physician’s Armamentarium', marker: '=== SUTRASTHANA — ADHYAYA 13 ===', lineHint: 3523 },
+        { label: 'Sūtrasthāna Ch. 26–30 — Six Tastes (Rasa), Twelve Food Groups & Ten Great-Rooted Arteries', marker: '=== SUTRASTHANA — ADHYAYA 26 ===', lineHint: 7239 },
+        { label: 'Nidānasthāna (Ch. 1–8 · Bilingual + Āyurvedadīpikā) — Jvara, Raktapitta, Gulma, Prameha, Kuṣṭha, Śoṣa, Unmāda & Apasmāra', marker: '=== NIDANASTHANA — ADHYAYA 1 ===', lineHint: 10324 },
+        { label: 'Vimānasthāna (Ch. 1–8 · Bilingual + Āyurvedadīpikā) — Rasa, Epidemics (Janapadoddhvaṁsa), Srotas, Kṛmi & Logic of Debate', marker: '=== VIMANASTHANA — ADHYAYA 1 ===', lineHint: 11220 },
+        { label: 'Śārīrasthāna (Ch. 1–8 · Bilingual + Āyurvedadīpikā) — Puruṣa, Genetics, Embryology, 360-Bone Anatomy & Obstetrics', marker: '=== SARIRASTHANA — ADHYAYA 1 ===', lineHint: 12739 },
+        { label: 'Indriyasthāna (Ch. 1–12 · Bilingual + Āyurvedadīpikā) — Clinical Prognostics (Ariṣṭa), Sensory Signs & Messenger Omens', marker: '=== INDRIYASTHANA — ADHYAYA 1 ===', lineHint: 14214 },
+        { label: 'Cikitsāsthāna (Ch. 1–30 · Bilingual) — Rasāyana, Vājīkaraṇa & Complete Therapeutics (Jvara through Yonivyāpad)', marker: '=== CIKITSASTHANA — ADHYAYA 1 ===', lineHint: 15052 },
+        { label: 'Cikitsāsthāna Ch. 15–23 — Grahaṇī (Agni), Pāṇḍu, Kāsa, Atīsāra, Visarpa & Clinical Toxicology (Viṣa)', marker: '=== CIKITSASTHANA — ADHYAYA 15 ===', lineHint: 24326 },
+        { label: 'Cikitsāsthāna Ch. 24–30 — Madātyaya, Wounds, Three Vital Organs, Vātavyādhi, Vātaśoṇita & Gynecology', marker: '=== CIKITSASTHANA — ADHYAYA 24 ===', lineHint: 29945 },
+        { label: 'Kalpasthāna (Ch. 1–12 · Bilingual + Āyurvedadīpikā) — 600 Emetic & Purgative Pharmaceutics (Madana through Dantī-Dravantī) & Weights/Measures (Māna)', marker: '=== KALPASTHANA — ADHYAYA 1 ===', lineHint: 35267 },
+        { label: 'Siddhisthāna (Ch. 1–12 · Bilingual + Āyurvedadīpikā) — Pañcakarma, Basti Complications, Trimarma, Uttara-Basti & 36 Tantrayukti Canons', marker: '=== SIDDHISTHANA — ADHYAYA 1 ===', lineHint: 36297 },
       ],
     },
-    datestamp: '2026-12-04',
+    datestamp: '2026-12-05',
   },
   {
     id: 'iks-rasaratnasamuccaya',
@@ -1212,9 +1325,9 @@ export const IKS_CATALOG: IksTextRecord[] = [
     titleDevanagari: 'वृक्षायुर्वेदः',
     titleEnglish: 'Surapāla’s Science of Plant Life, Agronomy, and Arboriculture',
     subtitle: 'Soil taxonomy, fermented liquid bio-fertilizers (kuṇapajala), grafting, and sustainable orchard pathology',
-    discipline: 'krishi-vrksayurveda',
-    disciplineLabel: 'Kṛṣi & Vṛkṣāyurveda',
-    disciplineSanskrit: 'कृषि एवं वृक्षायुर्वेद',
+    discipline: 'ayurveda',
+    disciplineLabel: 'Āyurveda, Vṛkṣāyurveda & Animal Husbandry',
+    disciplineSanskrit: 'आयुर्वेद, वृक्षायुर्वेद एवं पशुपालन',
     author: 'Surapāla',
     authorSortName: 'Surapāla',
     authorDates: 'fl. c. 1000 CE',
@@ -1413,9 +1526,9 @@ export const IKS_CATALOG: IksTextRecord[] = [
     titleDevanagari: 'कृषिपराशरः',
     titleEnglish: 'Parāśara’s Treatise on Agronomy, Monsoon Meteorology, Plough Engineering & Paddy Cultivation',
     subtitle: '243-verse Sanskrit critical edition (with A–D manuscript variants) and complete English translation',
-    discipline: 'krishi-vrksayurveda',
-    disciplineLabel: 'Kṛṣi & Vṛkṣāyurveda',
-    disciplineSanskrit: 'कृषि एवं वृक्षायुर्वेद',
+    discipline: 'krishi-vrsti',
+    disciplineLabel: 'Kṛṣi & Vṛṣṭi-Vijñāna',
+    disciplineSanskrit: 'कृषि एवं वृष्टिविज्ञान',
     author: 'Ṛṣi Parāśara (Ed. & Trans. Girija Prasanna Majumdar & Sures Chandra Banerji)',
     authorSortName: 'Parāśara, Ṛṣi',
     authorDates: 'c. 6th–11th century CE (Crit. Ed. 1960)',
@@ -1570,8 +1683,8 @@ export const IKS_CATALOG: IksTextRecord[] = [
     titleEnglish: 'Compendium of the Essence of Clinical Therapeutics by Śrī Vaṅgasena',
     subtitle: 'Encyclopedic medieval Bengal treatise unifying Nidānapañcaka diagnostics, clinical medicine, Rasāyana pharmacology, Pañcakarma, and preventive Svasthavṛtta',
     discipline: 'ayurveda',
-    disciplineLabel: 'Āyurveda & Śalya',
-    disciplineSanskrit: 'आयुर्वेद एवं शल्यतन्त्र',
+    disciplineLabel: 'Āyurveda, Vṛkṣāyurveda & Animal Husbandry',
+    disciplineSanskrit: 'आयुर्वेद, वृक्षायुर्वेद एवं पशुपालन',
     author: 'Śrī Vaṅgasena (son of Gadādhara)',
     authorSortName: 'Vaṅgasena',
     authorDates: 'fl. c. 11th–12th century CE',
@@ -2306,5 +2419,506 @@ export const IKS_CATALOG: IksTextRecord[] = [
       ],
     },
     datestamp: '2026-12-03',
+  },
+  {
+    id: 'iks-ganakatarangini-1892',
+    accessionNumber: 'IKS.ACC.1892.18',
+    titleIast: 'Gaṇakatarangiṇī',
+    titleDevanagari: 'गणकतरङ्गिणी',
+    titleEnglish: 'Lives of Hindu Astronomers (Biographical History of Indian Mathematics & Astronomy)',
+    subtitle: 'Chronological Sanskrit biographies of 73 Indian astronomers & mathematicians from Āryabhaṭa (476 CE) to 1892 CE with English explanations and Benares footnote apparatus',
+    discipline: 'ganita-jyotisa',
+    disciplineLabel: 'Gaṇita & Jyotiṣa',
+    disciplineSanskrit: 'गणित एवं ज्योतिष',
+    author: 'Mahāmahopādhyāya Sudhākara Dvivedī',
+    authorSortName: 'Dvivedī, Sudhākara',
+    authorDates: '1855–1910 CE',
+    authorViaf: 'https://viaf.org/viaf/28640712',
+    authorWikidata: 'https://www.wikidata.org/wiki/Q7633728',
+    dateLabel: '1892 CE (ed. 1933 CE)',
+    yearNumeric: 1892,
+    era: 'Modern Historiography & Critical Corpus',
+    provenanceRegion: 'Vārāṇasī (Benares), Uttar Pradesh',
+    schoolTradition: 'Benares Sanskrit College · Classical Siddhānta Historiography',
+    holdingInstitution: 'Government Sanskrit College (Sampurnanand Sanskrit University), Vārāṇasī — 1933 Benares Critical Edition',
+    identifiers: {
+      ark: 'ark:/82410/iks-ganakatarangini-1892',
+      doi: '10.5281/iks.bvk.1892.18',
+      oaiId: 'oai:bharatiyavijnanakosa.iks-archive.org:iks-ganakatarangini-1892',
+      wikidataQid: 'Q131280918',
+      ddc: '520.954',
+      udc: '52(540)(092)"04/18"',
+    },
+    witness: {
+      material: 'Archival Printed Monograph (Digitized UTF-8)',
+      script: 'Devanāgarī',
+      languageIso: 'sa',
+      folioCount: 158,
+      dimensionsCm: '21.6 × 14.0 cm',
+      conditionNote:
+        'Complete 1933 Benares edition edited with critical footnotes by Padmākara Dvivedī; all 78 sections (Prefaces, 42-entry Śuddhipatram, 130+ author Anukramaṇikā, 18 Siddhānta Sages, 73 dated chronological biographies, and 1892 Colophon) compiled with IAST transliteration, Śaka → CE chronology, and English biographical & mathematical explanations.',
+      license: 'Public Domain (1892 / 1933); Structured Annotations CC BY-SA 4.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/',
+    },
+    imageUrl: '/src/assets/images/folio_aryabhatiya_astronomy_1796046331386.jpg',
+    imageCaption:
+      'Plate 18 — Astronomical diagram and Sanskrit chronometric folio illustrating Indian Siddhānta planetary lineages documented in Gaṇakatarangiṇī.',
+    diagramType: 'sine-chord',
+    abstract:
+      'Composed in lucid Sanskrit prose in 1892 CE (Saṁvat 1949 / Śaka 1814) by Mahāmahopādhyāya Sudhākara Dvivedī—Professor of Mathematics and Astronomy at Government Sanskrit College, Benares—and re-edited with scholarly footnotes by his son Padmākara Dvivedī in 1933, the Gaṇakatarangiṇī (“Stream of Astronomers” / Lives of Hindu Astronomers) is the foundational modern Sanskrit biographical history of Indian mathematics and astronomy. Drawing directly from primary colophons, epoch verses, inscriptions, and manuscripts preserved in the Sarasvatī Bhavana Library, it traces over 1,400 years of scientific lineage across 73 chronological biographies from Āryabhaṭa I (b. 476 CE), Varāhamihira, Brahmagupta, Muñjāla, Śrīdhara, Śrīpati, and Bhāskara II through the Golagrāma and Pārthapura schools (Gaṇeśa, Munīśvara, Kamalākara), Jagannātha Samrāṭ’s Jaipur observatory translations, and the Benares Sanskrit College masters up to Bāpūdeva Śāstrī (1821–1890).',
+    scientificSignificance:
+      'Establishes a primary-source chronological framework for Indian mathematics and astronomy by cross-verifying Śaka epoch verses, bhūtasaṁkhyā chronograms, genealogical lineages, and copper-plate inscriptions (including the 1206 CE Patan inscription of Bhāskara II’s grandson). Preserves critical mathematical analyses of Āryabhaṭa’s base-100 phonetic numerals vs. Greek numerals, Muñjāla’s lunar evection and precession of the equinoxes, Śrīdhara’s quadratic rule, Bhāskara’s instantaneous velocity (tātkālikagati), Kamalākara’s spherical trigonometry, and Jagannātha Samrāṭ’s Arabic-to-Sanskrit transmissions of Ulugh Beg’s sin 1° cubic derivation and Euclid’s Rekhāgaṇita.',
+    lcshSubjects: [
+      'Hindu astronomers — Biography',
+      'Mathematicians — India — Biography',
+      'Hindu astronomy — History — Sources',
+      'Mathematics, Hindu — History — Sources',
+      'Sanskrit literature — History and criticism',
+    ],
+    iksKeywords: [
+      'Gaṇakatarangiṇī',
+      'Sudhākara Dvivedī',
+      'Padmākara Dvivedī',
+      'Lives of Hindu Astronomers',
+      'Āryabhaṭa',
+      'Varāhamihira',
+      'Brahmagupta',
+      'Muñjāla',
+      'Bhāskara II',
+      'Gaṇeśa Daivajña',
+      'Kamalākara',
+      'Jagannātha Samrāṭ',
+      'Bāpūdeva Śāstrī',
+      'Benares Sanskrit College',
+      'History of Indian Astronomy',
+    ],
+    criticalEdition: {
+      editors: 'Jyautiṣācārya Padmākara Dvivedī (with critical notes & Śuddhipatram)',
+      publisher: 'Jyotish Prakash Press, Bisesarganj',
+      place: 'Benares (Vārāṇasī)',
+      year: 1933,
+      pages: 'xiv + 134 pp.',
+    },
+    folios: [
+      {
+        folioRef: 'Gaṇakatarangiṇī · Ch. 1 · §2',
+        sectionTitle: 'Historiographical Manifesto & Plain-Prose Method (Bhūmikā, 1892 CE)',
+        devanagari:
+          'भारतवर्षे प्राचीनेतिहासानां यादृशी दुर्दशा सा च सर्वत्रैव विदिता तत्रातिश्रमेण कतिपयानां गणकानां समयादिकं निर्णीयात्र मया निवेशितम्।\nगणकानां वर्णने च यावच्छक्यं सर्वेषां द्रागवबोधाय कविवागाडम्बरं विहाय सरलवाक्यसंयोजना च कृता मया।',
+        iast: 'bhāratavarṣe prācīnetihāsānāṁ yādṛśī durdaśā sā ca sarvatraiva viditā tatrātiśrameṇa katipayānāṁ gaṇakānāṁ samayādikaṁ nirṇīyātra mayā niveśitam |\ngaṇakānāṁ varṇane ca yāvacchakyaṁ sarveṣāṁ drāgavabodhāya kavivāgāḍambaraṁ vihāya saralavākyasaṁyojanā ca kṛtā mayā |',
+        translation:
+          'The lamentable neglect of ancient historical chronology in India is known everywhere; with great exertion I have determined the dates and particulars of numerous astronomers and recorded them here. In describing these astronomers, so that all readers might understand readily, I have deliberately set aside ornate poetic ostentation and composed in clear, simple Sanskrit prose.',
+        technicalNote:
+          'Dated Āśvina Śukla 6, Saṁvat 1949 (September/October 1892 CE). Sudhākara Dvivedī explicitly defines modern critical historiography in Sanskrit: relying on primary epoch verses, marking verified dates with an asterisk (*) in the index, and inviting future scholars to refine his chronology.',
+      },
+      {
+        folioRef: 'Gaṇakatarangiṇī · Ch. 5 · §1',
+        sectionTitle: 'Āryabhaṭa I (b. Śaka 398 / 476 CE) — Epoch Verse & Phonetic Numeral System',
+        devanagari:
+          'अस्य भारतवर्षे ज्यौतिषसिद्धान्तमूलरूपस्य जन्मशको वसुनवाग्निमितः ३९८। अयं रूपद्विवेदमिते ४२१ शके त्रयोविंशतिवर्षसमवयःकाले ज्यौतिषसिद्धान्तं संप्रति आर्यभटीयतन्त्रनाम्ना प्रसिद्धमकार्षीत्।\n"षष्ट्यब्दानां षष्टिर्यदा व्यतीतास्त्रयश्च युगपादाः।\nत्र्यधिका विंशतिरब्दास्तदेह मम जन्मनोऽतीताः"॥',
+        iast: 'asya bhāratavarṣe jyautiṣasiddhāntamūlarūpasya janmaśako vasunavāgnimitaḥ 398 | ayaṁ rūpadvivedamite 421 śake trayoviṁśativarṣasamavayaḥkāle jyautiṣasiddhāntaṁ saṁprati āryabhaṭīyatantranāmnā prasiddham akārṣīt |\n"ṣaṣṭyabdānāṁ ṣaṣṭir yadā vyatītās trayaś ca yugapādāḥ |\ntryadhikā viṁśatir abdās tadeha mama janmano’tītāḥ" ||',
+        translation:
+          'The birth year of this foundational originator of mathematical Siddhānta astronomy in India was Śaka 398 (476 CE). In Śaka 421 (499 CE), at the age of twenty-three, he composed the astronomical treatise now celebrated as the Āryabhaṭīyatantra — attested by Kālakriyāpāda 10: “When sixty times sixty years [3600] and three quarter-yugas had elapsed, twenty-three years had passed since my birth.”',
+        technicalNote:
+          'Sudhākara follows this epoch proof with a full mathematical exposition of Āryabhaṭa’s varga/avarga alphabetical numeral system (khyughṛ = 4,320,000), a side-by-side comparison table with Greek alphabetic numerals (α′–,ι), and a critical distinction between the authentic Āryabhaṭīya and the later Kerala Bṛhadāryabhaṭatantra.',
+      },
+      {
+        folioRef: 'Gaṇakatarangiṇī · Ch. 10 · §4',
+        sectionTitle: 'Muñjāla’s Laghumānasa (Śaka 854 / 932 CE) — Quadrant Cosine Signs, Lunar Evection & Precession',
+        devanagari:
+          'स्पष्टाधिकारे प्रथमपदे कोटिर्धनं द्वितीये ऋणं तृतीये ऋणं चतुर्थे धनमिति विलक्षणं वर्णनं सम्प्रति प्रचलितयूरपदेशीयत्रिकोणमितिस्थधनर्णवदस्ति। तथा चन्द्रोच्चरव्यन्तरेण रविचन्द्रान्तरेण च स्पष्टचन्द्रे तदीयगतौ चान्यः संस्कारश्च पूर्वाचार्यप्रणीतसंस्कारतो विलक्षणः प्रतिपादितः।',
+        iast: 'spaṣṭādhikāre prathamapade koṭir dhanaṁ dvitīye ṛṇaṁ tṛtīye ṛṇaṁ caturthe dhanam iti vilakṣaṇaṁ varṇanaṁ saṁprati pracalitayūrapadeśīyatrikoṇamitisthadhanarṇavad asti | tathā candroccaravyantarena ravicandrāntarena ca spaṣṭacandre tadīyagatau cānyaḥ saṁskāraś ca pūrvācāryapraṇītasaṁskārato vilakṣaṇaḥ pratipāditaḥ |',
+        translation:
+          'In the chapter on True Planetary Positions, Muñjāla states that the cosine (koṭi) is positive in the first quadrant, negative in the second, negative in the third, and positive in the fourth — a remarkable rule matching the sign convention of modern European trigonometry. Furthermore, using the elongation between lunar apogee and Sun as well as Sun and Moon, he formulates an additional correction for the true Moon and its velocity distinct from earlier masters.',
+        technicalNote:
+          'Epoch verse v. 12 (“kṛteṣvibhamite śāke 854”) establishes Muñjāla’s true date as Śaka 854 / 932 CE (the printed heading “584” is a digit transposition). Sudhākara’s footnote identifies this lunar correction with modern evection and variation, alongside Muñjāla’s 59.9″/year precession rate later cited by Bhāskara II.',
+      },
+      {
+        folioRef: 'Gaṇakatarangiṇī · Ch. 18 · §2',
+        sectionTitle: 'Bhāskara II (b. Śaka 1036 / 1114 CE) — Vijjaḍaviḍa Lineage & Mathematical Mastery',
+        devanagari:
+          'सह्यकुलाचलाश्रितविज्जडविडनगरनिवासी … याज्ञिकानामग्रणीर्यजुःशाखिनामुपाध्यायः सांवत्सराणामाचार्यः … धीवृद्धिदोपायकर्त्ता ब्रह्मतुल्यवसिष्ठतुल्यसर्वतोभद्रादियन्त्रनिर्माता महाराष्ट्राणामाश्रयो महेश्वराचार्यनन्दनः परमकारुणिकः श्रीभास्कराचार्यः … सिद्धान्तशिरोमणिं प्रणिनाय।',
+        iast: 'sahyakulācalāśritavijjaḍaviḍanagaranivāsī … yājñikānām agraṇīr yajuḥśākhinām upādhyāyaḥ sāṁvatsarāṇām ācāryaḥ … dhīvṛddhidopāyakarttā brahmatulyavasiṣṭhatulyasarvatobhadrādiyantranirmātā mahārāṣṭrāṇām āśrayo maheśvarācāryanandanaḥ paramakāruṇikaḥ śrībhāskarācāryaḥ … siddhāntaśiromaṇiṁ praṇināya |',
+        translation:
+          'Resident of Vijjaḍaviḍa nestled in the Sahyādri mountains, foremost among Vedic ritualists, teacher of the Yajurveda and master of astronomers, author of rational demonstrations and maker of the Brahmatulya, Vasiṣṭhatulya, and Sarvatobhadra instruments, ornament of Mahārāṣṭra and son of Maheśvarācārya — the deeply compassionate Śrī Bhāskarācārya composed the Siddhāntaśiromaṇi.',
+        technicalNote:
+          'Chapter 18 is one of Sudhākara’s most celebrated essays: it examines Bhāskara’s indeterminate analysis (bhāvanā / cakravāla), combinatorics (aṅkapāśa), instantaneous velocity (tātkālikagati), compares Bhāskara’s lunar elongation with Aristarchus, lists Persian and English translations (Faiẓī 1587 to Colebrooke 1817), and prints the complete 24-verse Patan inscription of Śaka 1128 (1206 CE).',
+      },
+      {
+        folioRef: 'Gaṇakatarangiṇī · Ch. 57 · §1',
+        sectionTitle: 'Jagannātha Samrāṭ (b. 1652 CE) — Siddhāntasamrāṭ, Ulugh Beg’s sin 1° & Euclid’s Rekhāgaṇita',
+        devanagari:
+          'तैलङ्गब्राह्मणो जयपुरनरपतीन्द्रजयसिंहप्रधानपण्डितो जयसिंहमहाराजतो लब्धपण्डितराजोपाधिर्गोलगणितागमानन्योपमधीर्महाराजजयसिंहाज्ञया अरबीभाषीयमिजास्तीनामकज्यौतिषसिद्धान्तग्रन्थस्यानुवादं संस्कृतभाषायां सिद्धान्तसम्राजं कृतवान्। अस्मिन् सिद्धान्तसम्राजि बहूनामरबदेशीयगणितविदां मिर्जा–उलूकवेगादीनां यवनानां ज्योत्पत्तौ वेधादिविषये च प्रकारान्तराणि लिखितानि।',
+        iast: 'tailaṅgabrāhmaṇo jayapuranarapatīndrajayasiṁhapradhānapaṇḍito jayasiṁhamahārājato labdhapaṇḍitarājopādhir golagaṇitāgamānanyopamadhīr mahārājajayasiṁhājñayā arabībhāṣīyamijāstīnāmakajyautiṣasiddhāntagranthasyānuvādaṁ saṁskṛtabhāṣāyāṁ siddhāntasamrājaṁ kṛtavān | asmin siddhāntasamrāji bahūnām arabadeśīyagaṇitavidāṁ mirjā–ulūkavegādīnāṁ yavanānāṁ jyotpattau vedhādiviṣaye ca prakārāntarāṇi likhitāni |',
+        translation:
+          'A Telugu Brāhmaṇa and Chief Scholar to Mahārāja Sawai Jai Singh II of Jaipur—honored with the title Paṇḍitarāja and unmatched in spherical astronomy—Jagannātha translated the Arabic astronomical treatise Al-Majisṭī (Ptolemy’s Almagest) into Sanskrit as the Siddhāntasamrāṭ at Jai Singh’s command. In it he incorporated alternative sine derivations and observational methods of Arabic/Persian mathematicians such as Mīrzā Ulugh Beg, along with original proofs by Mahārāja Jai Singh.',
+        technicalNote:
+          'Chapter 57 reproduces Jagannātha’s complete Sanskrit geometric cubic derivation of Ulugh Beg’s sin 1° (chord of 2°), documents his 1718 CE Sanskrit translation of Euclid’s Elements (Rekhāgaṇita) with 16 proofs of the Pythagorean theorem, and includes Sudhākara’s Sanskrit survey of Greek geometry from Thales and Pythagoras to Archimedes and Euclid.',
+      },
+    ],
+    fullTextBook: {
+      url: '/assets/aistudio/ganakatarangini_corpus.txt',
+      editionTitle: 'गणकतरङ्गिणी (Gaṇakatarangiṇī · Lives of Hindu Astronomers) — Complete Annotated Bilingual Edition',
+      publicationInfo:
+        'MM. Sudhākara Dvivedī (1892 CE) · Ed. with Notes by Padmākara Dvivedī (Jyotish Prakash Press, Benares, 1933 CE) · Annotated with IAST, Śaka → CE Chronology & English Explanations',
+      languageLabel: 'Sanskrit (Devanāgarī) · IAST · English Explanations & Footnote Apparatus',
+      sizeLabel: '806 KB · 78 Chapters · 359 Annotated Passages · 43 Footnote Blocks',
+      lineCount: 4246,
+      isDevanagariPrimary: true,
+      sections: [
+        { label: 'Ch. 1–2 · मुखपृष्ठम्, भूमिका एवं शुद्धिपत्रम् — Prefaces (1892 & 1933 CE) & 42-Entry Errata', marker: '=== CHAPTER 1 ===', lineHint: 4 },
+        { label: 'Ch. 3–4 · अनुक्रमणिका एवं १८ सिद्धान्तप्रवर्तकाः — 130+ Astronomer Index & 18 Founding Sages', marker: '=== CHAPTER 3 ===', lineHint: 126 },
+        { label: 'Ch. 5–6 · आर्यभटः (४७६ ई.) एवं लल्लः — Āryabhaṭa I (Phonetic Numerals, π, Rotation) & Lalla', marker: '=== CHAPTER 5 ===', lineHint: 451 },
+        { label: 'Ch. 7–9 · वराहमिहिरः, कल्याणवर्मा एवं ब्रह्मगुप्तः — Varāhamihira (505 CE) & Brahmagupta (598 CE)', marker: '=== CHAPTER 7 ===', lineHint: 667 },
+        { label: 'Ch. 10–12 · मुञ्जालः, भट्टोत्पलः एवं श्रीधराचार्यः — Muñjāla (932 CE), Bhaṭṭotpala & Śrīdhara', marker: '=== CHAPTER 10 ===', lineHint: 837 },
+        { label: 'Ch. 13–17 · पद्मनाभः, श्रीपतिः, भोजराजः, ब्रह्मदेवः एवं शतानन्दः — 11th-Century Astronomers (999–1099 CE)', marker: '=== CHAPTER 13 ===', lineHint: 1025 },
+        { label: 'Ch. 18 · भास्कराचार्यः (१११४ ई.) — Bhāskara II, Līlāvatī, Siddhāntaśiromaṇi & Patan Inscription', marker: '=== CHAPTER 18 ===', lineHint: 1337 },
+        { label: 'Ch. 19–25 · बल्लालसेनः, महेन्द्रसूरिः (यन्त्रराजः) एवं गङ्गाधरः — 12th–15th c. Astrolabe & Sāraṇī Tables', marker: '=== CHAPTER 19 ===', lineHint: 1539 },
+        { label: 'Ch. 26–30 · मकरन्दः, केशवः, ज्ञानराजः एवं गणेशदैवज्ञः — Makaranda, Nandigrāma & Grahalāghava (1478–1520 CE)', marker: '=== CHAPTER 26 ===', lineHint: 1881 },
+        { label: 'Ch. 31–40 · सूर्यदासः, नीलकण्ठः, कृष्णदैवज्ञः, रामः एवं गोविन्दः — Mughal-Era Pārthapura & Golagrāma Masters', marker: '=== CHAPTER 31 ===', lineHint: 2227 },
+        { label: 'Ch. 41–51 · मल्लारिः, रङ्गनाथः, नृसिंहः, नारायणपण्डितः एवं बलभद्रः — Great 16th–17th c. Commentators', marker: '=== CHAPTER 41 ===', lineHint: 2658 },
+        { label: 'Ch. 52–56 · मुनीश्वरः, दिवाकरः, कमलाकरः एवं नित्यानन्दः — Siddhāntasārvabhauma & Siddhāntatattvaviveka (1603–1658 CE)', marker: '=== CHAPTER 52 ===', lineHint: 3149 },
+        { label: 'Ch. 57 · जगन्नाथसम्राट् (१६५२–१७३२ ई.) — Jaipur Observatory, Almagest, Ulugh Beg sin 1° & Euclid', marker: '=== CHAPTER 57 ===', lineHint: 3566 },
+        { label: 'Ch. 58–68 · लक्ष्मीपतिः, मथुरानाथः एवं दुर्गाशङ्करः — Founding of Benares Sanskrit College (1791 CE) & Sehore Debate', marker: '=== CHAPTER 58 ===', lineHint: 3736 },
+        { label: 'Ch. 69–77 · सेवारामः, लज्जाशङ्करः, देवकृष्णः एवं बापूदेवशास्त्री — 19th-Century Benares Masters & Bāpūdeva Śāstrī', marker: '=== CHAPTER 69 ===', lineHint: 3983 },
+        { label: 'Ch. 78 · आधुनिकज्योतिर्विदः एवं उपसंहारः — Critique of Modern Astrologers & Closing Colophon (1892 CE)', marker: '=== CHAPTER 78 ===', lineHint: 4200 },
+      ],
+    },
+    datestamp: '2026-12-05',
+  },
+  {
+    id: 'iks-ganitakaumudi-1356',
+    accessionNumber: 'IKS.ACC.1356.19',
+    titleIast: 'Gaṇitakaumudī (Part I)',
+    titleDevanagari: 'गणितकौमुदी (प्रथमो भागः)',
+    titleEnglish: 'Moonlight of Mathematics — Arithmetic, Diophantine Number Theory, Finance & Combinatorial Series',
+    subtitle: 'Landmark 1356 CE treatise by Nārāyaṇa Paṇḍita covering Parikarma, Kṛtikautūhala, Installment Debt, Gold Assay, Vārasaṅkalita & Nārāyaṇa’s Cows (with Padmākara Dvivedī’s Upapatti proofs)',
+    discipline: 'ganita-jyotisa',
+    disciplineLabel: 'Gaṇita & Jyotiṣa',
+    disciplineSanskrit: 'गणित एवं ज्योतिष',
+    author: 'Nārāyaṇa Paṇḍita (son of Narasiṁha)',
+    authorSortName: 'Nārāyaṇa Paṇḍita',
+    authorDates: 'fl. 1356 CE (Śaka 1278)',
+    authorViaf: 'https://viaf.org/viaf/77634092',
+    authorWikidata: 'https://www.wikidata.org/wiki/Q3336100',
+    dateLabel: '1356 CE (ed. 1936 CE)',
+    yearNumeric: 1356,
+    era: 'Medieval & Kerala Period',
+    provenanceRegion: 'Northern India · Edited at Vārāṇasī (Benares) & Collated with Nepal Darbar Library',
+    schoolTradition: 'Post-Bhāskara Classical Pāṭīgaṇita & Combinatorial Number Theory',
+    holdingInstitution: 'Princess of Wales Saraswati Bhavana Library, Vārāṇasī (Texts No. 57, Part I · 1936)',
+    identifiers: {
+      ark: 'ark:/82410/iks-ganitakaumudi-1356',
+      doi: '10.5281/iks.bvk.1356.19',
+      oaiId: 'oai:bharatiyavijnanakosa.iks-archive.org:iks-ganitakaumudi-1356',
+      wikidataQid: 'Q5521378',
+      ddc: '513.0954',
+      udc: '511(540)"13"',
+    },
+    witness: {
+      material: 'Archival Printed Monograph (Digitized UTF-8)',
+      script: 'Devanāgarī',
+      languageIso: 'sa',
+      folioCount: 142,
+      dimensionsCm: '21.8 × 14.2 cm',
+      conditionNote:
+        'First printed critical edition (Princess of Wales Saraswati Bhavana Texts No. 57, Part I, 1936), edited from MM. Sudhākara Dvivedī’s manuscript and a Nepal Darbar Library witness by Padmākara Dvivedī under MM. Gopīnātha Kavirāja; includes all 18 thematic sections through Śreḍhīvyavahāra, restored verses 28–30, 91 Sanskrit algebraic proofs (upapatti), automatic IAST, and English mathematical explanations.',
+      license: 'Public Domain (1356 / 1936); Structured Annotations CC BY-SA 4.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/',
+    },
+    imageUrl: '/src/assets/images/folio_aryabhatiya_math_1796046320870.jpg',
+    imageCaption:
+      'Plate 19 — Classical Sanskrit mathematical folio illustrating positional calculation, binomial sums, and algorithmic verse layouts in Gaṇitakaumudī.',
+    diagramType: 'sulba-sqrt2',
+    abstract:
+      'Completed on Thursday, Kārttika Kṛṣṇa 4, Śaka 1278 (November 10, 1356 CE) by Nārāyaṇa Paṇḍita (son of Narasiṁha), the Gaṇitakaumudī (“Moonlight of Mathematics”) is the most original and comprehensive Sanskrit mathematical treatise between Bhāskara II (1150 CE) and the Kerala school. Part I (edited with full algebraic upapatti proofs by Padmākara Dvivedī, Benares, 1936) spans the first three vyavahāras: Prakīrṇakavyavahāra (metrology, integer/fraction/zero operations, concurrence, quadratic word-problem classes, Kṛtikautūhala Diophantine square systems, rules of three through eleven, and barter), Miśravyavahāra (partnerships, profit/loss, installment debt-extinction schedules, gold fineness assay, multi-person linear purse systems, 14 integer kuṭṭaka solutions to the 100-birds puzzle, and leaking-vessel freight), and Śreḍhīvyavahāra (arithmetic progressions, sums of powers, Nārāyaṇa’s iterated figurate/binomial sums vārasaṅkalita, the celebrated “Nārāyaṇa’s Cows” generalized Fibonacci sequence, and geometric progressions).',
+    scientificSignificance:
+      'Advances medieval number theory, financial mathematics, and combinatorics far beyond earlier Pāṭīgaṇita manuals: introduces eleven parametric generators for simultaneous Diophantine square/cube systems (Kṛtikautūhala), four distinct installment loan-amortization models (Skandhaka), general closed-form sums of repeated figurate/simplicial numbers C(n+r, r+1) (Vārasaṅkalita), and the famous “Nārāyaṇa’s Cows” recurrence G_n = G_{n−1} + G_{n−3} solved explicitly via binomial series two centuries before European generalizations of Fibonacci numbers.',
+    lcshSubjects: [
+      'Mathematics, Hindu — Early works to 1800',
+      'Number theory — Early works to 1800',
+      'Combinatorial analysis — History',
+      'Commercial arithmetic — India — History',
+      'Diophantine analysis — Early works to 1800',
+    ],
+    iksKeywords: [
+      'Gaṇitakaumudī',
+      'Nārāyaṇa Paṇḍita',
+      'Padmākara Dvivedī',
+      'Nārāyaṇa’s Cows',
+      'Vārasaṅkalita',
+      'Kṛtikautūhala',
+      'Saṅkramaṇa',
+      'Skandhaka Installments',
+      'Suvarṇagaṇita',
+      '100 Birds Kuṭṭaka',
+      'Simplicial Numbers',
+      'Diophantine Equations',
+      'Upapatti Proofs',
+      'Saraswati Bhavana Texts',
+    ],
+    criticalEdition: {
+      editors: 'Padmākara Dvivedī Jyautiṣācārya (Gen. Ed. MM. Gopīnātha Kavirāja)',
+      publisher: 'Princess of Wales Saraswati Bhavana Texts No. 57 (Part I), Govt. Printing Allahabad / Tara Printing Works',
+      place: 'Benares (Vārāṇasī)',
+      year: 1936,
+      pages: 'vi + 136 pp.',
+    },
+    folios: [
+      {
+        folioRef: 'Gaṇitakaumudī · Ch. 1 · §2',
+        sectionTitle: 'Author’s Completion Chronogram (Śaka 1278 / November 10, 1356 CE)',
+        devanagari:
+          'गजनगरविमितशाके दुर्मुखवर्षे च वाहुले मासि।\nधातृतिथौ कृष्णदले गुरौ समाप्तिं गतं गणितम्॥',
+        iast: 'gajanagaravimitaśāke durmukhavarṣe ca vāhule māsi |\ndhātṛtithau kṛṣṇadale gurau samāptiṁ gataṁ gaṇitam ||',
+        translation:
+          'In the Śaka year measured by elephants (8), mountains (7), and suns (12) [= Śaka 1278], in the cyclic year Durmukha, during the month of Kārttika (Vāhula), on the fourth lunar day (Dhātṛ-tithi) of the dark fortnight, on a Thursday, this mathematical treatise reached completion.',
+        technicalNote:
+          'Quoted by Padmākara Dvivedī in his 1935 Bhūmikā to fix Nārāyaṇa Paṇḍita’s exact historical date (November 10, 1356 CE) via bhūtasaṁkhyā numerals read right-to-left: gaja (8) · naga (7) · ravi (12) → 1278 Śaka.',
+      },
+      {
+        folioRef: 'Gaṇitakaumudī · Ch. 4 · §6',
+        sectionTitle: 'Arithmetic of Zero (Śūnyaparikarma · v. 30) & Division by Zero Remark',
+        devanagari:
+          'राशिः खेन युतोनोऽविकृतस्तस्मिँश्च खेन गुणिते खम्।\nखस्य वधादौ खं स्यात् क्षेपसमं खं समायोगे॥३०॥\nअत्र पाटीगणिते खहरे कृते लोकस्य व्यवहृतौ प्रतीतिर्नास्तीत्यतोऽत्र खहरो नोक्तः। अस्मदीये बीजगणिते बीजोपयोगित्वात् तत्र खहरः कथितः।',
+        iast: 'rāśiḥ khena yutono’vikṛtas tasmiṁś ca khena guṇite kham |\nkhasya vadhādau khaṁ syāt kṣepasamaṁ khaṁ samāyoge || 30 ||\natra pāṭīgaṇite khahare kṛte lokasya vyavahṛtau pratītir nāstīty ato’tra khaharo noktaḥ | asmadīye bījagaṇite bījopayogitvāt tatra khaharaḥ kathitaḥ |',
+        translation:
+          'A quantity augmented or diminished by zero remains unchanged; multiplied by zero it becomes zero; zero’s products, powers, and roots are zero; and zero added to an addend equals that addend. [Prose note:] Because division by zero (khahara) finds no place in everyday commercial calculation, it is omitted here in Pāṭīgaṇita; as it is essential to algebra, I have expounded khahara in my own Bījagaṇita.',
+        technicalNote:
+          'Explicitly distinguishes practical arithmetic from symbolic algebra and cross-references Nārāyaṇa’s algebraic treatise Bījagaṇitāvataṁsa (whose surviving manuscript was also discovered in Benares).',
+      },
+      {
+        folioRef: 'Gaṇitakaumudī · Ch. 7 · §6',
+        sectionTitle: 'Kṛtikautūhala VI (v. 50) — Sum of Squares is a Cube & Sum of Cubes is a Square',
+        devanagari:
+          'इष्टघनवर्ग एको द्विघ्नोऽन्यः पञ्चकृतिहृतौ राशी।\nवर्गयुतौ च घनः स्यात् तयोर्भवेद् घनयुतौ वर्गः॥५०॥',
+        iast: 'iṣṭaghanavarga eko dvighno’nyaḥ pañcakṛtihṛtau rāśī |\nvargayutau ca ghanaḥ syāt tayor bhaved ghanayutau vargaḥ || 50 ||',
+        translation:
+          'Take the sixth power (square of the cube) of any chosen number t, and twice that value, and divide each by the square of five (25): these two numbers have the property that the sum of their squares is a perfect cube, while the sum of their cubes is a perfect square.',
+        technicalNote:
+          'Yields (x, y) = (t⁶/25, 2t⁶/25): then x² + y² = 5t¹²/625 = (t⁴/5)³ (a cube!) and x³ + y³ = 9t¹⁸/15625 = (3t⁹/125)² (a square!). For t = 5 this gives the integer solution (625, 1250).',
+      },
+      {
+        folioRef: 'Gaṇitakaumudī · Ch. 17 · §9',
+        sectionTitle: 'Vārasaṅkalita (v. 19) — Iterated Triangular / Simplicial Binomial Numbers',
+        devanagari:
+          'एकाधिकवारमिताः पदादिरूपोत्तराः पृथक् तेऽंशाः॥१९॥\nएकाद्येकचयहरास्तद्घातो वारसङ्कलितम्।',
+        iast: 'ekādhikavāramitāḥ padādirūpottarāḥ pṛthak te’ṁśāḥ || 19 ||\nekādyekacayaharās tadghāto vārasaṅkalitam |',
+        translation:
+          'Take (r + 1) numerators beginning with n and increasing by 1 [n, n+1, …, n+r], and divide them respectively by denominators beginning with 1 and increasing by 1 [1, 2, …, r+1]; the product of these fractions is the r-fold iterated sum (vārasaṅkalita).',
+        technicalNote:
+          'Gives the exact closed-form simplicial / figurate binomial formula C_r(n) = [n(n+1)…(n+r)] / [1·2…(r+1)] = C(n+r, r+1). For n = 6 and r = 3: (6/1)(7/2)(8/3)(9/4) = 126. Immediately generalized in vv. 20–21 to r-fold repeated sums of any arithmetic progression.',
+      },
+      {
+        folioRef: 'Gaṇitakaumudī · Ch. 17 · §11',
+        sectionTitle: 'Nārāyaṇa’s Cows Problem (1356 CE) — Generalized Fibonacci Sequence & Binomial Solution',
+        devanagari:
+          'अब्दास्तर्ण्यब्दोनाः पृथक्पृथक् यावदल्पतां यान्ति।\nतानि क्रमशश्चैकादिकवाराणां पदानि स्युः॥\nप्रतिवर्षं गौः सूते वर्षत्रितयेन तर्णकी तस्याः।\nविद्वन् विंशतिवर्षैर्गोरेकस्याश्च सन्ततिं कथय॥',
+        iast: 'abdās tarṇyabdonāḥ pṛthakpṛthak yāvad alpatāṁ yānti |\ntāni kramaśaś caikādikavārāṇāṁ padāni syuḥ ||\nprativarṣaṁ gauḥ sūte varṣatritayena tarṇakī tasyāḥ |\nvidvan viṁśativarṣair gor ekasyāś ca santatiṁ kathaya ||',
+        translation:
+          'Repeatedly subtract the maturation period of a calf from the total years until a remainder smaller than the maturation period is reached; these successive remainders serve as the terms for the 1st, 2nd, 3rd, … vārasaṅkalita sums [whose total plus years plus 1 gives the herd]. Example: A cow bears one calf every year, and each female calf begins bearing a calf every year upon reaching age three; O scholar, tell me the total progeny of one cow after twenty years!',
+        technicalNote:
+          'Defines the celebrated “Nārāyaṇa’s Cows” sequence G_n = G_{n−1} + G_{n−3} (a delayed-maturation generalization of Fibonacci’s rabbit sequence). For n = 20, k = 3, Nārāyaṇa evaluates C₁(17)+C₂(14)+C₃(11)+C₄(8)+C₅(5)+C₆(2) + 20 + 1 = 153 + 560 + 1001 + 792 + 210 + 8 + 21 = 2,745 cattle, and explicitly notes that the result also follows from his Aṅkapāśa Meru combinatorial triangle.',
+      },
+    ],
+    fullTextBook: {
+      url: '/assets/aistudio/ganitakaumudi_corpus.txt',
+      editionTitle: 'गणितकौमुदी (Gaṇitakaumudī · Part I) — Critical Edition with Upapatti Proofs & English Explanations',
+      publicationInfo:
+        'Nārāyaṇa Paṇḍita (Śaka 1278 / 1356 CE) · Ed. with Algebraic Proofs (Upapatti) by Padmākara Dvivedī, Saraswati Bhavana Texts No. 57 (Part I), Benares (1936)',
+      languageLabel: 'Sanskrit (Devanāgarī) · IAST · English Mathematical Explanations & Upapatti Proofs',
+      sizeLabel: '355 KB · 18 Chapters · 110 Annotated Passages · 72 Proof Blocks',
+      lineCount: 2758,
+      isDevanagariPrimary: true,
+      sections: [
+        { label: 'Ch. 1 · मुखपृष्ठम् एवं भूमिका — 1936 Title Pages, Padmākara’s Preface, Restored vv. 28–30 & 1356 CE Chronogram', marker: '=== CHAPTER 1 ===', lineHint: 4 },
+        { label: 'Ch. 2 · मङ्गलाचरणम् एवं परिभाषा — Invocation, 18 Decimal Places & Classical Metrology (vv. 1–11½)', marker: '=== CHAPTER 2 ===', lineHint: 84 },
+        { label: 'Ch. 3 · अभिन्नपरिकर्माष्टकम् — Eight Integer Operations: Kapāṭasandhi, Squares, Cubes & Roots (vv. 12–25)', marker: '=== CHAPTER 3 ===', lineHint: 146 },
+        { label: 'Ch. 4 · भिन्नपरिकर्माष्टकम् एवं शून्यपरिकर्म — Six Fraction Reductions, Fraction Arithmetic & Zero (vv. 26–30)', marker: '=== CHAPTER 4 ===', lineHint: 286 },
+        { label: 'Ch. 5 · सङ्क्रमणप्रकरणम् — Seven Simultaneous Sum, Difference, Product & Square Identities (vv. 31–36+)', marker: '=== CHAPTER 5 ===', lineHint: 395 },
+        { label: 'Ch. 6 · जातिसमुदायः — Rule of False Position & Quadratic Word-Problem Classes (vv. 37–44)', marker: '=== CHAPTER 6 ===', lineHint: 492 },
+        { label: 'Ch. 7 · कृतिकौतूहलम् — Curiosities of Squares & 11 Diophantine Indeterminate Systems (vv. 45–55)', marker: '=== CHAPTER 7 ===', lineHint: 821 },
+        { label: 'Ch. 8 · घातसमासादिसाम्यम् — Parametric Equalities of Sums, Products, Squares & Cubes (vv. 56–58)', marker: '=== CHAPTER 8 ===', lineHint: 1059 },
+        { label: 'Ch. 9 · व्यस्तविधिः, त्रैराशिकम् एवं बहुराशिकम् — Inversion, Rules of 3–11, Barter & Prakīrṇaka Colophon (vv. 59–63)', marker: '=== CHAPTER 9 ===', lineHint: 1148 },
+        { label: 'Ch. 10 · मिश्रव्यवहारः (१) · प्रक्षेपकाः — Partnerships, Vessel Mixtures & Weighted Rent', marker: '=== CHAPTER 10 ===', lineHint: 1333 },
+        { label: 'Ch. 11 · मिश्रव्यवहारः (२) · क्रयविक्रयविधानम् — Buying, Selling, Equal Profit & Commodity Rates (vv. 1–3)', marker: '=== CHAPTER 11 ===', lineHint: 1368 },
+        { label: 'Ch. 12 · मिश्रव्यवहारः (३) · वृद्धिधनम् एवं स्कन्धकः — Interest, Loan Equalization & 4 Installment Schedules (vv. 4–17)', marker: '=== CHAPTER 12 ===', lineHint: 1455 },
+        { label: 'Ch. 13 · मिश्रव्यवहारः (४) · सुवर्णगणितम् — Gold Assay, Touchstone Needles & Alloy Exchange (vv. 18–26)', marker: '=== CHAPTER 13 ===', lineHint: 1715 },
+        { label: 'Ch. 14 · मिश्रव्यवहारः (५) · निधिः, विषमपोटलः एवं जीवकुट्टकः — Linear Purse Systems & 100-Birds Kuṭṭaka (vv. 27–35)', marker: '=== CHAPTER 14 ===', lineHint: 1872 },
+        { label: 'Ch. 15 · मिश्रव्यवहारः (६) · वापी, पथिकसमागमः एवं क्षरणभाटकम् — Cisterns, Equal Proceeds, Motion & Leakage Freight (vv. 36–38+)', marker: '=== CHAPTER 15 ===', lineHint: 2068 },
+        { label: 'Ch. 16 · श्रेढीव्यवहारः (१) · समान्तरश्रेढी — Arithmetic Progressions, Inverse Recovery & Double Meetings (vv. 1–4+)', marker: '=== CHAPTER 16 ===', lineHint: 2283 },
+        { label: 'Ch. 17 · श्रेढीव्यवहारः (२) · वारसङ्कलितम् एवं गोसन्ततिप्रश्नः — Power Sums, Vārasaṅkalita & Nārāyaṇa’s Cows (2,745)', marker: '=== CHAPTER 17 ===', lineHint: 2452 },
+        { label: 'Ch. 18 · श्रेढीव्यवहारः (३) · गुणोत्तरश्रेढी — Geometric Progressions, Binary Exponentiation & Ratio Recovery', marker: '=== CHAPTER 18 ===', lineHint: 2707 },
+      ],
+    },
+    datestamp: '2026-12-05',
+  },
+  {
+    id: 'iks-rasajalanidhi-vol1',
+    accessionNumber: 'IKS.ACC.1926.20',
+    titleIast: 'Rasa Jala Nidhi (Vol. 1 Complete · Intro & Ch. I–VIII)',
+    titleDevanagari: 'रसजलनिधिः (प्रथमः खण्डः सम्पूर्णः · अ. १–८)',
+    titleEnglish: 'Ocean of Indian Chemistry & Alchemy — Vol. 1 Complete: Laboratory Setup, Mercury, 18 Operations, Apparatus, Crucibles, Puṭas & Metrology',
+    subtitle: 'Complete Volume 1 of Kavirāja Bhudeb Mookerjee’s encyclopedic Rasaśāstra laboratory compendium covering Rasaśālā architecture, initiation, Pārada, all 18 Saṁskāras, 35+ Yantras, 15 refractory Mūṣā crucibles, graded Puṭa furnaces, Paribhāṣā nomenclature, weight metrology & concluding metallurgical protocols',
+    discipline: 'rasayana',
+    disciplineLabel: 'Rasāyana & Dhātuvāda',
+    disciplineSanskrit: 'रसायन एवं धातुवाद',
+    author: 'Kavirāja Bhudeb Mookerjee, M.A. (Rasācārya)',
+    authorSortName: 'Mookerjee, Bhudeb',
+    authorDates: '1885–1938 CE',
+    authorViaf: 'https://viaf.org/viaf/114415098',
+    authorWikidata: 'https://www.wikidata.org/wiki/Q6379274',
+    dateLabel: '1926 CE (repr. 1938 CE)',
+    yearNumeric: 1926,
+    era: 'Modern Historiography & Critical Corpus',
+    provenanceRegion: 'Calcutta (Kolkata), Bengal',
+    schoolTradition: 'Classical & Neo-Classical Rasaśāstra (Iatrochemistry & Mercurial Alchemy)',
+    holdingInstitution: 'Sree Gokul Mudranalaya / Chaukhambha Orientalia (Vol. 1 Complete Print Edition, 1926 / 1938)',
+    identifiers: {
+      ark: 'ark:/82410/iks-rasajalanidhi-vol1',
+      doi: '10.5281/iks.bvk.1926.20',
+      oaiId: 'oai:bharatiyavijnanakosa.iks-archive.org:iks-rasajalanidhi-vol1',
+      wikidataQid: 'Q118596684',
+      ddc: '540.112',
+      udc: '54:615(540)"19"',
+    },
+    witness: {
+      material: 'Archival Printed Monograph (Digitized UTF-8)',
+      script: 'Latin & Devanāgarī',
+      languageIso: 'en',
+      folioCount: 360,
+      dimensionsCm: '22.0 × 14.2 cm',
+      conditionNote:
+        'Complete Volume 1 English translation & laboratory commentary spanning Introduction and Chapters I–VIII (47 source sections across 29 structured chapters and 221 passages): Introduction, Requisites & Rasaśālā (Ch. I), Initiation (Ch. II), Pārada (Ch. III), all 18 Mercurial Operations (Ch. IV–V), Yantras, Crucibles & Burning Pits (Ch. VI), Technical Definitions & Measures of Weight (Ch. VII), and Concluding Metallurgical Processes (Ch. VIII), with all 36 laboratory footnote blocks preserved.',
+      license: 'Public Domain (1926 / 1938); Structured Annotations CC BY-SA 4.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/',
+    },
+    imageUrl: '/src/assets/images/folio_rasarnava_metallurgy_1796046332332.jpg',
+    imageCaption:
+      'Plate 20 — Rasaśāstra laboratory architecture (Rasaśālā), sublimation apparatus (Vidyādhara & Dolā Yantras), refractory crucibles (Mūṣā), and graded Puṭa furnaces.',
+    diagramType: 'distillation-retort',
+    abstract:
+      'Compiled in five volumes by Kavirāja Bhudeb Mookerjee (1926–1938) from dozens of classical Sanskrit Rasaśāstra treatises, Rasa Jala Nidhi (“Ocean of Indian Chemistry & Alchemy”) is one of the most comprehensive modern syntheses of Indian iatrochemistry. This complete Volume 1 corpus spans the Author’s Introduction through Chapter VIII across 29 structured chapters and 221 laboratory passages: invocation, lineage, and threefold classification of medicine (Introduction); Rasaśālā eight-zone laboratory construction, Rasaliṅgam, furnaces, mortars, and sieves (Ch. I); disciple initiation and hexagonal lotus geometry (Ch. II); synonyms, properties, and five varieties of Pārada (Ch. III); complete protocols for all 18 mercurial saṁskāras from Śodhana to Vedhana (Ch. IV–V); 35+ alchemical apparatuses (Yantra), 15 refractory crucibles (Mūṣā), and 9 graded calcination burning pits (Puṭa) (Ch. VI); chemical nomenclature (Paribhāṣā) and complete Rasaśāstra weight metrology from Aṇu to Khārī (Ch. VII); and 22 concluding metallurgical alloying and copper-bleaching protocols (Ch. VIII).',
+    scientificSignificance:
+      'Documents the entire experimental, metallurgical, and instrumentation foundation of classical Indian chemistry in explicit operational detail: spatial zoning of a Rasaśālā laboratory, 35+ distillation, sublimation, sand-bath, and shaft-furnace apparatuses (Dolā, Vidyādhara, Adhaḥ/Tiryak-Pātana, Vālukā, Koṣṭhikā, Nāḍikā, Bāruṇī), high-temperature fire-clay refractory crucibles (Vajra, Vajradrāvaṇikā, Gostanī, Vṛntāka Mūṣā), quantified thermal-energy calcination regimes (Mahāpuṭa through Lāvaka-Puṭa), chemical reagent taxonomies (salts, alkalis, organic acids, fluxes, Kajjalī, Rasa-piṣṭi), standardized weight metrology (Aṇu, Raktikā, Māṣa, Karṣa/Tolā, Pala, Prastha, Khārī), and all 18 mercurial saṁskāras.',
+    lcshSubjects: [
+      'Alchemy — India — Early works to 1800',
+      'Chemistry — India — History',
+      'Mercury — Therapeutic use — India',
+      'Medicine, Ayurvedic — Formulae, receipts, prescriptions',
+    ],
+    iksKeywords: [
+      'Rasa Jala Nidhi (Vol. 1 Complete)',
+      'Bhudeb Mookerjee',
+      'Rasaśālā (Laboratory Architecture)',
+      'Pārada & Aṣṭādaśa Saṁskāra (18 Operations)',
+      'Alchemical Apparatus (35+ Yantras)',
+      'Refractory Crucibles (15 Mūṣās)',
+      'Calcination Furnaces (Mahāpuṭa–Lāvaka-Puṭa)',
+      'Paribhāṣā (Chemical Nomenclature)',
+      'Rasaśāstra Weight Metrology (Aṇu–Khārī)',
+      'Kajjalī, Rasa-Piṣṭi & Rasasindūra',
+      'Vidyādhara, Dolā & Koṣṭhikā Yantra',
+      'Māraṇa, Bhasmīkaraṇa & Vedhana',
+    ],
+    criticalEdition: {
+      editors: 'Kavirāja Bhudeb Mookerjee, M.A. (Complete Vol. 1: Introduction & Chapters I–VIII)',
+      publisher: 'Sree Gokul Mudranalaya / Avani Press (repr. Chaukhambha / Parimal)',
+      place: 'Calcutta / Varanasi',
+      year: 1938,
+      pages: 'Vol. 1 Complete · Intro & Ch. I–VIII · 29 Chapters · 221 Laboratory Passages',
+      isbn: '9788170305828',
+    },
+    folios: [
+      {
+        folioRef: 'Rasa Jala Nidhi Vol. 1 · Ch. 2 · §6–7',
+        sectionTitle: 'Rasaśālā — Eight-Direction Laboratory Zoning & Equipment Inventory (Ch. I, Part 5)',
+        devanagari: '',
+        iast: 'rasaśālā · rasamaṇḍapa · rasaliṅgam · khalva · mūṣā',
+        translation:
+          'On the eastern side of the laboratory should be placed the Rasaliṅgam; metallurgical operations requiring fire on the south-eastern side; grinding, rubbing, and powdering on the southern part; washing on the western part; drying on the north-western part; transformation of base metals on the northern part; storing of finished products on the north-eastern part; and raw materials in the center — outfitted with movable and embedded furnaces, bellows, iron and stone mortars, crucibles, and three graded sieves.',
+        technicalNote:
+          'One of the clearest surviving architectural and instrumentation specifications for a pre-modern chemical laboratory in India, coupling workflow ergonomics (wet/dry/thermal separation) with explicit tool taxonomies.',
+      },
+      {
+        folioRef: 'Rasa Jala Nidhi Vol. 1 · Ch. 4 · §2',
+        sectionTitle: 'Synonyms, Therapeutic Potency & Four States of Pārada (Ch. III, Part 1)',
+        devanagari: '',
+        iast: 'rasarāja · rasendra · mahārasa · jīva · śivavīrya · rasa · sūta',
+        translation:
+          'Pārada when itself killed (reduced to bhasma or ash) becomes a killer of diseases and death; it kills diseases when itself in a state of swoon (mūrcchana — transformed by combination with purified sulfur). Mercury is compared to Brahmā when in a state of purification, to Viṣṇu when in a state of swoon, to Rudra when dead, and to Maheśvara when solidified.',
+        technicalNote:
+          'Summarizes the four core physicochemical states of mercury in Indian iatrochemistry: purified (śuddha), compounded sulfide/swoon (mūrcchita), calcined/killed (mṛta / bhasma), and fixed/solidified (baddha).',
+      },
+      {
+        folioRef: 'Rasa Jala Nidhi Vol. 1 · Ch. 21 · §1',
+        sectionTitle: 'Operation 16 · Bhasmīkaraṇa (Incineration to Rasabhasma Ash)',
+        devanagari: '',
+        iast: 'bhasmīkaraṇa · rasabhasma · puṭapāka',
+        translation:
+          'Incineration (bhasmīkaraṇa) converts fixed mercury into non-volatile white, yellow, red, or black ash (rasabhasma) through controlled herbal trituration, sealed crucible heating (puṭa), and sequential mineral compounding, accompanied by strict therapeutic dosage and dietary regimens.',
+        technicalNote:
+          'Largest experimental section of Vol. 1 (29 sub-protocols in Chapter 21), preserving dozens of classical Rasabhasma recipes compiled from Rasārṇava, Rasahṛdaya, and Rasendracintāmaṇi.',
+      },
+      {
+        folioRef: 'Rasa Jala Nidhi Vol. 1 · Ch. 24 · §1–42',
+        sectionTitle: 'Alchemical Apparatus (Yantra) — Sublimation Retorts, Sand Baths & Shaft Furnaces (Ch. VI, Part 1)',
+        devanagari: '',
+        iast: 'dolā-yantra · vidyādhara-yantra · adhaḥpātana · tiryakpātana · vālukā-yantra · koṣṭhikā',
+        translation:
+          'A Yantra is so named because it is employed by chemists in controlling mercury by boiling, sublimation, distillation, and extraction — encompassing suspension boilers (Dolā, Svedanī), upward, downward, and inclined retorts (Vidyādhara, Adhaḥ-pātana, Tiryak-pātana), sand and salt baths (Vālukā, Lavaṇa), bellows-driven shaft furnaces (Aṅgāra-koṣṭhikā, Pātāla-koṣṭhikā), and coiled-tube condensers (Nāḍikā, Bāruṇī).',
+        technicalNote:
+          'Provides exact anguli/cubit geometries, luting pastes (“water mud” and “fire mud”), and operating durations for over thirty-five classical Indian laboratory instruments.',
+      },
+      {
+        folioRef: 'Rasa Jala Nidhi Vol. 1 · Ch. 25–26 · §1',
+        sectionTitle: 'Refractory Crucibles (Mūṣā) & Graded Calcination Pits (Puṭa) (Ch. VI, Parts 2–3)',
+        devanagari: '',
+        iast: 'vajra-mūṣā · vajradrāvaṇikā · vṛntāka-mūṣā · mahāpuṭa · gajapuṭa · kapotapuṭa',
+        translation:
+          'Refractory crucibles compounded from fire-clay, termite-mound earth, charred rice husks, hemp fibers, quartz powder, and iron oxide withstand intense furnace heat for 3 to 12 hours, while graded Puṭa burning pits standardize thermal dosage from Mahāpuṭa (1,500 cow-dung cakes) and Gajapuṭa down to Kapotapuṭa (8 cakes) to achieve floatable, irreversible metallic bhasma.',
+        technicalNote:
+          'Documents the ceramic composite engineering and standardized thermal-energy metrology underpinning Indian metallurgical calcination.',
+      },
+      {
+        folioRef: 'Rasa Jala Nidhi Vol. 1 · Ch. 28 · §1–2',
+        sectionTitle: 'Rasaśāstra Metrology — Scales of Weight from Aṇu to Khārī (Ch. VII, Part 2)',
+        devanagari: '',
+        iast: 'aṇu · truṭi · guñjā · raktikā · māṣa · karṣa · tolā · pala · prastha · khārī',
+        translation:
+          'Six aṇus (molecules) make one truṭi; six truṭis one likṣā; six yavas one guñjā or raktikā; two ballas one māṣa; two kolas one tolā or karṣa; four tolās one pala; sixty-four tolās one prastha; one hundred palas one tulā; and four droṇīs one khārī.',
+        technicalNote:
+          'Canonical weight conversion table governing pharmaceutical compounding and metallurgical charge ratios across all five volumes of Rasa Jala Nidhi.',
+      },
+    ],
+    fullTextBook: {
+      url: '/assets/aistudio/rasajalanidhi_vol1_corpus.txt',
+      editionTitle: 'Rasa Jala Nidhi, Vol. 1 Complete (Introduction & Chapters I–VIII) — Laboratory Setup, Mercury, 18 Operations, Apparatus, Crucibles, Puṭas, Nomenclature & Metrology',
+      publicationInfo:
+        'Kavirāja Bhudeb Mookerjee, M.A. (Calcutta, 1926 / repr. 1938, ISBN 9788170305828) · Complete Structured Edition of Vol. 1 (Intro & Ch. I–VIII) with All 36 Preserved Laboratory Footnote Blocks',
+      languageLabel: 'English Translation & Laboratory Commentary + Footnotes (29 Chapters · Complete Vol. 1)',
+      sizeLabel: '266 KB · 29 Chapters · 221 Passages · 36 Footnote Blocks',
+      lineCount: 1467,
+      isDevanagariPrimary: false,
+      sections: [
+        { label: 'Ch. 1 · Introduction — Invocation, Bharadvāja Lineage & Threefold Medicine', marker: '=== CHAPTER 1 ===', lineHint: 4 },
+        { label: 'Ch. 2 · Chapter I — Requisites: Preceptor, Disciple, Rasaśālā Layout, Rasaliṅgam & Equipments', marker: '=== CHAPTER 2 ===', lineHint: 23 },
+        { label: 'Ch. 3 · Chapter II — Initiation of Disciple, Preliminary Ceremonies, Kālinī, Mantras & Hexagonal Lotus', marker: '=== CHAPTER 3 ===', lineHint: 68 },
+        { label: 'Ch. 4 · Chapter III — Pārada (Mercury): Synonyms, Properties, Five Varieties & Etymology', marker: '=== CHAPTER 4 ===', lineHint: 100 },
+        { label: 'Ch. 5 · Chapter IV–V — Appearance of Blemished/Purified Mercury & Overview of 18 Operations', marker: '=== CHAPTER 5 ===', lineHint: 134 },
+        { label: 'Ch. 6–13 · Operations 1–8 (Aṣṭasaṁskāra) — Śodhana, Svedana, Mardana, Utthāpana, Pātana, Rodhana, Niyamana & Dīpana', marker: '=== CHAPTER 6 ===', lineHint: 161 },
+        { label: 'Ch. 14–16 · Operations 9–11 — Anuvāsana (Rehabilitation), Grāsana (Swallowing Metals) & Mūrcchana (Swooning)', marker: '=== CHAPTER 14 ===', lineHint: 370 },
+        { label: 'Ch. 17–20 · Operations 12–15 — Sañcāraṇa, Garbhadruti (Internal Liquefaction), Jāraṇa (Exhaustion) & Māraṇa (Killing)', marker: '=== CHAPTER 17 ===', lineHint: 598 },
+        { label: 'Ch. 21 · Operation 16 — Bhasmīkaraṇa (Incineration of Mercury to Rasabhasma · 29 Protocols)', marker: '=== CHAPTER 21 ===', lineHint: 739 },
+        { label: 'Ch. 22–23 · Operations 17–18 — Rañjana (Dyeing) & Vedhana (Transmutation of Base Metals into Gold)', marker: '=== CHAPTER 22 ===', lineHint: 931 },
+        { label: 'Ch. 24 · Chapter VI, Part 1 — Alchemical Apparatus (35+ Yantras: Dolā, Vidyādhara, Vālukā, Koṣṭhikā, Khalva & Bāruṇī)', marker: '=== CHAPTER 24 ===', lineHint: 1032 },
+        { label: 'Ch. 25 · Chapter VI, Part 2 — Refractory Crucibles (15 Mūṣās: Vajra, Vajradrāvaṇikā, Vṛntāka, Gostanī & Gola Mūṣā)', marker: '=== CHAPTER 25 ===', lineHint: 1192 },
+        { label: 'Ch. 26 · Chapter VI, Part 3 — Burning Pits & Calcination Regimes (Mahāpuṭa, Gajapuṭa, Kapotapuṭa through Lāvaka-Puṭa)', marker: '=== CHAPTER 26 ===', lineHint: 1252 },
+        { label: 'Ch. 27 · Chapter VII, Part 1 — Technical Nomenclature (Paribhāṣā: Salts, Kṣāras, Amla-Varga, Viṣa, Kajjalī & Piṣṭi)', marker: '=== CHAPTER 27 ===', lineHint: 1288 },
+        { label: 'Ch. 28 · Chapter VII, Part 2 — Measures of Weight (Māna: Aṇu, Raktikā, Māṣa, Karṣa/Tolā, Pala, Prastha & Khārī)', marker: '=== CHAPTER 28 ===', lineHint: 1347 },
+        { label: 'Ch. 29 · Chapter VIII — Conclusion of Vol. 1: 22 Additional Gold/Silver Alloying & Copper-Bleaching Protocols', marker: '=== CHAPTER 29 ===', lineHint: 1387 },
+      ],
+    },
+    datestamp: '2026-12-05',
   },
 ];

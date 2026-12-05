@@ -21,6 +21,8 @@ export interface CriticalPassage {
   translation: string;
   technicalNote: string;
   manuscriptVariants?: string;
+  hindiTranslation?: string;
+  hindiSummary?: string;
 }
 
 export interface CriticalChapter {
@@ -2451,15 +2453,36 @@ function parseBrahmacatuspadi(
   };
 }
 
-// ─── CARAKA SAṀHITĀ PARSER (SŪTRASTHĀNA CH. 1–6 ENGLISH + CIKITSĀSTHĀNA CH. 1–5 SANSKRIT) ──
+// ─── CARAKA SAṀHITĀ PARSER (COMPLETE 8-STHĀNA, 120-CHAPTER BILINGUAL CRITICAL EDITION) ──
+
+type CarakaSthanaKey =
+  | 'sutrasthana'
+  | 'nidanasthana'
+  | 'vimanasthana'
+  | 'sarirasthana'
+  | 'indriyasthana'
+  | 'cikitsasthana'
+  | 'kalpasthana'
+  | 'siddhisthana';
 
 interface CarakaChapterMeta {
   num: number;
-  sthana: 'sutrasthana' | 'cikitsasthana';
+  sthana: CarakaSthanaKey;
   titleSanskrit: string;
   titleIast: string;
   titleEnglish: string;
 }
+
+const CARAKA_STHANA_LABELS: Record<CarakaSthanaKey, { iast: string; prefix: string }> = {
+  sutrasthana: { iast: 'Sūtrasthāna', prefix: 'su' },
+  nidanasthana: { iast: 'Nidānasthāna', prefix: 'ni' },
+  vimanasthana: { iast: 'Vimānasthāna', prefix: 'vi' },
+  sarirasthana: { iast: 'Śārīrasthāna', prefix: 'sa' },
+  indriyasthana: { iast: 'Indriyasthāna', prefix: 'in' },
+  cikitsasthana: { iast: 'Cikitsāsthāna', prefix: 'ci' },
+  kalpasthana: { iast: 'Kalpasthāna', prefix: 'ka' },
+  siddhisthana: { iast: 'Siddhisthāna', prefix: 'si' },
+};
 
 const CARAKA_SUTRASTHANA_CHAPTERS: Record<number, CarakaChapterMeta> = {
   1: {
@@ -2504,6 +2527,174 @@ const CARAKA_SUTRASTHANA_CHAPTERS: Record<number, CarakaChapterMeta> = {
     titleIast: 'Sūtrasthāna · Adhyāya 6: Tasyāśitīyādhyāya',
     titleEnglish: 'The Seasonal Dietary and Regimen of Man (tasyāśita)',
   },
+  7: {
+    num: 7,
+    sthana: 'sutrasthana',
+    titleSanskrit: 'न वेगान्धारणीयाध्यायः',
+    titleIast: 'Sūtrasthāna · Adhyāya 7: Na Vegāndhāraṇīyādhyāya',
+    titleEnglish: 'Natural Urges Should Not Be Suppressed (na-vegāndhāraṇīya)',
+  },
+  8: {
+    num: 8,
+    sthana: 'sutrasthana',
+    titleSanskrit: 'इन्द्रियोपक्रमणीयाध्यायः',
+    titleIast: 'Sūtrasthāna · Adhyāya 8: Indriyopakramaṇīyādhyāya',
+    titleEnglish: 'The Discipline of the Senses (indriya-upakrama)',
+  },
+  9: {
+    num: 9,
+    sthana: 'sutrasthana',
+    titleSanskrit: 'खुड्डाकचतुष्पादाध्यायः',
+    titleIast: 'Sūtrasthāna · Adhyāya 9: Khuḍḍākacatuṣpādādhyāya',
+    titleEnglish: 'The Minor Four Basic Factors of Therapeusis (khuḍḍāka-catuṣpāda)',
+  },
+  10: {
+    num: 10,
+    sthana: 'sutrasthana',
+    titleSanskrit: 'महाचतुष्पादाध्यायः',
+    titleIast: 'Sūtrasthāna · Adhyāya 10: Mahācatuṣpādādhyāya',
+    titleEnglish: 'The Major Fourfold Basic Factors in Therapeusis (mahā-catuṣpāda)',
+  },
+  11: {
+    num: 11,
+    sthana: 'sutrasthana',
+    titleSanskrit: 'तिस्रैषणीयाध्यायः',
+    titleIast: 'Sūtrasthāna · Adhyāya 11: Tisraiṣaṇīyādhyāya',
+    titleEnglish: 'The Three Pursuits of Man (tisraiṣaṇīya)',
+  },
+  12: {
+    num: 12,
+    sthana: 'sutrasthana',
+    titleSanskrit: 'वातकलाकलीयाध्यायः',
+    titleIast: 'Sūtrasthāna · Adhyāya 12: Vātakalākalīyādhyāya',
+    titleEnglish: 'The Salutary and Unsalutary Influences of Vāta (vāta-kalākalīya)',
+  },
+  13: {
+    num: 13,
+    sthana: 'sutrasthana',
+    titleSanskrit: 'स्नेहाध्यायः',
+    titleIast: 'Sūtrasthāna · Adhyāya 13: Snehādhyāya',
+    titleEnglish: 'Oleation Therapy (sneha)',
+  },
+  14: {
+    num: 14,
+    sthana: 'sutrasthana',
+    titleSanskrit: 'स्वेदाध्यायः',
+    titleIast: 'Sūtrasthāna · Adhyāya 14: Svedādhyāya',
+    titleEnglish: 'Sudation Therapy (sveda)',
+  },
+  15: {
+    num: 15,
+    sthana: 'sutrasthana',
+    titleSanskrit: 'उपकल्पनीयाध्यायः',
+    titleIast: 'Sūtrasthāna · Adhyāya 15: Upakalpanīyādhyāya',
+    titleEnglish: 'The Armamentarium of the Physician (upakalpa)',
+  },
+  16: {
+    num: 16,
+    sthana: 'sutrasthana',
+    titleSanskrit: 'चिकित्साप्राभृतीयाध्यायः',
+    titleIast: 'Sūtrasthāna · Adhyāya 16: Cikitsāprābhṛtīyādhyāya',
+    titleEnglish: 'The Fully Equipped Physician (cikitsā-prābhṛta)',
+  },
+  17: {
+    num: 17,
+    sthana: 'sutrasthana',
+    titleSanskrit: 'कियन्तःशिरसीयाध्यायः',
+    titleIast: 'Sūtrasthāna · Adhyāya 17: Kiyantaḥśirasīyādhyāya',
+    titleEnglish: 'Diseases of the Head and of the Heart (kiyantaḥśirasīya)',
+  },
+  18: {
+    num: 18,
+    sthana: 'sutrasthana',
+    titleSanskrit: 'त्रिशोथीयाध्यायः',
+    titleIast: 'Sūtrasthāna · Adhyāya 18: Triśothīyādhyāya',
+    titleEnglish: 'The Three Kinds of Edema (triśothīya)',
+  },
+  19: {
+    num: 19,
+    sthana: 'sutrasthana',
+    titleSanskrit: 'अष्टोदरीयाध्यायः',
+    titleIast: 'Sūtrasthāna · Adhyāya 19: Aṣṭodarīyādhyāya',
+    titleEnglish: 'The Eight Abdominal Affections (aṣṭodarīya)',
+  },
+  20: {
+    num: 20,
+    sthana: 'sutrasthana',
+    titleSanskrit: 'महारोगाध्यायः',
+    titleIast: 'Sūtrasthāna · Adhyāya 20: Mahārogādhyāya',
+    titleEnglish: 'The Major List of Diseases (mahāroga)',
+  },
+  21: {
+    num: 21,
+    sthana: 'sutrasthana',
+    titleSanskrit: 'अष्टौनिन्दितीयाध्यायः',
+    titleIast: 'Sūtrasthāna · Adhyāya 21: Aṣṭauninditīyādhyāya',
+    titleEnglish: 'The Eight Censured Persons (aṣṭau-nindita)',
+  },
+  22: {
+    num: 22,
+    sthana: 'sutrasthana',
+    titleSanskrit: 'लङ्घनबृंहणीयाध्यायः',
+    titleIast: 'Sūtrasthāna · Adhyāya 22: Laṅghanabṛṁhaṇīyādhyāya',
+    titleEnglish: 'Lightening and Roborant Therapies (laṅghana-bṛṁhaṇa)',
+  },
+  23: {
+    num: 23,
+    sthana: 'sutrasthana',
+    titleSanskrit: 'संतर्पणीयाध्यायः',
+    titleIast: 'Sūtrasthāna · Adhyāya 23: Saṁtarpaṇīyādhyāya',
+    titleEnglish: 'Impletion Therapy (saṁtarpaṇa)',
+  },
+  24: {
+    num: 24,
+    sthana: 'sutrasthana',
+    titleSanskrit: 'विधिशोणितीयाध्यायः',
+    titleIast: 'Sūtrasthāna · Adhyāya 24: Vidhiśoṇitīyādhyāya',
+    titleEnglish: 'The Blood Derived Through Systematic Regimen (vidhi-śoṇita)',
+  },
+  25: {
+    num: 25,
+    sthana: 'sutrasthana',
+    titleSanskrit: 'यज्जःपुरुषीयाध्यायः',
+    titleIast: 'Sūtrasthāna · Adhyāya 25: Yajjaḥpuruṣīyādhyāya',
+    titleEnglish: 'The Origin of Man and Disease (yajjaḥ-puruṣīya)',
+  },
+  26: {
+    num: 26,
+    sthana: 'sutrasthana',
+    titleSanskrit: 'आत्रेयभद्रकाप्यीयाध्यायः',
+    titleIast: 'Sūtrasthāna · Adhyāya 26: Ātreyabhadrakāpyīyādhyāya',
+    titleEnglish: 'Discussion Among Sages Regarding Tastes (rasa)',
+  },
+  27: {
+    num: 27,
+    sthana: 'sutrasthana',
+    titleSanskrit: 'अन्नपानविध्यध्यायः',
+    titleIast: 'Sūtrasthāna · Adhyāya 27: Annapānavidhyadhyāya',
+    titleEnglish: 'Diet and Dietetics Across Twelve Food Groups (annapāna-vidhi)',
+  },
+  28: {
+    num: 28,
+    sthana: 'sutrasthana',
+    titleSanskrit: 'विविधाशितपीतीयाध्यायः',
+    titleIast: 'Sūtrasthāna · Adhyāya 28: Vividhāśitapītīyādhyāya',
+    titleEnglish: 'The Various Kinds of Food and Drink (vividhāśita-pīta)',
+  },
+  29: {
+    num: 29,
+    sthana: 'sutrasthana',
+    titleSanskrit: 'दशप्राणायतनीयाध्यायः',
+    titleIast: 'Sūtrasthāna · Adhyāya 29: Daśaprāṇāyatanīyādhyāya',
+    titleEnglish: 'The Ten Resorts of Life (daśa-prāṇāyatana)',
+  },
+  30: {
+    num: 30,
+    sthana: 'sutrasthana',
+    titleSanskrit: 'अर्थेदशमहामूलीयाध्यायः',
+    titleIast: 'Sūtrasthāna · Adhyāya 30: Arthedaśamahāmūlīyādhyāya',
+    titleEnglish: 'The Ten Great-Rooted Arteries & Definition of Āyurveda',
+  },
 };
 
 const CARAKA_CIKITSASTHANA_CHAPTERS: Record<number, CarakaChapterMeta> = {
@@ -2512,51 +2703,300 @@ const CARAKA_CIKITSASTHANA_CHAPTERS: Record<number, CarakaChapterMeta> = {
     sthana: 'cikitsasthana',
     titleSanskrit: 'रसायनाध्यायः',
     titleIast: 'Cikitsāsthāna · Adhyāya 1: Rasāyanādhyāya',
-    titleEnglish: 'Rejuvenation Therapy (Pādas 1–4 · Sanskrit)',
+    titleEnglish: 'Rejuvenation Therapy (Pādas 1–4)',
   },
   2: {
     num: 2,
     sthana: 'cikitsasthana',
     titleSanskrit: 'वाजीकरणाध्यायः',
     titleIast: 'Cikitsāsthāna · Adhyāya 2: Vājīkaraṇādhyāya',
-    titleEnglish: 'Virilification Therapy (Pādas 1–4 · Sanskrit)',
+    titleEnglish: 'Virilification Therapy (Pādas 1–4)',
   },
   3: {
     num: 3,
     sthana: 'cikitsasthana',
     titleSanskrit: 'ज्वरचिकित्सितम्',
     titleIast: 'Cikitsāsthāna · Adhyāya 3: Jvaracikitsita',
-    titleEnglish: 'Therapeutics of Fever (Sanskrit)',
+    titleEnglish: 'Therapeutics of Fever',
   },
   4: {
     num: 4,
     sthana: 'cikitsasthana',
     titleSanskrit: 'रक्तपित्तचिकित्सितम्',
     titleIast: 'Cikitsāsthāna · Adhyāya 4: Raktapittacikitsita',
-    titleEnglish: 'Therapeutics of Hemorrhagic Disorders (Sanskrit)',
+    titleEnglish: 'Therapeutics of Hemorrhagic Disorders',
   },
   5: {
     num: 5,
     sthana: 'cikitsasthana',
     titleSanskrit: 'गुल्मचिकित्सितम्',
     titleIast: 'Cikitsāsthāna · Adhyāya 5: Gulmacikitsita',
-    titleEnglish: 'Therapeutics of Abdominal Masses (Sanskrit)',
+    titleEnglish: 'Therapeutics of Abdominal Masses',
+  },
+  6: {
+    num: 6,
+    sthana: 'cikitsasthana',
+    titleSanskrit: 'प्रमेहचिकित्सितम्',
+    titleIast: 'Cikitsāsthāna · Adhyāya 6: Pramehacikitsita',
+    titleEnglish: 'Therapeutics of Urinary & Metabolic Disorders',
+  },
+  7: {
+    num: 7,
+    sthana: 'cikitsasthana',
+    titleSanskrit: 'कुष्ठचिकित्सितम्',
+    titleIast: 'Cikitsāsthāna · Adhyāya 7: Kuṣṭhacikitsita',
+    titleEnglish: 'Therapeutics of Dermatological Disorders',
+  },
+  8: {
+    num: 8,
+    sthana: 'cikitsasthana',
+    titleSanskrit: 'राजयक्ष्मचिकित्सितम्',
+    titleIast: 'Cikitsāsthāna · Adhyāya 8: Rājayakṣmacikitsita',
+    titleEnglish: 'Therapeutics of Consumption & Wasting',
+  },
+  9: {
+    num: 9,
+    sthana: 'cikitsasthana',
+    titleSanskrit: 'उन्मादचिकित्सितम्',
+    titleIast: 'Cikitsāsthāna · Adhyāya 9: Unmādacikitsita',
+    titleEnglish: 'Therapeutics of Insanity & Psychiatric Disorders',
+  },
+  10: {
+    num: 10,
+    sthana: 'cikitsasthana',
+    titleSanskrit: 'अपस्मारचिकित्सितम्',
+    titleIast: 'Cikitsāsthāna · Adhyāya 10: Apasmāracikitsita',
+    titleEnglish: 'Therapeutics of Epilepsy',
+  },
+  11: {
+    num: 11,
+    sthana: 'cikitsasthana',
+    titleSanskrit: 'क्षतक्षीणचिकित्सितम्',
+    titleIast: 'Cikitsāsthāna · Adhyāya 11: Kṣatakṣīṇacikitsita',
+    titleEnglish: 'Therapeutics of Chest Injury & Emaciation',
+  },
+  12: {
+    num: 12,
+    sthana: 'cikitsasthana',
+    titleSanskrit: 'श्वयथुचिकित्सितम्',
+    titleIast: 'Cikitsāsthāna · Adhyāya 12: Śvayathucikitsita',
+    titleEnglish: 'Therapeutics of Edema & Systemic Swelling',
+  },
+  13: {
+    num: 13,
+    sthana: 'cikitsasthana',
+    titleSanskrit: 'उदरचिकित्सितम्',
+    titleIast: 'Cikitsāsthāna · Adhyāya 13: Udaracikitsita',
+    titleEnglish: 'Therapeutics of Abdominal Enlargement & Ascites',
+  },
+  14: {
+    num: 14,
+    sthana: 'cikitsasthana',
+    titleSanskrit: 'अर्शश्चिकित्सितम्',
+    titleIast: 'Cikitsāsthāna · Adhyāya 14: Arśaścikitsita',
+    titleEnglish: 'Therapeutics of Hemorrhoids',
+  },
+  15: {
+    num: 15,
+    sthana: 'cikitsasthana',
+    titleSanskrit: 'ग्रहणीदोषचिकित्सितम्',
+    titleIast: 'Cikitsāsthāna · Adhyāya 15: Grahaṇīdoṣacikitsita',
+    titleEnglish: 'Therapeutics of Assimilation & Digestive Disorders',
+  },
+  16: {
+    num: 16,
+    sthana: 'cikitsasthana',
+    titleSanskrit: 'पाण्डुरोगचिकित्सितम्',
+    titleIast: 'Cikitsāsthāna · Adhyāya 16: Pāṇḍurogacikitsita',
+    titleEnglish: 'Therapeutics of Anemia & Jaundice',
+  },
+  17: {
+    num: 17,
+    sthana: 'cikitsasthana',
+    titleSanskrit: 'हिक्काश्वासचिकित्सितम्',
+    titleIast: 'Cikitsāsthāna · Adhyāya 17: Hikkāśvāsacikitsita',
+    titleEnglish: 'Therapeutics of Hiccup & Dyspnea',
+  },
+  18: {
+    num: 18,
+    sthana: 'cikitsasthana',
+    titleSanskrit: 'कासचिकित्सितम्',
+    titleIast: 'Cikitsāsthāna · Adhyāya 18: Kāsacikitsita',
+    titleEnglish: 'Therapeutics of Cough',
+  },
+  19: {
+    num: 19,
+    sthana: 'cikitsasthana',
+    titleSanskrit: 'अतीसारचिकित्सितम्',
+    titleIast: 'Cikitsāsthāna · Adhyāya 19: Atīsāracikitsita',
+    titleEnglish: 'Therapeutics of Diarrhea',
+  },
+  20: {
+    num: 20,
+    sthana: 'cikitsasthana',
+    titleSanskrit: 'छर्दिचिकित्सितम्',
+    titleIast: 'Cikitsāsthāna · Adhyāya 20: Chardicikitsita',
+    titleEnglish: 'Therapeutics of Vomiting',
+  },
+  21: {
+    num: 21,
+    sthana: 'cikitsasthana',
+    titleSanskrit: 'विसर्पचिकित्सितम्',
+    titleIast: 'Cikitsāsthāna · Adhyāya 21: Visarpacikitsita',
+    titleEnglish: 'Therapeutics of Erysipelas & Spreading Inflammations',
+  },
+  22: {
+    num: 22,
+    sthana: 'cikitsasthana',
+    titleSanskrit: 'तृष्णाचिकित्सितम्',
+    titleIast: 'Cikitsāsthāna · Adhyāya 22: Tṛṣṇācikitsita',
+    titleEnglish: 'Therapeutics of Morbid Thirst',
+  },
+  23: {
+    num: 23,
+    sthana: 'cikitsasthana',
+    titleSanskrit: 'विषचिकित्सितम्',
+    titleIast: 'Cikitsāsthāna · Adhyāya 23: Viṣacikitsita',
+    titleEnglish: 'Therapeutics of Poisons & Clinical Toxicology',
+  },
+  24: {
+    num: 24,
+    sthana: 'cikitsasthana',
+    titleSanskrit: 'मदात्ययचिकित्सितम्',
+    titleIast: 'Cikitsāsthāna · Adhyāya 24: Madātyayacikitsita',
+    titleEnglish: 'Therapeutics of Alcoholism & Intoxication',
+  },
+  25: {
+    num: 25,
+    sthana: 'cikitsasthana',
+    titleSanskrit: 'द्विव्रणीयचिकित्सितम्',
+    titleIast: 'Cikitsāsthāna · Adhyāya 25: Dvivraṇīyacikitsita',
+    titleEnglish: 'Therapeutics of Endogenous & Traumatic Wounds',
+  },
+  26: {
+    num: 26,
+    sthana: 'cikitsasthana',
+    titleSanskrit: 'त्रिमर्मीयचिकित्सितम्',
+    titleIast: 'Cikitsāsthāna · Adhyāya 26: Trimarmīyacikitsita',
+    titleEnglish: 'Therapeutics of the Three Vital Organs',
+  },
+  27: {
+    num: 27,
+    sthana: 'cikitsasthana',
+    titleSanskrit: 'ऊरुस्तम्भचिकित्सितम्',
+    titleIast: 'Cikitsāsthāna · Adhyāya 27: Ūrustambhacikitsita',
+    titleEnglish: 'Therapeutics of Stiffness of the Thighs',
+  },
+  28: {
+    num: 28,
+    sthana: 'cikitsasthana',
+    titleSanskrit: 'वातव्याधिचिकित्सितम्',
+    titleIast: 'Cikitsāsthāna · Adhyāya 28: Vātavyādhicikitsita',
+    titleEnglish: 'Therapeutics of Neurological & Vāta Disorders',
+  },
+  29: {
+    num: 29,
+    sthana: 'cikitsasthana',
+    titleSanskrit: 'वातशोणितचिकित्सितम्',
+    titleIast: 'Cikitsāsthāna · Adhyāya 29: Vātaśoṇitacikitsita',
+    titleEnglish: 'Therapeutics of Gout & Rheumatic Disorders',
+  },
+  30: {
+    num: 30,
+    sthana: 'cikitsasthana',
+    titleSanskrit: 'योनिव्यापच्चिकित्सितम्',
+    titleIast: 'Cikitsāsthāna · Adhyāya 30: Yonivyāpaccikitsita',
+    titleEnglish: 'Therapeutics of Gynecological, Seminal & Lactation Disorders',
   },
 };
 
-const CARAKA_CIKITSASTHANA_PADAS: Record<number, Record<number, string>> = {
-  1: {
-    1: 'Pāda 1 · Abhayāmalakīya Rasāyanapāda (Myrobalan & Emblica Rejuvenation)',
-    2: 'Pāda 2 · Prāṇakāmīya Rasāyanapāda (Elixirs of Vitality)',
-    3: 'Pāda 3 · Karapracitīya Rasāyanapāda (Hand-Plucked Āmalakī & Medhya Rasāyana)',
-    4: 'Pāda 4 · Āyurvedasamutthānīya Rasāyanapāda (Origin of Āyurveda & Ācāra-Rasāyana)',
-  },
-  2: {
-    1: 'Pāda 1 · Saṁyogaśaramūlīya Vājīkaraṇapāda (Compounded Aphrodisiac Formulations)',
-    2: 'Pāda 2 · Āsiktakṣīrika Vājīkaraṇapāda (Milk-Infused Nutritive Preparations)',
-    3: 'Pāda 3 · Māṣaparṇabhṛtīya Vājīkaraṇapāda (Black-Gram & Milk Nourishment)',
-    4: 'Pāda 4 · Pumāñjātabalādika Vājīkaraṇapāda (Physiology of Vitality & Virility)',
-  },
+const CARAKA_NIDANASTHANA_CHAPTERS: Record<number, CarakaChapterMeta> = {
+  1: { num: 1, sthana: 'nidanasthana', titleSanskrit: 'ज्वरनिदानम्', titleIast: 'Nidānasthāna · Adhyāya 1: Jvaranidāna', titleEnglish: 'Pathology & Diagnosis of Fever' },
+  2: { num: 2, sthana: 'nidanasthana', titleSanskrit: 'रक्तपित्तनिदानम्', titleIast: 'Nidānasthāna · Adhyāya 2: Raktapittanidāna', titleEnglish: 'Pathology of Hemorrhagic Disorders' },
+  3: { num: 3, sthana: 'nidanasthana', titleSanskrit: 'गुल्मनिदानम्', titleIast: 'Nidānasthāna · Adhyāya 3: Gulmanidāna', titleEnglish: 'Pathology of Abdominal Masses (Gulma)' },
+  4: { num: 4, sthana: 'nidanasthana', titleSanskrit: 'प्रमेहनिदानम्', titleIast: 'Nidānasthāna · Adhyāya 4: Pramehanidāna', titleEnglish: 'Pathology of Urinary & Diabetic Disorders' },
+  5: { num: 5, sthana: 'nidanasthana', titleSanskrit: 'कुष्ठनिदानम्', titleIast: 'Nidānasthāna · Adhyāya 5: Kuṣṭhanidāna', titleEnglish: 'Pathology of Seven Major Dermatoses' },
+  6: { num: 6, sthana: 'nidanasthana', titleSanskrit: 'शोषनिदानम्', titleIast: 'Nidānasthāna · Adhyāya 6: Śoṣanidāna', titleEnglish: 'Pathology of Consumption & Wasting' },
+  7: { num: 7, sthana: 'nidanasthana', titleSanskrit: 'उन्मादनिदानम्', titleIast: 'Nidānasthāna · Adhyāya 7: Unmādanidāna', titleEnglish: 'Pathology of Psychiatric Disorders' },
+  8: { num: 8, sthana: 'nidanasthana', titleSanskrit: 'अपस्मारनिदानम्', titleIast: 'Nidānasthāna · Adhyāya 8: Apasmāranidāna', titleEnglish: 'Pathology of Epilepsy & Disease Interconversion' },
+};
+
+const CARAKA_VIMANASTHANA_CHAPTERS: Record<number, CarakaChapterMeta> = {
+  1: { num: 1, sthana: 'vimanasthana', titleSanskrit: 'रसविमानम्', titleIast: 'Vimānasthāna · Adhyāya 1: Rasavimāna', titleEnglish: 'Quantitative Pharmacology of Tastes & Diet' },
+  2: { num: 2, sthana: 'vimanasthana', titleSanskrit: 'त्रिविधकुक्षीयविमानम्', titleIast: 'Vimānasthāna · Adhyāya 2: Trividhakukṣīyavimāna', titleEnglish: 'Threefold Stomach Capacity & Āma Disorders' },
+  3: { num: 3, sthana: 'vimanasthana', titleSanskrit: 'जनपदोद्ध्वंसनीयविमानम्', titleIast: 'Vimānasthāna · Adhyāya 3: Janapadoddhvaṁsanīyavimāna', titleEnglish: 'Epidemiology & Mass Epidemics' },
+  4: { num: 4, sthana: 'vimanasthana', titleSanskrit: 'त्रिविधरोगविशेषविज्ञानीयविमानम्', titleIast: 'Vimānasthāna · Adhyāya 4: Trividharogaviśeṣavijñānīyavimāna', titleEnglish: 'Threefold Clinical Epistemology & Diagnostics' },
+  5: { num: 5, sthana: 'vimanasthana', titleSanskrit: 'स्रोतोविमानम्', titleIast: 'Vimānasthāna · Adhyāya 5: Srotovimāna', titleEnglish: 'Thirteen Bodily Channels (Srotas)' },
+  6: { num: 6, sthana: 'vimanasthana', titleSanskrit: 'रोगानीकविमानम्', titleIast: 'Vimānasthāna · Adhyāya 6: Rogānīkavimāna', titleEnglish: 'Taxonomy of Disease Cohorts & Metabolic Fire' },
+  7: { num: 7, sthana: 'vimanasthana', titleSanskrit: 'व्याधितरूपीयविमानम्', titleIast: 'Vimānasthāna · Adhyāya 7: Vyādhitarūpīyavimāna', titleEnglish: 'Grave vs. Mild Illness & Twenty Parasites (Kṛmi)' },
+  8: { num: 8, sthana: 'vimanasthana', titleSanskrit: 'रोगभिषग्जितीयविमानम्', titleIast: 'Vimānasthāna · Adhyāya 8: Rogabhiṣagjitīyavimāna', titleEnglish: 'Medical Education, Logic of Debate & Tenfold Examination' },
+};
+
+const CARAKA_SARIRASTHANA_CHAPTERS: Record<number, CarakaChapterMeta> = {
+  1: { num: 1, sthana: 'sarirasthana', titleSanskrit: 'कतिधापुरुषीयशारीरम्', titleIast: 'Śārīrasthāna · Adhyāya 1: Katidhāpuruṣīyaśārīra', titleEnglish: 'Embodied Person, Consciousness & Twenty-Four Principles' },
+  2: { num: 2, sthana: 'sarirasthana', titleSanskrit: 'अतुल्यगोत्रीयशारीरम्', titleIast: 'Śārīrasthāna · Adhyāya 2: Atulyagotrīyaśārīra', titleEnglish: 'Conception, Genetics & Embryogenesis' },
+  3: { num: 3, sthana: 'sarirasthana', titleSanskrit: 'खुड्डिकागर्भावक्रान्तिशारीरम्', titleIast: 'Śārīrasthāna · Adhyāya 3: Khuḍḍikāgarbhāvakrāntiśārīra', titleEnglish: 'Minor Discourse on Six Procreative Factors' },
+  4: { num: 4, sthana: 'sarirasthana', titleSanskrit: 'महतीगर्भावक्रान्तिशारीरम्', titleIast: 'Śārīrasthāna · Adhyāya 4: Mahatīgarbhāvakrāntiśārīra', titleEnglish: 'Major Discourse on Month-by-Month Embryology' },
+  5: { num: 5, sthana: 'sarirasthana', titleSanskrit: 'पुरुषविचयशारीरम्', titleIast: 'Śārīrasthāna · Adhyāya 5: Puruṣavicayaśārīra', titleEnglish: 'Microcosm–Macrocosm Correspondence' },
+  6: { num: 6, sthana: 'sarirasthana', titleSanskrit: 'शरीरविचयशारीरम्', titleIast: 'Śārīrasthāna · Adhyāya 6: Śarīravicayaśārīra', titleEnglish: 'Physiological Tissue Homeostasis & Organogenesis' },
+  7: { num: 7, sthana: 'sarirasthana', titleSanskrit: 'शरीरसङ्ख्याशारीरम्', titleIast: 'Śārīrasthāna · Adhyāya 7: Śarīrasaṅkhyāśārīra', titleEnglish: 'Quantitative Gross Anatomy (360 Bones & Organs)' },
+  8: { num: 8, sthana: 'sarirasthana', titleSanskrit: 'जातिसूत्रीयशारीरम्', titleIast: 'Śārīrasthāna · Adhyāya 8: Jātisūtrīyaśārīra', titleEnglish: 'Obstetrics, Antenatal Care & Pediatrics' },
+};
+
+const CARAKA_INDRIYASTHANA_CHAPTERS: Record<number, CarakaChapterMeta> = {
+  1: { num: 1, sthana: 'indriyasthana', titleSanskrit: 'वर्णस्वरीयमिन्द्रियम्', titleIast: 'Indriyasthāna · Adhyāya 1: Varṇasvarīyendriya', titleEnglish: 'Prognostics from Complexion & Voice' },
+  2: { num: 2, sthana: 'indriyasthana', titleSanskrit: 'पुष्पितकमिन्द्रियम्', titleIast: 'Indriyasthāna · Adhyāya 2: Puṣpitakendriya', titleEnglish: 'Prognostics from Bodily Odors' },
+  3: { num: 3, sthana: 'indriyasthana', titleSanskrit: 'परिमर्शनीयमिन्द्रियम्', titleIast: 'Indriyasthāna · Adhyāya 3: Parimarśanīyendriya', titleEnglish: 'Prognostics via Tactile Examination' },
+  4: { num: 4, sthana: 'indriyasthana', titleSanskrit: 'इन्द्रियानीकमिन्द्रियम्', titleIast: 'Indriyasthāna · Adhyāya 4: Indriyānīkendriya', titleEnglish: 'Prognostics from Sensory Distortions' },
+  5: { num: 5, sthana: 'indriyasthana', titleSanskrit: 'पूर्वरूपीयमिन्द्रियम्', titleIast: 'Indriyasthāna · Adhyāya 5: Pūrvarūpīyendriya', titleEnglish: 'Fatal Prodromal Signs & Dream Semiotics' },
+  6: { num: 6, sthana: 'indriyasthana', titleSanskrit: 'कतमानिशरीरीयमिन्द्रियम्', titleIast: 'Indriyasthāna · Adhyāya 6: Katamāniśarīrīyendriya', titleEnglish: 'Terminal Bodily Habitus & Wasting' },
+  7: { num: 7, sthana: 'indriyasthana', titleSanskrit: 'पन्नरूपीयमिन्द्रियम्', titleIast: 'Indriyasthāna · Adhyāya 7: Pannarūpīyendriya', titleEnglish: 'Prognostics from Shadows & Luster' },
+  8: { num: 8, sthana: 'indriyasthana', titleSanskrit: 'अवाक्शिरसीयमिन्द्रियम्', titleIast: 'Indriyasthāna · Adhyāya 8: Avākśirasīyendriya', titleEnglish: 'Inverted Reflections & Ocular Signs' },
+  9: { num: 9, sthana: 'indriyasthana', titleSanskrit: 'यस्यश्यावनिमित्तीयमिन्द्रियम्', titleIast: 'Indriyasthāna · Adhyāya 9: Yasyaśyāvanimittīyendriya', titleEnglish: 'Livid Discoloration & Circulatory Collapse' },
+  10: { num: 10, sthana: 'indriyasthana', titleSanskrit: 'सद्योमरणीयमिन्द्रियम्', titleIast: 'Indriyasthāna · Adhyāya 10: Sadyomaraṇīyendriya', titleEnglish: 'Signs of Imminent Death' },
+  11: { num: 11, sthana: 'indriyasthana', titleSanskrit: 'अणुज्योतीयमिन्द्रियम्', titleIast: 'Indriyasthāna · Adhyāya 11: Aṇujyotīyendriya', titleEnglish: 'Waning of Vital Heat & Luster' },
+  12: { num: 12, sthana: 'indriyasthana', titleSanskrit: 'गोमयचूर्णीयमिन्द्रियम्', titleIast: 'Indriyasthāna · Adhyāya 12: Gomayacūrṇīyendriya', titleEnglish: 'Terminal Signs, Messenger Omens & Recovery' },
+};
+
+const CARAKA_KALPASTHANA_CHAPTERS: Record<number, CarakaChapterMeta> = {
+  1: { num: 1, sthana: 'kalpasthana', titleSanskrit: 'मदनकल्पः', titleIast: 'Kalpasthāna · Adhyāya 1: Madanakalpa', titleEnglish: 'Pharmaceutics of the Emetic Nut & Ecological Drug Collection' },
+  2: { num: 2, sthana: 'kalpasthana', titleSanskrit: 'जीमूतककल्पः', titleIast: 'Kalpasthāna · Adhyāya 2: Jīmūtakakalpa', titleEnglish: 'Pharmaceutics of Bristly Luffa (Jīmūtaka)' },
+  3: { num: 3, sthana: 'kalpasthana', titleSanskrit: 'इक्ष्वाकुकल्पः', titleIast: 'Kalpasthāna · Adhyāya 3: Ikṣvākukalpa', titleEnglish: 'Pharmaceutics of the Bitter Bottle Gourd (Ikṣvāku)' },
+  4: { num: 4, sthana: 'kalpasthana', titleSanskrit: 'धामार्गवकल्पः', titleIast: 'Kalpasthāna · Adhyāya 4: Dhāmārgavakalpa', titleEnglish: 'Pharmaceutics of the Sponge Gourd (Dhāmārgava)' },
+  5: { num: 5, sthana: 'kalpasthana', titleSanskrit: 'वत्सककल्पः', titleIast: 'Kalpasthāna · Adhyāya 5: Vatsakakalpa', titleEnglish: 'Pharmaceutics of Kurchi (Vatsaka / Kuṭaja)' },
+  6: { num: 6, sthana: 'kalpasthana', titleSanskrit: 'कृतवेधनकल्पः', titleIast: 'Kalpasthāna · Adhyāya 6: Kṛtavedhanakalpa', titleEnglish: 'Pharmaceutics of Bitter Luffa (Kṛtavedhana)' },
+  7: { num: 7, sthana: 'kalpasthana', titleSanskrit: 'श्यामात्रिवृत्कल्पः', titleIast: 'Kalpasthāna · Adhyāya 7: Śyāmātrivṛtkalpa', titleEnglish: 'Pharmaceutics of Black & White Turpeth (Śyāmā-Trivṛt)' },
+  8: { num: 8, sthana: 'kalpasthana', titleSanskrit: 'चतुरङ्गुलकल्पः', titleIast: 'Kalpasthāna · Adhyāya 8: Caturaṅgulakalpa', titleEnglish: 'Pharmaceutics of Purging Cassia (Caturaṅgula)' },
+  9: { num: 9, sthana: 'kalpasthana', titleSanskrit: 'तिल्वककल्पः', titleIast: 'Kalpasthāna · Adhyāya 9: Tilvakakalpa', titleEnglish: 'Pharmaceutics of Lodhra / Tilvaka' },
+  10: { num: 10, sthana: 'kalpasthana', titleSanskrit: 'सुधाकल्पः', titleIast: 'Kalpasthāna · Adhyāya 10: Sudhākalpa', titleEnglish: 'Pharmaceutics of Thorny Milk-Hedge (Sudhā / Snuhī)' },
+  11: { num: 11, sthana: 'kalpasthana', titleSanskrit: 'सप्तलाशङ्खिनीकल्पः', titleIast: 'Kalpasthāna · Adhyāya 11: Saptalāśaṅkhinīkalpa', titleEnglish: 'Pharmaceutics of Soap-Pod & Śaṅkhinī' },
+  12: { num: 12, sthana: 'kalpasthana', titleSanskrit: 'दन्तीद्रवन्तीकल्पः', titleIast: 'Kalpasthāna · Adhyāya 12: Dantīdravantīkalpa', titleEnglish: 'Pharmaceutics of Physic Nut, Paribhāṣā & Weights and Measures (Māna)' },
+};
+
+const CARAKA_SIDDHISTHANA_CHAPTERS: Record<number, CarakaChapterMeta> = {
+  1: { num: 1, sthana: 'siddhisthana', titleSanskrit: 'कल्पनासिद्धिः', titleIast: 'Siddhisthāna · Adhyāya 1: Kalpanāsiddhi', titleEnglish: 'Successful Planning of Pañcakarma & Twelve Core Questions' },
+  2: { num: 2, sthana: 'siddhisthana', titleSanskrit: 'पञ्चकर्मीया सिद्धिः', titleIast: 'Siddhisthāna · Adhyāya 2: Pañcakarmīyāsiddhi', titleEnglish: 'Indications & Contraindications of Fivefold Purificatory Therapy' },
+  3: { num: 3, sthana: 'siddhisthana', titleSanskrit: 'बस्तिसूत्रीया सिद्धिः', titleIast: 'Siddhisthāna · Adhyāya 3: Bastisūtrīyāsiddhi', titleEnglish: 'Principles, Instrumentation & Formulations of Enema (Basti)' },
+  4: { num: 4, sthana: 'siddhisthana', titleSanskrit: 'स्नेहव्यापत्सिद्धिः', titleIast: 'Siddhisthāna · Adhyāya 4: Snehavyāpatsiddhi', titleEnglish: 'Management of Complications of Unctuous Enema (Snehabasti)' },
+  5: { num: 5, sthana: 'siddhisthana', titleSanskrit: 'नेत्रबस्तिव्यापत्सिद्धिः', titleIast: 'Siddhisthāna · Adhyāya 5: Netrabastivyāpatsiddhi', titleEnglish: 'Defects & Complications of Enema Nozzle and Pouch' },
+  6: { num: 6, sthana: 'siddhisthana', titleSanskrit: 'वमनविरेचनव्यापत्सिद्धिः', titleIast: 'Siddhisthāna · Adhyāya 6: Vamanavirecanavyāpatsiddhi', titleEnglish: 'Management of Complications of Emesis & Purgation' },
+  7: { num: 7, sthana: 'siddhisthana', titleSanskrit: 'बस्तिव्यापत्सिद्धिः', titleIast: 'Siddhisthāna · Adhyāya 7: Bastivyāpatsiddhi', titleEnglish: 'Management of Twelve Complications of Decoction Enema (Nirūha)' },
+  8: { num: 8, sthana: 'siddhisthana', titleSanskrit: 'प्रासृतयोगीया सिद्धिः', titleIast: 'Siddhisthāna · Adhyāya 8: Prāsṛtayogīyāsiddhi', titleEnglish: 'Prasṛta-Measure Enema Formulations & Diarrhea Management' },
+  9: { num: 9, sthana: 'siddhisthana', titleSanskrit: 'त्रिमर्मीया सिद्धिः', titleIast: 'Siddhisthāna · Adhyāya 9: Trimarmīyāsiddhi', titleEnglish: 'Clinical Management of the Three Vital Regions (Heart, Brain & Bladder)' },
+  10: { num: 10, sthana: 'siddhisthana', titleSanskrit: 'बस्तिसिद्धिः', titleIast: 'Siddhisthāna · Adhyāya 10: Bastisiddhi', titleEnglish: 'Therapeutic Excellence & Targeted Formulations of Enema' },
+  11: { num: 11, sthana: 'siddhisthana', titleSanskrit: 'फलमात्रासिद्धिः', titleIast: 'Siddhisthāna · Adhyāya 11: Phalamātrāsiddhi', titleEnglish: 'Comparative Drug Potency, Veterinary Enemas & Dosage Standards' },
+  12: { num: 12, sthana: 'siddhisthana', titleSanskrit: 'उत्तरबस्तिसिद्धिः', titleIast: 'Siddhisthāna · Adhyāya 12: Uttarabastisiddhi', titleEnglish: 'Yāpana Enemas, Uttara-Basti & Thirty-Six Tantrayukti Canons' },
+};
+
+const CARAKA_STHANA_TABLES: Record<CarakaSthanaKey, Record<number, CarakaChapterMeta>> = {
+  sutrasthana: CARAKA_SUTRASTHANA_CHAPTERS,
+  nidanasthana: CARAKA_NIDANASTHANA_CHAPTERS,
+  vimanasthana: CARAKA_VIMANASTHANA_CHAPTERS,
+  sarirasthana: CARAKA_SARIRASTHANA_CHAPTERS,
+  indriyasthana: CARAKA_INDRIYASTHANA_CHAPTERS,
+  cikitsasthana: CARAKA_CIKITSASTHANA_CHAPTERS,
+  kalpasthana: CARAKA_KALPASTHANA_CHAPTERS,
+  siddhisthana: CARAKA_SIDDHISTHANA_CHAPTERS,
 };
 
 function parseCarakaSamhita(
@@ -2580,212 +3020,366 @@ function parseCarakaSamhita(
   let currentChapter: RawCarakaChapter | null = null;
   let currentTopic = '';
   let currentPassage: CriticalPassage | null = null;
+  let activeField: 'sa' | 'en' | null = null;
 
-  const isTopicHeading = (line: string): boolean => {
-    if (!line || line.length > 105) return false;
-    if (/^\d/.test(line)) return false;
-    if (/^\(\d+\)/.test(line)) return false;
-    if (/^(Colophon\.|Here\s+(are|is)\s+(the\s+recapitulatory|a?\s*verses?)|Thus\s+|When\s+|Behaviour\s+|The\s+treatment\s+of\s+|They\s+increase\s+)/i.test(line)) {
-      return false;
-    }
-    // Short title-style heading without terminal sentence period (except '?')
-    if (/[.!;:—]$/.test(line)) return false;
-    return true;
-  };
-
-  const verseRegex = /^(\d+(?:½)?(?:-\d+(?:½)?)?(?:\(\d+\))?)\.\s+(.+)$/;
-  const colophonRegex = /^Colophon\.\s+(.+)$/;
-  const ciHeaderRegex = /^===\s*CIKITSASTHANA\s*[—–-]\s*ADHYAYA\s+(\d+)\s*===$/i;
-  const ciVerseRegex = /^\[(\d+(?:\.\d+)?)\]\s*(.+)$/;
+  const headerRegex = /^===\s*(SUTRASTHANA|NIDANASTHANA|VIMANASTHANA|SARIRASTHANA|INDRIYASTHANA|CIKITSASTHANA|KALPASTHANA|SIDDHISTHANA)\s*[—–-]\s*ADHYAYA\s+(\d+)\s*===$/i;
 
   for (let i = 0; i < lines.length; i++) {
     const line = lines[i].trim();
     if (!line) continue;
 
-    // Cikitsāsthāna Sanskrit chapter boundary
-    const ciHeaderMatch = line.match(ciHeaderRegex);
-    if (ciHeaderMatch) {
-      const adhyayaNum = Number(ciHeaderMatch[1]);
-      const meta: CarakaChapterMeta = CARAKA_CIKITSASTHANA_CHAPTERS[adhyayaNum] ?? {
+    const headerMatch = line.match(headerRegex);
+    if (headerMatch) {
+      const sthana = headerMatch[1].toLowerCase() as CarakaSthanaKey;
+      const adhyayaNum = Number(headerMatch[2]);
+      const meta: CarakaChapterMeta = CARAKA_STHANA_TABLES[sthana]?.[adhyayaNum] ?? {
         num: adhyayaNum,
-        sthana: 'cikitsasthana',
+        sthana,
         titleSanskrit: '',
-        titleIast: `Cikitsāsthāna · Adhyāya ${adhyayaNum}`,
-        titleEnglish: `Therapeutics Chapter ${adhyayaNum} (Sanskrit)`,
+        titleIast: `${CARAKA_STHANA_LABELS[sthana].iast} · Adhyāya ${adhyayaNum}`,
+        titleEnglish: `Chapter ${adhyayaNum}`,
       };
       currentChapter = { meta, passages: [] };
       rawChapters.push(currentChapter);
       currentTopic = meta.titleEnglish;
       currentPassage = null;
-      continue;
-    }
-
-    // Sūtrasthāna English chapter boundary
-    const chMatch = line.match(/^Chapter\s+(\d+)\s*[-–—]\s*(.+)$/i);
-    if (chMatch) {
-      const chNum = Number(chMatch[1]);
-      const meta: CarakaChapterMeta = CARAKA_SUTRASTHANA_CHAPTERS[chNum] ?? {
-        num: chNum,
-        sthana: 'sutrasthana',
-        titleSanskrit: '',
-        titleIast: `Sūtrasthāna · Adhyāya ${chNum}`,
-        titleEnglish: chMatch[2].trim(),
-      };
-      currentChapter = { meta, passages: [] };
-      rawChapters.push(currentChapter);
-      currentTopic = meta.titleEnglish;
-      currentPassage = null;
+      activeField = null;
       continue;
     }
 
     if (!currentChapter) continue;
 
-    // ── CIKITSĀSTHĀNA SANSKRIT BRANCH ────────────────────────────────────────
-    if (currentChapter.meta.sthana === 'cikitsasthana') {
-      if (line.startsWith('@@APPARATUS:')) {
-        if (currentPassage) {
-          const note = line.slice('@@APPARATUS:'.length).trim();
-          if (note) {
-            currentPassage.manuscriptVariants = currentPassage.manuscriptVariants
-              ? `${currentPassage.manuscriptVariants}\n${note}`
-              : note;
-          }
-        }
-        continue;
-      }
-
-      const ciVerseMatch = line.match(ciVerseRegex);
-      if (ciVerseMatch) {
-        const rawRef = ciVerseMatch[1];
-        const adhyayaNum = currentChapter.meta.num;
-        const folioRef = `Cikitsāsthāna ${adhyayaNum}.${rawRef}`;
-        const lookupKey = folioRef.toLowerCase();
-        const matched = curatedByRef.get(lookupKey);
-        const chIdx = rawChapters.length - 1;
-
-        let sectionTitle = currentChapter.meta.titleEnglish;
-        let verseNumber: number | undefined;
-        if (rawRef.includes('.')) {
-          const [padaStr, vStr] = rawRef.split('.');
-          const padaNum = Number(padaStr);
-          verseNumber = Number(vStr);
-          sectionTitle =
-            CARAKA_CIKITSASTHANA_PADAS[adhyayaNum]?.[padaNum] ??
-            `Pāda ${padaNum} · ${currentChapter.meta.titleEnglish}`;
-        } else {
-          verseNumber = Number(rawRef);
-        }
-
-        const passage: CriticalPassage = {
-          id: `${recordId}-ci${adhyayaNum}-v${rawRef.replace(/\./g, '_')}`,
-          folioRef,
-          verseNumber: Number.isNaN(verseNumber) ? undefined : verseNumber,
-          sectionTitle: matched?.sectionTitle || sectionTitle,
-          chapterIndex: chIdx,
-          chapterTitle: `${currentChapter.meta.titleIast} — ${currentChapter.meta.titleEnglish}`,
-          devanagari: ciVerseMatch[2].trim(),
-          iast: matched?.iast || '',
-          translation: matched?.translation || '',
-          technicalNote: matched?.technicalNote || '',
-        };
-        currentChapter.passages.push(passage);
-        currentPassage = passage;
-        continue;
-      }
-
-      // Continuation line of a multi-line Sanskrit verse
-      if (currentPassage) {
-        currentPassage.devanagari = `${currentPassage.devanagari}\n${line}`;
-      }
+    if (line.startsWith('@@TOPIC:')) {
+      const topic = line.slice('@@TOPIC:'.length).trim();
+      if (topic) currentTopic = topic;
+      activeField = null;
       continue;
     }
 
-    // ── SŪTRASTHĀNA ENGLISH BRANCH ───────────────────────────────────────────
-    if (/^Here\s+(are|is)\s+the\s+recapitulatory\s+verses?[:—\-]*$/i.test(line)) {
-      currentTopic = 'Summary · Recapitulatory Verses';
-      continue;
-    }
-    if (/^Here\s+(are|is)\s+a?\s*verses?\s+again[:—\-]*$/i.test(line)) {
-      continue;
-    }
+    if (line.startsWith('@@VERSE:')) {
+      const rawRef = line.slice('@@VERSE:'.length).trim();
+      const sthanaInfo = CARAKA_STHANA_LABELS[currentChapter.meta.sthana];
+      const sthanaLabel = sthanaInfo.iast;
+      const isColophon = /colophon/i.test(rawRef);
+      const displayRef = rawRef.replace(/-/g, '–');
+      const folioRef = isColophon
+        ? `${sthanaLabel} ${currentChapter.meta.num} · Colophon`
+        : `${sthanaLabel} ${currentChapter.meta.num}.${displayRef}`;
 
-    const colMatch = line.match(colophonRegex);
-    if (colMatch) {
+      // Match curated technical notes / highlights by exact or base verse ref
+      const baseNumMatch = rawRef.match(/^(\d+(?:\.\d+)?)/);
+      const exactKey = `${sthanaLabel} ${currentChapter.meta.num}.${rawRef}`.toLowerCase();
+      const baseKey = baseNumMatch
+        ? `${sthanaLabel} ${currentChapter.meta.num}.${baseNumMatch[1]}`.toLowerCase()
+        : '';
+      const matched = curatedByRef.get(exactKey) ?? (baseKey ? curatedByRef.get(baseKey) : undefined);
+
       const chIdx = rawChapters.length - 1;
+      const numParts = rawRef.match(/\d+/g);
+      const verseNumber = !isColophon && numParts ? Number(numParts[numParts.length - 1]) : undefined;
+      const prefixCode = sthanaInfo.prefix;
+
       const passage: CriticalPassage = {
-        id: `${recordId}-ch${currentChapter.meta.num}-colophon`,
-        folioRef: `Sūtrasthāna ${currentChapter.meta.num} · Colophon`,
-        sectionTitle: 'Chapter Colophon',
+        id: `${recordId}-${prefixCode}${currentChapter.meta.num}-v${rawRef.replace(/[^0-9a-zA-Z]+/g, '_')}-${currentChapter.passages.length + 1}`,
+        folioRef,
+        verseNumber: verseNumber !== undefined && !Number.isNaN(verseNumber) ? verseNumber : undefined,
+        sectionTitle: isColophon ? 'Chapter Colophon' : (matched?.sectionTitle || currentTopic),
         chapterIndex: chIdx,
         chapterTitle: `${currentChapter.meta.titleIast} — ${currentChapter.meta.titleEnglish}`,
         devanagari: '',
         iast: '',
-        translation: colMatch[1].trim(),
-        technicalNote: '',
-      };
-      currentChapter.passages.push(passage);
-      currentPassage = passage;
-      continue;
-    }
-
-    const vMatch = line.match(verseRegex);
-    if (vMatch) {
-      const rawNum = vMatch[1];
-      const displayNum = rawNum.replace(/-/g, '–');
-      const baseVerseNum = parseInt(rawNum, 10);
-      const folioRef = `Sūtrasthāna ${currentChapter.meta.num}.${displayNum}`;
-      const lookupKey = `sūtrasthāna ${currentChapter.meta.num}.${rawNum}`.toLowerCase();
-      const matched = curatedByRef.get(lookupKey);
-      const chIdx = rawChapters.length - 1;
-
-      const passage: CriticalPassage = {
-        id: `${recordId}-ch${currentChapter.meta.num}-v${rawNum.replace(/[^0-9a-zA-Z]+/g, '_')}-${currentChapter.passages.length + 1}`,
-        folioRef,
-        verseNumber: Number.isNaN(baseVerseNum) ? undefined : baseVerseNum,
-        sectionTitle: matched?.sectionTitle || currentTopic,
-        chapterIndex: chIdx,
-        chapterTitle: `${currentChapter.meta.titleIast} — ${currentChapter.meta.titleEnglish}`,
-        devanagari: matched?.devanagari || '',
-        iast: matched?.iast || '',
-        translation: vMatch[2].trim(),
+        translation: '',
         technicalNote: matched?.technicalNote || '',
       };
       currentChapter.passages.push(passage);
       currentPassage = passage;
+      activeField = null;
       continue;
     }
 
-    if (isTopicHeading(line)) {
-      currentTopic = line;
+    if (!currentPassage) continue;
+
+    if (line.startsWith('@@SA:')) {
+      const text = line.slice('@@SA:'.length).trim();
+      currentPassage.devanagari = currentPassage.devanagari ? `${currentPassage.devanagari}\n${text}` : text;
+      activeField = 'sa';
       continue;
     }
 
-    // Continuation paragraph belonging to the immediately preceding verse/colophon
-    if (currentPassage) {
+    if (line.startsWith('@@EN:')) {
+      const text = line.slice('@@EN:'.length).trim();
+      currentPassage.translation = currentPassage.translation ? `${currentPassage.translation}\n\n${text}` : text;
+      activeField = 'en';
+      continue;
+    }
+
+    if (line.startsWith('@@APP:')) {
+      const note = line.slice('@@APP:'.length).trim();
+      if (note) {
+        currentPassage.manuscriptVariants = currentPassage.manuscriptVariants
+          ? `${currentPassage.manuscriptVariants}\n${note}`
+          : note;
+      }
+      activeField = null;
+      continue;
+    }
+
+    if (activeField === 'sa') {
+      currentPassage.devanagari = `${currentPassage.devanagari}\n${line}`;
+    } else if (activeField === 'en') {
       currentPassage.translation = `${currentPassage.translation}\n\n${line}`;
     }
   }
 
-  // Generate automatic scholarly IAST transliteration for every Cikitsāsthāna Sanskrit verse
+  // Generate automatic scholarly IAST transliteration for every Sanskrit verse across all 120 chapters
   for (const rc of rawChapters) {
-    if (rc.meta.sthana === 'cikitsasthana') {
-      for (const p of rc.passages) {
-        if (!p.iast && p.devanagari) {
-          p.iast = devanagariToIast(p.devanagari);
+    for (const p of rc.passages) {
+      if (!p.iast && p.devanagari) {
+        p.iast = devanagariToIast(p.devanagari);
+      }
+    }
+  }
+
+  const chapters: CriticalChapter[] = rawChapters.map((rc, idx) => {
+    const hasCommentary =
+      rc.meta.sthana === 'nidanasthana' ||
+      rc.meta.sthana === 'vimanasthana' ||
+      rc.meta.sthana === 'sarirasthana' ||
+      rc.meta.sthana === 'indriyasthana' ||
+      rc.meta.sthana === 'kalpasthana' ||
+      rc.meta.sthana === 'siddhisthana';
+    return {
+      index: idx,
+      titleSanskrit: rc.meta.titleSanskrit,
+      titleIast: rc.meta.titleIast,
+      titleEnglish: rc.meta.titleEnglish,
+      verseRange: `${rc.passages.length} ${rc.passages.length === 1 ? 'passage' : 'passages'} · ${
+        hasCommentary ? 'Sanskrit, IAST, English & Āyurvedadīpikā' : 'Sanskrit, IAST & English'
+      }`,
+      passages: rc.passages,
+    };
+  });
+
+  return {
+    recordId,
+    editionKind: 'sanskrit-samhita',
+    totalPassages: chapters.reduce((acc, ch) => acc + ch.passages.length, 0),
+    totalChapters: chapters.length,
+    hasFullEnglishTranslation: true,
+    chapters,
+  };
+}
+
+// ─── SUŚRUTA SAṀHITĀ PARSER (UTTARATANTRA & FUTURE STHĀNAS) ───────────────────
+
+type SusrutaSthanaKey =
+  | 'sutrasthana'
+  | 'nidanasthana'
+  | 'sarirasthana'
+  | 'cikitsasthana'
+  | 'kalpasthana'
+  | 'uttaratantra';
+
+const SUSRUTA_STHANA_LABELS: Record<SusrutaSthanaKey, { iast: string; deva: string; prefix: string }> = {
+  sutrasthana: { iast: 'Sūtrasthāna', deva: 'सूत्रस्थानम्', prefix: 'su' },
+  nidanasthana: { iast: 'Nidānasthāna', deva: 'निदानस्थानम्', prefix: 'ni' },
+  sarirasthana: { iast: 'Śārīrasthāna', deva: 'शारीरस्थानम्', prefix: 'sa' },
+  cikitsasthana: { iast: 'Cikitsāsthāna', deva: 'चिकित्सास्थानम्', prefix: 'ci' },
+  kalpasthana: { iast: 'Kalpasthāna', deva: 'कल्पस्थानम्', prefix: 'ka' },
+  uttaratantra: { iast: 'Uttaratantra', deva: 'उत्तरतन्त्रम्', prefix: 'ut' },
+};
+
+function parseSusrutaSamhita(
+  raw: string,
+  recordId: string,
+  curatedFolios: FolioExcerpt[]
+): ParsedCriticalEdition {
+  const lines = raw.replace(/\r\n/g, '\n').replace(/\r/g, '\n').split('\n');
+
+  const curatedByRef = new Map<string, FolioExcerpt>();
+  for (const folio of curatedFolios) {
+    curatedByRef.set(folio.folioRef.replace(/[–—-]/g, '-').toLowerCase(), folio);
+  }
+
+  interface RawSusrutaChapter {
+    sthana: SusrutaSthanaKey;
+    num: number;
+    titleSanskrit: string;
+    titleIast: string;
+    titleEnglish: string;
+    passages: CriticalPassage[];
+  }
+
+  const rawChapters: RawSusrutaChapter[] = [];
+  let currentChapter: RawSusrutaChapter | null = null;
+  let currentTopic = '';
+  let currentPassage: CriticalPassage | null = null;
+  let activeField: 'sa' | 'en' | null = null;
+
+  const headerRegex =
+    /^===\s*(SUTRASTHANA|NIDANASTHANA|SARIRASTHANA|CIKITSASTHANA|KALPASTHANA|UTTARATANTRA)\s*[—–-]\s*ADHYAYA\s+(\d+)\s*===$/i;
+
+  for (let i = 0; i < lines.length; i++) {
+    const line = lines[i].trim();
+    if (!line || line.startsWith('###')) continue;
+
+    const headerMatch = line.match(headerRegex);
+    if (headerMatch) {
+      const sthana = headerMatch[1].toLowerCase() as SusrutaSthanaKey;
+      const adhyayaNum = Number(headerMatch[2]);
+      const sthanaInfo = SUSRUTA_STHANA_LABELS[sthana];
+      currentChapter = {
+        sthana,
+        num: adhyayaNum,
+        titleSanskrit: `${sthanaInfo.deva} · अध्यायः ${adhyayaNum}`,
+        titleIast: `${sthanaInfo.iast} · Adhyāya ${adhyayaNum}`,
+        titleEnglish: `Chapter ${adhyayaNum}`,
+        passages: [],
+      };
+      rawChapters.push(currentChapter);
+      currentTopic = currentChapter.titleEnglish;
+      currentPassage = null;
+      activeField = null;
+      continue;
+    }
+
+    if (!currentChapter) continue;
+
+    if (line.startsWith('@@META_SA:')) {
+      const v = line.slice('@@META_SA:'.length).trim();
+      if (v) currentChapter.titleSanskrit = v;
+      continue;
+    }
+    if (line.startsWith('@@META_IAST:')) {
+      const v = line.slice('@@META_IAST:'.length).trim();
+      if (v) currentChapter.titleIast = v;
+      continue;
+    }
+    if (line.startsWith('@@META_EN:')) {
+      const v = line.slice('@@META_EN:'.length).trim();
+      if (v) {
+        currentChapter.titleEnglish = v;
+        currentTopic = v;
+      }
+      continue;
+    }
+    if (line.startsWith('@@TOPIC:')) {
+      const topic = line.slice('@@TOPIC:'.length).trim();
+      if (topic) currentTopic = topic;
+      activeField = null;
+      continue;
+    }
+    if (line.startsWith('@@VERSE:')) {
+      const rawRef = line.slice('@@VERSE:'.length).trim();
+      const sthanaInfo = SUSRUTA_STHANA_LABELS[currentChapter.sthana];
+      const sthanaLabel = sthanaInfo.iast;
+      const isColophon = /colophon/i.test(rawRef);
+      const displayRef = rawRef.replace(/-/g, '–');
+      const folioRef = isColophon
+        ? `${sthanaLabel} ${currentChapter.num} · Colophon`
+        : `${sthanaLabel} ${currentChapter.num}.${displayRef}`;
+
+      const baseNumMatch = rawRef.match(/^(\d+(?:\.\d+)?)/);
+      const exactKey = `${sthanaLabel} ${currentChapter.num}.${rawRef}`.toLowerCase();
+      const baseKey = baseNumMatch
+        ? `${sthanaLabel} ${currentChapter.num}.${baseNumMatch[1]}`.toLowerCase()
+        : '';
+      const matched = curatedByRef.get(exactKey) ?? (baseKey ? curatedByRef.get(baseKey) : undefined);
+
+      const chIdx = rawChapters.length - 1;
+      const majorMatch = rawRef.match(/^(\d+)/);
+      const verseNumber = !isColophon && majorMatch ? Number(majorMatch[1]) : undefined;
+
+      const passage: CriticalPassage = {
+        id: `${recordId}-${sthanaInfo.prefix}${currentChapter.num}-v${rawRef.replace(/[^0-9a-zA-Z]+/g, '_')}-${currentChapter.passages.length + 1}`,
+        folioRef,
+        verseNumber: verseNumber !== undefined && !Number.isNaN(verseNumber) ? verseNumber : undefined,
+        sectionTitle: isColophon ? 'Chapter Colophon' : (matched?.sectionTitle || currentTopic),
+        chapterIndex: chIdx,
+        chapterTitle: `${currentChapter.titleIast} — ${currentChapter.titleEnglish}`,
+        devanagari: '',
+        iast: '',
+        translation: '',
+        technicalNote: matched?.technicalNote || '',
+      };
+      currentChapter.passages.push(passage);
+      currentPassage = passage;
+      activeField = null;
+      continue;
+    }
+
+    if (!currentPassage) continue;
+
+    if (line.startsWith('@@SA:')) {
+      const text = line.slice('@@SA:'.length).trim();
+      currentPassage.devanagari = currentPassage.devanagari ? `${currentPassage.devanagari}\n${text}` : text;
+      activeField = 'sa';
+      continue;
+    }
+    if (line.startsWith('@@EN:')) {
+      const text = line.slice('@@EN:'.length).trim();
+      currentPassage.translation = currentPassage.translation ? `${currentPassage.translation}\n\n${text}` : text;
+      activeField = 'en';
+      continue;
+    }
+    if (line.startsWith('@@NOTE:')) {
+      const note = line.slice('@@NOTE:'.length).trim();
+      if (note) {
+        const hindiPrefixMatch = note.match(/^\[हिन्दी\s+अनुवाद[^\]]*\]\s*(.+)$/s);
+        if (hindiPrefixMatch) {
+          const cleanHindi = hindiPrefixMatch[1].trim();
+          currentPassage.hindiTranslation = currentPassage.hindiTranslation
+            ? `${currentPassage.hindiTranslation}\n\n${cleanHindi}`
+            : cleanHindi;
+        } else {
+          currentPassage.technicalNote = currentPassage.technicalNote
+            ? `${currentPassage.technicalNote}\n${note}`
+            : note;
         }
+      }
+      activeField = null;
+      continue;
+    }
+    if (line.startsWith('@@APP:')) {
+      const app = line.slice('@@APP:'.length).trim();
+      if (app) {
+        const hindiSummaryMatch = app.match(/^\[हिन्दी\s+अध्याय\s+सारांश\]\s*(.+)$/s);
+        if (hindiSummaryMatch) {
+          const cleanHindiSummary = hindiSummaryMatch[1].trim();
+          currentPassage.hindiSummary = currentPassage.hindiSummary
+            ? `${currentPassage.hindiSummary}\n${cleanHindiSummary}`
+            : cleanHindiSummary;
+        } else {
+          currentPassage.manuscriptVariants = currentPassage.manuscriptVariants
+            ? `${currentPassage.manuscriptVariants}\n${app}`
+            : app;
+        }
+      }
+      activeField = null;
+      continue;
+    }
+
+    if (activeField === 'sa') {
+      currentPassage.devanagari = `${currentPassage.devanagari}\n${line}`;
+    } else if (activeField === 'en') {
+      currentPassage.translation = `${currentPassage.translation}\n\n${line}`;
+    }
+  }
+
+  for (const rc of rawChapters) {
+    for (const p of rc.passages) {
+      if (!p.iast && p.devanagari && hasDevanagari(p.devanagari)) {
+        p.iast = devanagariToIast(p.devanagari);
       }
     }
   }
 
   const chapters: CriticalChapter[] = rawChapters.map((rc, idx) => ({
     index: idx,
-    titleSanskrit: rc.meta.titleSanskrit,
-    titleIast: rc.meta.titleIast,
-    titleEnglish: rc.meta.titleEnglish,
-    verseRange:
-      rc.meta.sthana === 'cikitsasthana'
-        ? `${rc.passages.length} verses · Sanskrit`
-        : `${rc.passages.length} ${rc.passages.length === 1 ? 'passage' : 'passages'} · English`,
+    titleSanskrit: rc.titleSanskrit,
+    titleIast: rc.titleIast,
+    titleEnglish: rc.titleEnglish,
+    verseRange: `${rc.passages.length} ${rc.passages.length === 1 ? 'verse' : 'verses'} · Sanskrit, IAST & Multilingual Anuvāda`,
     passages: rc.passages,
   }));
 
@@ -2794,7 +3388,189 @@ function parseCarakaSamhita(
     editionKind: 'sanskrit-samhita',
     totalPassages: chapters.reduce((acc, ch) => acc + ch.passages.length, 0),
     totalChapters: chapters.length,
-    hasFullEnglishTranslation: false,
+    hasFullEnglishTranslation: true,
+    chapters,
+  };
+}
+
+// ─── STRUCTURED ANNOTATED CORPUS PARSER (GAṆAKATARANGIṆĪ & GAṆITAKAUMUDĪ) ───
+
+function parseStructuredAnnotatedCorpus(
+  raw: string,
+  recordId: string,
+  curatedFolios: FolioExcerpt[],
+  shortTitle: string
+): ParsedCriticalEdition {
+  const lines = raw.replace(/\r\n/g, '\n').replace(/\r/g, '\n').split('\n');
+
+  interface RawGtChapter {
+    num: number;
+    titleSanskrit: string;
+    titleIast: string;
+    titleEnglish: string;
+    dateLabel: string;
+    passages: {
+      passage: CriticalPassage;
+      saLines: string[];
+    }[];
+  }
+
+  const curatedByRef = new Map<string, FolioExcerpt>();
+  for (const f of curatedFolios) {
+    curatedByRef.set(f.folioRef.toLowerCase(), f);
+  }
+
+  const rawChapters: RawGtChapter[] = [];
+  let currentChapter: RawGtChapter | null = null;
+  let currentEntry: { passage: CriticalPassage; saLines: string[] } | null = null;
+  let currentTopic = '';
+
+  for (const rawLine of lines) {
+    const trimmed = rawLine.trim();
+    if (!trimmed || trimmed.startsWith('###')) continue;
+
+    const chMatch = trimmed.match(/^===\s*CHAPTER\s+(\d+)\s*===$/i);
+    if (chMatch) {
+      const chNum = Number(chMatch[1]);
+      currentChapter = {
+        num: chNum,
+        titleSanskrit: `अध्यायः ${chNum}`,
+        titleIast: `Chapter ${chNum}`,
+        titleEnglish: `Chapter ${chNum}`,
+        dateLabel: '',
+        passages: [],
+      };
+      rawChapters.push(currentChapter);
+      currentEntry = null;
+      currentTopic = '';
+      continue;
+    }
+
+    if (!currentChapter) continue;
+
+    if (trimmed.startsWith('@@META_SA:')) {
+      const v = trimmed.slice('@@META_SA:'.length).trim();
+      if (v) currentChapter.titleSanskrit = v;
+      continue;
+    }
+    if (trimmed.startsWith('@@META_IAST:')) {
+      const v = trimmed.slice('@@META_IAST:'.length).trim();
+      if (v) currentChapter.titleIast = v;
+      continue;
+    }
+    if (trimmed.startsWith('@@META_EN:')) {
+      const v = trimmed.slice('@@META_EN:'.length).trim();
+      if (v) currentChapter.titleEnglish = v;
+      continue;
+    }
+    if (trimmed.startsWith('@@META_DATE:')) {
+      const v = trimmed.slice('@@META_DATE:'.length).trim();
+      if (v) currentChapter.dateLabel = v;
+      continue;
+    }
+    if (trimmed.startsWith('@@TOPIC:')) {
+      const v = trimmed.slice('@@TOPIC:'.length).trim();
+      if (v) currentTopic = v;
+      continue;
+    }
+    if (trimmed.startsWith('@@PARA:')) {
+      const paraStr = trimmed.slice('@@PARA:'.length).trim();
+      const paraNum = Number(paraStr);
+      const chIdx = rawChapters.length - 1;
+      const folioRef = `${shortTitle} · Ch. ${currentChapter.num} · §${paraStr}`;
+      const matched = curatedByRef.get(folioRef.toLowerCase());
+
+      const passage: CriticalPassage = {
+        id: `${recordId}-ch${currentChapter.num}-p${paraStr.replace(/[^0-9a-zA-Z]+/g, '_')}-${currentChapter.passages.length + 1}`,
+        folioRef,
+        verseNumber: !Number.isNaN(paraNum) ? paraNum : undefined,
+        sectionTitle: matched?.sectionTitle || currentTopic || currentChapter.titleEnglish,
+        chapterIndex: chIdx,
+        chapterTitle: `${currentChapter.titleIast} — ${currentChapter.titleEnglish}`,
+        devanagari: '',
+        iast: '',
+        translation: '',
+        technicalNote: matched?.technicalNote || '',
+      };
+
+      currentEntry = { passage, saLines: [] };
+      currentChapter.passages.push(currentEntry);
+      continue;
+    }
+
+    if (!currentEntry) continue;
+
+    if (trimmed.startsWith('@@SA:')) {
+      // Preserve intentional blank lines inside multi-paragraph Sanskrit passages
+      const text = rawLine.slice(rawLine.indexOf('@@SA:') + '@@SA:'.length).replace(/^\s/, '').trimEnd();
+      currentEntry.saLines.push(text);
+      continue;
+    }
+    if (trimmed.startsWith('@@EN:')) {
+      const text = trimmed.slice('@@EN:'.length).trim();
+      if (text) {
+        currentEntry.passage.translation = currentEntry.passage.translation
+          ? `${currentEntry.passage.translation}\n\n${text}`
+          : text;
+      }
+      continue;
+    }
+    if (trimmed.startsWith('@@NOTE:')) {
+      const note = trimmed.slice('@@NOTE:'.length).trim();
+      if (note) {
+        currentEntry.passage.technicalNote = currentEntry.passage.technicalNote
+          ? `${currentEntry.passage.technicalNote}\n${note}`
+          : note;
+      }
+      continue;
+    }
+    if (trimmed.startsWith('@@APP:')) {
+      const app = trimmed.slice('@@APP:'.length).trim();
+      if (app) {
+        currentEntry.passage.manuscriptVariants = currentEntry.passage.manuscriptVariants
+          ? `${currentEntry.passage.manuscriptVariants}\n${app}`
+          : app;
+      }
+      continue;
+    }
+  }
+
+  const chapters: CriticalChapter[] = rawChapters.map((rc, idx) => {
+    const passages = rc.passages.map(({ passage, saLines }) => {
+      const deva = saLines
+        .join('\n')
+        .replace(/\n{3,}/g, '\n\n')
+        .trim();
+      passage.devanagari = deva;
+      if (deva && hasDevanagari(deva)) {
+        passage.iast = devanagariToIast(deva);
+      }
+      return passage;
+    });
+
+    const countLabel = `${passages.length} ${passages.length === 1 ? 'section' : 'sections'}`;
+    const verseRange = rc.dateLabel
+      ? `${countLabel} · ${rc.dateLabel}`
+      : `${countLabel} · Sanskrit, IAST & English Explanation`;
+
+    return {
+      index: idx,
+      titleSanskrit: rc.titleSanskrit,
+      titleIast: rc.titleIast,
+      titleEnglish: rc.titleEnglish,
+      verseRange,
+      passages,
+    };
+  });
+
+  const hasAnySanskrit = chapters.some((ch) => ch.passages.some((p) => Boolean(p.devanagari)));
+
+  return {
+    recordId,
+    editionKind: hasAnySanskrit ? 'sanskrit-samhita' : 'english-monograph',
+    totalPassages: chapters.reduce((acc, ch) => acc + ch.passages.length, 0),
+    totalChapters: chapters.length,
+    hasFullEnglishTranslation: true,
     chapters,
   };
 }
@@ -2829,6 +3605,14 @@ export async function loadParsedCriticalEdition(
     parsed = parseBrahmacatuspadi(raw, recordId, curatedFolios, editionCitation);
   } else if (recordId === 'iks-caraka-samhita') {
     parsed = parseCarakaSamhita(raw, recordId, curatedFolios);
+  } else if (recordId === 'iks-susruta-samhita') {
+    parsed = parseSusrutaSamhita(raw, recordId, curatedFolios);
+  } else if (recordId === 'iks-ganakatarangini-1892') {
+    parsed = parseStructuredAnnotatedCorpus(raw, recordId, curatedFolios, 'Gaṇakatarangiṇī');
+  } else if (recordId === 'iks-ganitakaumudi-1356') {
+    parsed = parseStructuredAnnotatedCorpus(raw, recordId, curatedFolios, 'Gaṇitakaumudī');
+  } else if (recordId === 'iks-rasajalanidhi-vol1') {
+    parsed = parseStructuredAnnotatedCorpus(raw, recordId, curatedFolios, 'Rasa Jala Nidhi Vol. 1');
   } else if (recordId.includes('history-of-chemistry')) {
     parsed = parseEnglishMonograph(raw, recordId, editionCitation);
   } else {

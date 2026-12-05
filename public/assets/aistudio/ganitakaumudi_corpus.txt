@@ -1,0 +1,2757 @@
+### GANITAKAUMUDI STRUCTURED CRITICAL CORPUS ###
+### Source: Gaṇitakaumudī (Part I) by Nārāyaṇa Paṇḍita (Śaka 1278 / 1356 CE), ed. Padmākara Dvivedī, Saraswati Bhavana Texts No. 57, Benares (1936) ###
+
+=== CHAPTER 1 ===
+@@META_SA: मुखपृष्ठम् एवं सम्पादकीयभूमिका (पद्माकरद्विवेदी)
+@@META_IAST: Title Pages & Editor’s Preface (Bhūmikā)
+@@META_EN: Saraswati Bhavana Edition (1936) & Padmākara Dvivedī’s Preface
+@@META_DATE: Composed Śaka 1278 (1356 CE) · Edited Benares 1935/1936 CE
+@@TOPIC: Saraswati Bhavana Edition (1936) & Padmākara Dvivedī’s Preface
+@@PARA: 1
+@@SA: THE
+@@SA: PRINCESS OF WALES
+@@SA: SARASWATI BHAVANA TEXTS
+@@SA: No. 57 (Part I)
+@@SA: EDITED BY
+@@SA: MAHAMAHOPADHYAYA
+@@SA: GOPI NATH KAVIRAJ, M. A.
+@@SA: THE
+@@SA: GANITA KAUMUDI
+@@SA: Only Cover Printed by Ali Bukhsh at the
+@@SA: Royal Printing Works, Godowlia, Benares; text
+@@SA: printed at the Tara Printing Works, Benares; and
+@@SA: published under the authority of the Government,
+@@SA: United Provinces by the Superintendent,
+@@SA: Government Printing, Allahabad.
+@@SA: 1936.
+@@SA: गणित कौमुदी
+@@SA: (नारायणपण्डितकृता)
+@@SA: प्रथमो भागः।
+@@SA: काशीस्थ राजकीयसंस्कृतमहाविद्यालयाध्यापकेन ज्यौतिषाचार्येण
+@@SA: पद्माकरद्विवेदिना संस्कृता।
+@@SA: THE
+@@SA: GANITA KAUMUDI
+@@SA: (Part I)
+@@SA: EDITED BY —
+@@SA: PADMAKARA DVIVEDI JYAUTISHACHARYA,
+@@SA: Asst. Professor Government Sanskrit College,
+@@SA: BENARES.
+@@SA: 1936
+@@EN: Bilingual title pages of The Gaṇita Kaumudī (Part I) by Nārāyaṇa Paṇḍita, published as No. 57 in The Princess of Wales Saraswati Bhavana Texts series under General Editor MM. Gopīnātha Kavirāja and edited by Padmākara Dvivedī Jyautiṣācārya (Assistant Professor, Government Sanskrit College, Benares, 1936).
+@@NOTE: Composed Śaka 1278 (1356 CE) · Edited Benares 1935/1936 CE
+@@NOTE: Title pages of Princess of Wales Saraswati Bhavana Texts No. 57 (Part I, Benares, 1936), edited by Padmākara Dvivedī under general editor MM. Gopīnātha Kavirāja. In his Sanskrit Bhūmikā (dated April 24, 1935), Padmākara recounts recovering a rare manuscript of Nārāyaṇa Paṇḍita’s previously unpublished Gaṇitakaumudī among the papers of his late father MM. Sudhākara Dvivedī, collating it with a newly received manuscript from the Nepal Darbar Library, restoring verses 28–30 (three elephant/pigeon algebraic word problems accidentally lost by the press on p. 22), and quoting Nārāyaṇa’s own chronogram fixing the treatise’s completion to Thursday, Kārttika Kṛṣṇa 4, Durmukha year, Śaka 1278 (November 10, 1356 CE).
+@@TOPIC: Editor’s Preface (Bhūmikā — 1935 CE) & Restored Verses 28–30
+@@PARA: 2
+@@SA: भूमिका।
+@@SA: श्रीपूज्यपादपितृसंगृहीतपुस्तकेषु तेषां निधनात्पश्चान्मया श्रीनृसिंहनन्दननारायणपण्डितरचिताया गणितकौमुद्या एकाशुद्धा हस्तलिखतप्रतिः प्राप्ता। लुप्तप्रायस्य सुतरां कुत्राप्यमुद्रितपूर्वस्य गणितकौमुदीग्रन्थस्यायं प्रथमप्रकाशनावसरः। तत्प्रकाशनं सरस्वती–भवनद्वारा सञ्जायते।
+@@SA: एतद्विषयरसिकसज्जनानुरोधेन अस्य ग्रन्थस्य श्रेढीव्यवहारपर्यन्तस्य प्रथमभागस्य प्राकाश्यं तावन्मया कृतम्। द्वितीयभागे सग्रन्थपरिचयं प्राक्कथनादिकं यथावसरं प्रकटीकरिष्यते।
+@@SA: नेपालराज्यसरस्वतीसदनाद्गणितकौमुद्या एका प्रतिलिपिरस्मिन् वर्षे प्राप्ता। सा मन्निकटवर्त्तिप्रतिलिपिसमाना। अस्य मुद्रितप्रथमभागस्य २२ पृष्ठे २७ श्लोकमनु प्रेसकर्मचारिणाऽसावधानतया यत् २८, २९, ३० श्लोकत्रयात्मकं पत्रं विनष्टं तत्रस्थास्ते श्लोकत्रयोऽमी यथास्थानं निवेशनीयाः अधोलिखिताः।
+@@SA: यूथं मत्तद्विपानां हरिपरुषरवैर्भीषणैर्भीतमास्मा—
+@@SA: द्यूथाद्यातौ दलांघ्री गिरिकटकतरं मूलदिग्भागहीनः।
+@@SA: पञ्चांशः कच्छदेशं मदमुदितमनाः पञ्चभिर्हस्तिनीभि—
+@@SA: र्नागः पञ्चाननेन प्रधनवति सखे ते कियन्तः करीन्द्राः॥२८॥
+@@SA: न्यास । ४१ ५१ । दृश्यम् ६। जाताः किरणः १००।
+@@SA: ऋणस्वांशजातौ न्यासः। १ १। मू. १। दृश्यम् २५। जातो
+@@SA: राशिः ३६।
+@@SA: अपि च—
+@@SA: पारावतव्रजदलं कुतुकी मुमोच
+@@SA: शेषत्रिभागयुगशेषचतुर्थभागम्।
+@@SA: मूलाङ्गभागरहितं च दशावशिष्टा
+@@SA: दृष्टा भुविप्रवद ते खगगाः कति स्युः॥२९॥
+@@SA: न्यासः। स्वां. १२। शे. १४। मू. १६। दृश्यम् १०। जाताः पारावताः ३६॥
+@@SA: ऋणशेषमूलजातौ न्यासः।१˙ १˙ ४˙ । मू. २। दृश्यम् १८। जातो राशिः ३६।
+@@SA: अपि च —
+@@SA: संख्येऽसंख्य बलात्कलिङ्गनृपतेस्तम्बेरमाणं दलं
+@@SA: सत्र्यंशं गदया व्यपोथयदथो भीमश्चपेटायुधः।
+@@SA: तद्विश्लेषरसांशकं रसहतं मूलार्कभागोनितं
+@@SA: पञ्चोन्मीलितदन्तपादसुकराः स्युस्ते कतीभाः सखे॥३०॥
+@@SA: न्यासः। २१ १२१ ६१। मू. १२१। दृश्यम् ५। जाता गजाः १४४।
+@@SA: अथ धनांशविमूलजातौ न्यासः। ३१ ४१ १२१। मू. १ दृश्यम् १४। जातो राशिः ३६।
+@@SA: अस्य ग्रन्थस्य रचनाकालो नारायणपण्डितेन स्वयमेव लिखितस्तद्यथा
+@@SA: गजनगरविमितशाके दुर्मुखवर्षे च वाहुले मासि।
+@@SA: धातृतिथौ कृष्णदले गुरौ समाप्तिं गतं गणितम्॥
+@@SA: अन्ते नान्यादृशं ग्रन्थस्यास्य प्रकाशनप्रकारमालोक्य कथमपि मदीयोपपत्यादि सहितस्यास्य प्रकाशनव्यापारे ससाहसं प्रवर्त्तमानो गुणैकपक्षपातिनोगणका एव संशोधयितुं प्रयतेरन्निति मत्वा तानेव सानुनयमेतद्ग्रन्थोपरि शुभदृष्टिदानाय मुहुर्मुहुरभ्यर्थये। यतो नातिशुद्धमेकमेवादर्शपुस्तकमवलम्ब्यास्य ग्रन्थस्य संशोधनं सम्पादनं च मया कृतम्।
+@@SA: एतत्सम्पादनं हि—
+@@SA: ईदृशं तादृशंचास्ति जल्पनेनेति किं फलम्।
+@@SA: विद्यारत्नविदामग्रे व्यक्तदोषगुणं स्वयम्॥
+@@SA: खजुरी,
+@@SA: बनारस क्याण्ट। } पद्माकर द्विवेदी।
+@@SA: २४-४-३५
+@@SA: श्रीजानकीवल्लभो विजयते।
+@@EN: Padmākara Dvivedī’s Sanskrit preface (Bhūmikā, Khajuri, Benares Cantt., 24 April 1935): explains that he discovered a manuscript of Nārāyaṇa Paṇḍita’s rare, previously unprinted Gaṇitakaumudī among his late father Sudhākara Dvivedī’s papers and collated it with a copy from the Nepal Darbar Library. Restores three poetic quadratic word-problem verses (vv. 28–30: elephant herd = 100, pigeons = 36, Kalinga war elephants = 144) lost during printing on p. 22, and cites Nārāyaṇa’s completion chronogram: gaja (8) - naga (7) - ravi (12) = Śaka 1278, Durmukha year, Kārttika Kṛṣṇa 4, Thursday (= November 10, 1356 CE).
+@@NOTE: Chronogram: गजनगरविमितशाके = Śaka 1278 (1356 CE). Author’s father: Narasiṁha (Nṛsiṁha).
+
+=== CHAPTER 2 ===
+@@META_SA: मङ्गलाचरणम् एवं परिभाषा (श्लो. १–११½)
+@@META_IAST: Maṅgalācaraṇa & Paribhāṣā (vv. 1–11½)
+@@META_EN: Invocation, Decimal Place-Value Names & Classical Metrology
+@@META_DATE: Prakīrṇakavyavahāra · Introductory Definitions
+@@TOPIC: Invocation, Decimal Place-Value Names & Classical Metrology
+@@PARA: 1
+@@SA: अथ
+@@SA: गणितकौमुदी।
+@@SA: नत्वेशं गणितार्णव–
+@@SA: वर्धनहेतुं तमोनुदं विमलाम्।
+@@SA: बहुजनचकोरजीवन–
+@@SA: संपत्तिं गणितकौमुदीं वक्ष्ये॥१॥
+@@EN: Opening benedictory verse (v. 1): bowing to Śiva, Nārāyaṇa announces the Gaṇitakaumudī (“Moonlight of Mathematics”) that swells the ocean of calculation and dispels darkness. Verses 2–3 enumerate the 18 decimal place-value names in powers of 10 from eka (10⁰) up to parārdha (10¹⁷).
+@@NOTE: Prakīrṇakavyavahāra · Introductory Definitions
+@@NOTE: Opens with a poetic salutation to Śiva and the Gaṇitakaumudī (“Moonlight of Mathematics”, v. 1), then codifies Nārāyaṇa’s full metrological and positional system (vv. 2–11½): 18 decimal place-value names from eka (1) to parārdha (10¹⁷); currency (20 kapardikās = 1 kākiṇikā, 4 kākiṇikās = 1 paṇa, 12 paṇas = 1 dramma, 36 drammas = 1 niṣka); weight units (guñjā, māṣa, suvarṇa/karṣa, pala, tulā, valla, gadyāṇa); linear and land area units (24 aṅgulas = 1 hasta, 10 hastas = 1 daṇḍa, 800 daṇḍas = 1 krośa, 4 krośas = 1 yojana; 20×20 daṇḍa square = 1 nivartana); cubic stone & grain measures (ghanahasta = 24³ aṅgulas³, dṛṣatkara = 24×16×16 aṅgulas³, pādikā = 216 = 6³ aṅgulas³, 16 pādikās = 1 kuḍava, 20 kuḍavas = 1 khārī = 5 Bhāskara Māgadha khārīs); and time (60 ghaṭikās = 1 day, 30 days = 1 month, 12 months = 1 year).
+@@TOPIC: Maṅgalācaraṇa & Paribhāṣā (vv. 1–11½) — Rule & Worked Examples (§2)
+@@PARA: 2
+@@SA: अथ परिभाषा।
+@@SA: स्थानान्येकं दश शतमथो सहस्रायुते लक्षम्।
+@@SA: प्रयुतमनु कोटिरर्बुदसरोजखर्वाण्यनु निखर्वम्॥२॥
+@@SA: तदनु महाब्जं शङ्कः
+@@SA: पारावारान्त्यमध्यानि।
+@@SA: तस्मात् परार्धमिति दश–
+@@SA: गुणोत्तराणि क्रमेण संज्ञानि॥३॥
+@@SA: नखमितकपर्दिकाभिः
+@@SA: काकिणिका चतसृभिः पणस्ताभिः।
+@@SA: द्वादशभिस्तैर्द्रम्म–
+@@SA: स्तैः षड्वर्गोन्मितैर्निष्कः॥४॥
+@@SA: आहुस्तुला–शतांशः
+@@SA: पलं पलाङ्घ्रिं तु कर्षसंज्ञं च।
+@@SA: तमपि सुवर्णं तन्नृप–
+@@SA: भागं माषं तदिषुलवं गुञ्जाम्॥५॥
+@@SA: बल्लो भवेत् त्रिगुञ्जो
+@@SA: गद्याणो वल्लकैस्तु षोडशभिः।
+@@SA: हस्तोऽङ्गुलैश्चतुर्भिः
+@@SA: षड्गुणितैर्दशकरो भवेद् दण्डः॥६॥
+@@SA: दण्डाष्टशतं क्रोश–
+@@SA: स्तैः क्रोशैर्योजनं चतुर्भिश्च।
+@@SA: समचतुरस्रं विंशति–
+@@SA: दण्डभुजं तुल्यकर्णकं क्षेत्रम्॥७॥
+@@SA: एतन्निवर्त्तनं स्यात्
+@@SA: समदण्डचतुःशती कोष्ठम्।
+@@SA: हस्तोन्मितविस्तारा–
+@@SA: यामोच्छ्रायैः करोन्मितैर्गणकाः॥८॥
+@@SA: घनहस्तमानमाहु–
+@@SA: र्नियतं तद् द्वादशास्त्रं यत्।
+@@SA: सिद्धनृपभूप २४।१६।१६ संख्या–
+@@SA: ङ्गुलोन्मितैर्दैर्घ्यविस्तरोच्छ्रायैः॥९॥
+@@SA: मानं दृषत्करस्य हि
+@@SA: १घनहस्ते तौ च साङ्घ्री २१४ स्तः।
+@@SA: २खारी विंशतिकुडवा
+@@SA: कुडवनृपांशेन पादिका ज्ञेया॥१०॥
+@@SA: रसशशिनयनघनाङ्गुल–(२१६)
+@@SA: मितिर्भवेत् पादिकायाश्च।
+@@SA: घटिकापष्टिर्द्युनिशं
+@@SA: मासस्तत्त्त्रिंशता तु तैर्मासैः॥११॥
+@@SA: वर्षं द्वादशभिः स्या–
+@@SA: दिति परिभाषोदिता गणिते॥११ ऽऽ॥
+@@SA: इति परिभाषा।
+@@EN: Currency, weight, length, area, volume, and time definitions (vv. 4–11½): 20 cowries = 1 kākiṇikā, 4 kākiṇikās = 1 paṇa, 12 paṇas = 1 dramma, 36 drammas = 1 niṣka; 1 tulā = 100 palas, 1 pala = 4 karṣas/suvarṇas, 1 suvarṇa = 16 māṣas, 1 māṣa = 5 guñjās; 1 hasta = 24 aṅgulas, 1 daṇḍa = 10 hastas, 1 nivartana = 20×20 daṇḍas; 1 ghanahasta = 24³ aṅgulas³, 1 dṛṣatkara = 24×16×16 aṅgulas³ (so 1 ghanahasta = 2¼ dṛṣatkaras), 1 pādikā = 216 (= 6³) aṅgulas³, 1 khārī = 20 kuḍavas = 320 pādikās = 5 cubic hastas.
+
+=== CHAPTER 3 ===
+@@META_SA: अभिन्नपरिकर्माष्टकम् (श्लो. १२–२५)
+@@META_IAST: Abhinna-Parikarmāṣṭaka (vv. 12–25)
+@@META_EN: Eight Fundamental Arithmetic Operations on Whole Numbers
+@@META_DATE: Prakīrṇakavyavahāra · Integer Arithmetic
+@@TOPIC: Eight Fundamental Arithmetic Operations on Whole Numbers
+@@PARA: 1
+@@SA: अथाभिन्नपरिकर्माष्टकम्।
+@@SA: तत्र संकलितव्यवकलितयेाः करणसूत्रं गीत्यर्धम्।
+@@SA: स्वस्थाने समजात्यो–
+@@SA: र्योगः कार्यो वियोगश्च॥१२॥
+@@SA: उद्देशकः।
+@@SA: स्तम्बेरमा जलधयो विषया महीध्राः
+@@SA: पञ्चेन्दवो जिनगुणा रसबाहवश्च।
+@@SA: द्रम्माः सनिष्कयुगलाः कथयाश्चमीषां
+@@SA: योगं च तेष्वपकृतेष्वयुताच्च शेषम्॥१॥
+@@SA: अत्र समजात्योर्योगं कृत्वेति द्रम्मान् कृत्वा स्वस्थाने न्नासः। ८।४।५।७।१५।३२४।२६।७२
+@@SA: एतेषां योगे जाता द्रम्माः ४६१। एतेष्वयुताच्छोधितेषु जातं शेषम् ९५३९॥
+@@SA: इति संकलितव्यवकलिते।
+@@EN: Addition & Subtraction rule (v. 12): add or subtract like-denominated quantities in their respective decimal columns. Worked example (v. 1): converts elephants (8), oceans (4), senses (5), mountains (7), 15, 324, 26 drammas plus 2 niṣkas (= 72 drammas) to sum 461 drammas, leaving 9,539 when subtracted from 10,000. Accompanied by Padmākara Dvivedī’s Sanskrit algebraic proof (upapatti) and textual apparatus in the expandable Footnotes panel.
+@@NOTE: Prakīrṇakavyavahāra · Integer Arithmetic
+@@NOTE: Systematically teaches the eight classical integer operations (parikarmāṣṭaka) with concise Āryā rules and numerical examples: addition & subtraction by place value (v. 12); multiplication via the sliding door-junction method (kapāṭasandhi), additive splitting, place-value splitting, and factor splitting (vv. 13–15); division with common-factor cancellation and a forward reference to Nārāyaṇa’s integer factorization chapter Bhāgādāna (v. 16); squaring via place-value expansion, (a+b)(a−b)+b², sum of first n odd numbers 1+3+…+(2n−1)=n², and (a−b)²+4ab (vv. 17–18); digit-by-digit square root extraction (vv. 19–20); cubing via binomial expansion and additive/arithmetic-progression identities (vv. 21–23); and cube root extraction (vv. 24–25).
+@@APP: [Padmākara Dvivedī — Algebraic Proof (Upapatti) & Editorial Notes]
+@@APP: १ घनहस्ताङ्गुलानि= २४×२४×२४। दृशत्कराङ्गुलानि=२४×१६×१६ एकघनहस्ते दृषत्करमानम्= २४×२४×२४२४×२६×२६ =९४= २१४
+@@APP: २ पादिकाया घनफलमङ्गुलात्मकम् = २१६ = ६३,हस्तात्मकम् =६३२४३ =१४३=१६४ एकस्यां खार्यां पादिकासंख्या = १६x२० = ३२०, अतः खार्या घनफलम् =३२०६४ = ५ । एतेनाऽत्रोक्ता खारी भास्करोक्ताभिः पञ्चभिर्मागधखारीभिः समेति प्रतीयते।
+@@TOPIC: Multiplication (Guṇana · vv. 13–15)
+@@PARA: 2
+@@SA: गुणने करणसूत्रमार्यात्रयम्।
+@@SA: गुण्यस्याऽधो गुणकं
+@@SA: विन्यस्य कपादसन्धिविधिनैव।
+@@SA: गुण्यान्त्यं गुणकेना–
+@@SA: हन्यादुत्सार्थ पृथगेव॥१३॥
+@@SA: गुणखण्डैर्वा गुण्यो
+@@SA: रूपविभागाहतो युतिस्तु फलम्।
+@@SA: स्थानविभागैर्गुणितः
+@@SA: स्वस्थानयुतः फलं वाऽपि॥१४॥
+@@SA: भक्तो येन विशुध्यति
+@@SA: तेन च लब्ध्याहतः फलं वा स्यात्।
+@@SA: गुणगुण्ययोरभेद–
+@@SA: स्तथैव गुण्याहते गुणके॥१५॥
+@@SA: उदाहरणम्।
+@@SA: पश्चमहीधरनयनप्रमिता धृतिसगुणाः कति ते स्युः।
+@@SA: रूपस्थानविभागजखण्डे विगुणजं तथाऽपवर्तनजम्॥२॥
+@@SA: न्यासः। गुण्यः २७५। गुणकः १८। गुणिते जातम् ४९५०। अथ गुणकस्य रूपविभागे खण्डे ७।११ आभ्यां गुण्ये गुणिते जाते १९२५। ३०२५। स्वस्थानयुते जातं तदेव ४९५०। गुणकस्य स्थानविभागे खण्डे १।८ आभ्यां गुण्ये गुणिते जातम् २७५।२२०० स्वस्थानयुते जातं तदेव ४९५०। अथ वा गुणकः १८ त्रिर्भिभक्तो लब्धम् ६। एभिस्त्रिभिश्च गुण्ये गुणिते जातं तदेव ४९५०। अत्र गुणकगुण्ययोरभेदः। यदि गुण्यस्य गुणकत्वं तदा गुणकस्य गुण्यत्वमिति। यथा त्रिगुणेषु पञ्चसु पञ्चदश तथा पञ्चगुणेषु त्रिषु पञ्चदशैव। एवं सर्वत्र गुणकारविधिः।
+@@EN: Multiplication methods (vv. 13–15): (1) sliding door-junction method (kapāṭasandhi), (2) additive splitting of the multiplier (e.g., 18 = 7 + 11 → 275×7 + 275×11 = 4,950), (3) decimal place-value splitting (18 → 10 and 8), and (4) factor splitting (18 = 3×6), plus commutativity of multiplication (a × b = b × a).
+@@TOPIC: Division (Bhāgahāra · v. 16)
+@@PARA: 3
+@@SA: भागहारे करणसूत्रमार्या।
+@@SA: भाज्यादन्त्याद् हारः
+@@SA: शुध्यति येनाहतः फलं तत् स्यात्।
+@@SA: अपवर्त्त्य भाज्यहारौ
+@@SA: केनापि समेन वा विभजेत्॥१६॥
+@@SA: उदाहरणम्।
+@@SA: पूर्वगुणनफलस्य भजनार्थं न्यासः। भाज्यः ४९५०। भाजकः १८। भागे हृते जातम् २७५। अथ वा भाज्यभाजकौ नवभिरपवर्त्तितौ ५५०।२ भागे हृते जातम् २७५। * हारोत्पत्तिः पुरतो भागादाने वक्ष्ये।
+@@SA: इति गुणनभजने।
+@@EN: Division rule (v. 16): divide from the highest decimal place of the dividend, optionally cancelling a common factor first (e.g., 4950 ÷ 18 = 550 ÷ 2 = 275). Nārāyaṇa notes that systematic divisor/factor discovery (hārotpatti) will be taught later in Chapter 11 (Bhāgādāna). Accompanied by Padmākara Dvivedī’s Sanskrit algebraic proof (upapatti) and textual apparatus in the expandable Footnotes panel.
+@@APP: [Padmākara Dvivedī — Algebraic Proof (Upapatti) & Editorial Notes]
+@@APP: * हारोत्पत्तिर्नामाऽपवर्तनान्वेषणप्रकारः। भागादानाख्य एकादशो व्यवहारोऽस्य यत्र निर्दिष्टसंख्याया गुण्यगुणकभावापन्ना दृढा अङ्काः पृथक क्रियन्ते।
+@@TOPIC: Squaring (Varga · vv. 17–18)
+@@PARA: 4
+@@SA: वर्गे करणसूत्रम्।
+@@SA: सदृशद्विविधो वर्गः
+@@SA: स्थाप्योऽन्त्यकृतिर्द्विसङ्गुणान्त्यगुणाः।
+@@SA: स्वस्वोपरि च परेऽङ्का–
+@@SA: स्त्यत्त्कान्त्याङ्कान् मुहुः समुत्सार्थ॥१७॥
+@@SA: अथवाऽभीष्टयुतोनित–
+@@SA: राशिवधोऽभीष्टवर्गयुग्वर्गः।
+@@SA: रूपा१द्द्व्युत्तरपदयुति–
+@@SA: रन्त२रकृतियुग् वधश्चतुर्गुणितः॥१८॥
+@@SA: उदाहरणम्।
+@@SA: एकादिकानां वद मे नवानां
+@@SA: सखे दशानां च ससप्तकानाम्।
+@@SA: सपञ्चवर्गद्विशतीयुतस्य
+@@SA: वर्गान् पृथक् चेदयुतस्य वेत्सि॥६॥
+@@SA: न्यासः १।२।३।४।५।६।७।८।९।१७।१०२२५
+@@SA: प्रकारैर्जाता वर्गाः १।४।९।१६।२५।३६।४९।६४।८१।२८९।१०४५५०६२५।
+@@SA: इति वर्गः।
+@@EN: Squaring rules (vv. 17–18): product of two equal numbers; digit-by-digit place-value expansion; (a+b)(a−b) + b²; sum of the first n odd integers 1 + 3 + … + (2n−1) = n²; and (a−b)² + 4ab = (a+b)². Computes squares of 1–9, 17 (289), and 10,225 (104,550,625). Accompanied by Padmākara Dvivedī’s Sanskrit algebraic proof (upapatti) and textual apparatus in the expandable Footnotes panel.
+@@APP: [Padmākara Dvivedī — Algebraic Proof (Upapatti) & Editorial Notes]
+@@APP: १ रूपाद् रूपमारभ्य द्व्युत्तराणां संख्यानां पदप्रमितानां युतिः पदवर्गः स्यादित्यर्थः। आदि= १, चयम्= २. गच्छम्= प, अत्र 'व्येकपदघ्नचयो मुखयुक् स्या' दित्यादिना श्रेढीफलमानीतं सत् पदवर्गसमं भवतीति सुगमोपपत्तिः। तद्यथा १+३+५+७+...... +प। एषां योगः = यो =प२ [ २ आदि + ( प - १) च] =प२ [२ × १+( प - १) २] = प२[२+२ प-२] =प२× २प =प२
+@@APP: २. यस्य वर्गः कर्तव्योऽस्ति तस्यातुल्यं खण्डद्वयं कृत्वा खण्डान्तरवर्गे खण्डयोश्चतुर्गुणिते वधे योजिते सति तस्य वर्गः स्यादित्यर्थः।
+@@TOPIC: Square Root (Vargamūla · vv. 19–20)
+@@PARA: 5
+@@SA: अथ वर्गमूले सूत्रम्।
+@@SA: विषमं सममित्यन्त्याद्
+@@SA: विषमाद्वर्गं त्यजेद् द्विगुणितेन।
+@@SA: मूलेन समं विभजेत्
+@@SA: तदाद्यविषमात् त्यजेच्च लब्धकृतिम्॥१९॥
+@@SA: लब्धं द्विघ्नं पङ्क्त्यां
+@@SA: विन्यस्य च तान् समुत्सार्य।
+@@SA: पुनरपि विभजेदेवं
+@@SA: पङ्क्त्यङ्कदलं प्रजायते मूलम्॥२०॥
+@@SA: उदाहरणम्।
+@@SA: पूर्ववर्गाणां मूलार्थं न्यासः। १।४।९।१६।२५।३६|४९।६४।८१।२८९।१०४५५०६२५। लब्धानि यथा क्रमेण मूलानि १।२।३।४|५।६।७।८।६।१७।१०२२५।
+@@SA: इति वर्गमूलम्।
+@@EN: Square-root algorithm (vv. 19–20): mark alternating odd (viṣama) and even (sama) decimal places from right to left; subtract the largest square from the leftmost odd group, double the root into the working row (paṅkti), divide the next even digit, subtract the quotient’s square from the next odd place, and halve the final working row.
+@@TOPIC: Cubing (Ghana · vv. 21–23)
+@@PARA: 6
+@@SA: अथ घने करणसूत्रमार्यात्रयम्।
+@@SA: त्रिसदृशहतिर्घनः स्यात्
+@@SA: स्थाप्योऽन्त्यघनोऽन्त्यपूर्वयोर्वर्गौ।
+@@SA: त्रिगुणावाद्यन्त्यगुणौ
+@@SA: क्रमशः स्थानान्तरेण संयुक्तः॥२१॥
+@@SA: आदिघनश्च घनः स्या–
+@@SA: दन्त्यस्याव्यवहितस्थ राशेश्च।
+@@SA: एकादिचयेनान्त्यो
+@@SA: ऽन्त्यन्निहतोऽथ वैकयुग्युतश्च घनः॥२२॥
+@@SA: त्रिघ्नो राशिः खण्ड–
+@@SA: द्वयाहतः खण्डघनयुतियुतो वा।
+@@SA: राशेर्मूलस्य घन–
+@@SA: स्तद्वर्गो घनसमो भवति॥२३॥
+@@SA: उदाहरणम्।
+@@SA: एकादिकानां च पृथग् नवाना–
+@@SA: मष्टादशानामपि षद्कृतेश्च।
+@@SA: घनं च षष्ट्येकयुतत्रिशत्या
+@@SA: वदाऽऽशु सप्ताधिकपञ्चशत्याः॥४॥
+@@SA: न्यासः १।२।३।४।५।६।७।८।९।१८।३६।३६१।५०७।
+@@SA: जाता घनाः १।८।२७।६४।१२५|२१६।३४३।५१२।७२९।५८३२।४६६५६।४७०४५८८१।१३०३२३८४३।
+@@SA: इति घनः।
+@@EN: Cubing rules (vv. 21–23): product of three equal factors; binomial place-value expansion a³ + 3a²b + 3ab² + b³; arithmetic-progression formula; 3ab(a+b) + a³ + b³; and (√n)³ squared = n³. Computes cubes of 1–9, 18 (5,832), 36 (46,656), 361 (47,045,881), and 507 (130,323,843). Higher Homogeneous Equalities (v. 58): six families solving x²+y², (x+y)², or xy equal to x³+y³ or (x+y)³ by scaling (a, b) by the appropriate ratio of homogeneous forms. Accompanied by Padmākara Dvivedī’s Sanskrit algebraic proof (upapatti) and textual apparatus in the expandable Footnotes panel.
+@@APP: [Padmākara Dvivedī — Algebraic Proof (Upapatti) & Editorial Notes]
+@@APP: 'चतुर्गुणस्य घातस्य युतिवर्गस्य चान्तरम्' इत्येतत्पद्यवैपरीत्येनैतदुपपद्यते। तद्यथा। कल्प्यते कस्याऽपि राशेरतुल्यं खण्डद्वयं या. का। तदा राशिवर्गः=रा२ = (या + का)२=या२ + २ याका + का२=या२ + श्याका - ४याका + का२ + ४याका = (या - का)२ + ४याका।
+@@TOPIC: Cube Root (Ghanamūla · vv. 24–25)
+@@PARA: 7
+@@SA: अथ घनमूले सूत्रम्।
+@@SA: घनमघने द्वे च घना–
+@@SA: दन्त्याद् घनतो घनं विशोध्य पदम्।
+@@SA: अन्यत्र न्यस्याऽस्य च
+@@SA: पदस्य कृत्या त्रिसङ्गुणया॥२४॥
+@@SA: विभजेत् तदादिमाप्तं
+@@SA: स्थाप्य तदादौ पृथक् च तद्वर्गम्।
+@@SA: त्रिगुणान्त्यघ्नं जह्यात्
+@@SA: तत्पूर्वघने च लब्धिधनम्॥१५॥
+@@SA: उदाहरणम्।
+@@SA: पूर्वधनानां मूलार्थं न्यासः। १।८।२७।६४।१३५।२१६।३४३। ५१२।७२९।५८३२।४६६५६।४७०४५८८१।१३०३२३८४३।
+@@SA: जातानि यथाक्रमं घनमूलानि १।२।३।४।५।६।७।८।९।१८।३६।३६१।५०७।
+@@SA: इति घनमूलम्।
+@@SA: एवमष्टाऽभिन्नपरिकर्माणि।
+@@EN: Cube-root algorithm (vv. 24–25): group digits in threes (one cubic ghana place followed by two non-cubic aghana places from right to left), subtract the largest cube from the highest ghana group, divide the next digit by 3r², subtract 3rq² from the second aghana place, and subtract q³ from the next ghana place.
+
+=== CHAPTER 4 ===
+@@META_SA: भिन्नपरिकर्माष्टकम् एवं शून्यपरिकर्माणि (श्लो. २६–३०)
+@@META_IAST: Bhinna-Parikarmāṣṭaka & Śūnya-Parikarma (vv. 26–30)
+@@META_EN: Fraction Reduction, Fraction Arithmetic & Operations with Zero
+@@META_DATE: Prakīrṇakavyavahāra · Fractions & Zero
+@@TOPIC: Fraction Reduction, Fraction Arithmetic & Operations with Zero
+@@PARA: 1
+@@SA: अथ भिन्नपरिकर्माष्टकम्।
+@@SA: तत्रादावंशसवर्णनम्। तत्रापि भागजात्यादौ सूत्रम्।
+@@SA: समहृतहरसङ्गुणिता–
+@@SA: वन्योन्यांशच्छिदौ समच्छित्त्यै।
+@@SA: अहरे हारो रूपं
+@@SA: प्रभागके हरवधस्तथांशवधः॥२६॥
+@@SA: भागगणं रूपेषु
+@@SA: स्वर्णं कुर्याद् इराभिगुणितेषु।
+@@SA: आद्यच्छिदधिच्छिद्घ्नः
+@@SA: स्वांशयुगूनश्च स्वहरत्हताऽऽद्यंशाः॥२७॥
+@@SA: भागजातावुद्देशकः।
+@@SA: द्व्यब्ध्यङ्गार्कलवानां सदृशच्छेदा भवन्ति कथमेषाम्।
+@@SA: त्र्यंशौ त्रयः शरांशा रूपाणि च पञ्च कथमेषाम्॥५॥
+@@SA: न्यासः। १२ १४ १६ ११२। जाताः समच्छेदाः ६१२ ३१२ २१२ ११२ । न्यासः । २३ ३५ ५१ जाताः समच्छेदाः १०१५ ९१५ ७५१५
+@@SA: अथ भागप्रभागजातावुदाहरणम्।
+@@SA: निष्कत्र्यंशयुगस्य षड्लवदलं तत्पञ्चमांशत्रयं
+@@SA: तस्याऽष्टांशनवांशषोडशलवः केनाऽपि लुब्धेन च।
+@@SA: कस्मैचिल्लघुमार्गणाय स भृशं संप्रार्थितेनादराद्
+@@SA: दत्तस्तन्मितिमाशु कोचिद वद प्रौढः प्रभागेऽसि चेत्॥६॥
+@@SA: न्यासः । ११ । २३ । २६ । १२ । ३५ । १८ । १९ । ११६लब्धो वराटकः १।
+@@SA: भागानुबन्धभागापवाहयोरुदाहरणम्।
+@@SA: रूपत्रयं पञ्चलवाधिकं च
+@@SA: त्रिभिश्च षट्सप्तलवैर्युतानि।
+@@SA: त्र्यंशोनिते द्वे कथयाशु पञ्च
+@@SA: व्यङ्घ्रीणि भो वेत्ति सवर्णनं चेव॥७॥
+@@SA: न्यासः। ३१५। ६३७ सवर्णिते जातम् १६५। ४५७।
+@@SA: न्यासः । २१३ । ५१४ सवर्णिते. जातम् ५३ । १९४
+@@SA: स्वांशानुबन्धस्वांशापवाहयोरुदाहरणम्।
+@@SA: अङ्घ्रिःस्वत्रिलवाधिको निजशरांशाढ्योऽथ सप्तांशकः।
+@@SA: सस्वाङ्घ्रिः स्वषंडशयुग् वद सखे कीदृक् सवर्णक्रमः॥
+@@SA: स्वार्धोनौ त्रिलवौ निजाङ्घ्रिरहितौ पञ्चांशकाः षट् च ते।
+@@SA: स्वाङ्गांशेन विवर्जिताः स्वविनवांशाः सप्त भो वेत्सि चेत्॥८॥
+@@SA: न्यासः १ ४ १ ३ १ ५ १ ७ १ ४ १ ६ सवर्णिते जातम् २ ५ | ४ २४ |
+@@SA: द्वितीयोदाहरणे न्यासः। २ ३ १ २ १ ४ ६ ५ १ ६ ७९ सवर्णिते जातम् १ ४ | २ ९ |
+@@SA: एवं सर्वत्र।
+@@SA: इति सवर्णनजातिषट्कम्।
+@@EN: Six classes of fraction reduction (savarṇana-jātiṣaṭka, vv. 26–27): reducing to a common denominator (1/2, 1/4, 1/6, 1/12 → 6/12, 3/12, 2/12, 1/12), multiplying compound fractions of fractions (yielding 1 cowry from nested fractions of a niṣka!), converting mixed numbers a ± b/c, and nested fractional augmentation/reduction a(1 ± b/c).
+@@NOTE: Prakīrṇakavyavahāra · Fractions & Zero
+@@NOTE: Covers the six classical classes of fraction reduction (savarṇana-jātiṣaṭka: simple common denominator, compound fractions of fractions, fractional addition/subtraction to integers, and nested self-fraction augmentation/reduction, vv. 26–27), followed by addition, subtraction, multiplication, division (by inverting the divisor), squaring, cubing, and root extraction of fractions (vv. 28–29). Concludes the parikarma section with arithmetic of zero (v. 30): a ± 0 = a, a × 0 = 0, 0² = 0, √0 = 0, 0³ = 0, ∛0 = 0 — with Nārāyaṇa explicitly noting that division by zero (khahara) is omitted from Pāṭīgaṇita because it does not occur in ordinary commerce, and is treated instead in his algebraic treatise Bījagaṇitāvataṁsa.
+@@TOPIC: Fraction Addition & Subtraction
+@@PARA: 2
+@@SA: अथ भिन्नसङ्कलितव्यवकलितयोः सूत्रम्।
+@@SA: सदृशच्छेदांशानां
+@@SA: प्राग्वत् संयोजनं वियोगो वा।
+@@SA: उदाहरणम्।
+@@SA: तिथ्यङ्गदिग्रामलवान् सखे मे
+@@SA: संपीड्य सर्वान् वद कोविदाशु।
+@@SA: तानेव रूपाच्च विशोध्य किं स्या—
+@@SA: च्छेषं विभिन्नेऽस्ति परिश्रमश्चेत् ॥९॥
+@@SA: न्यासः। १ १५ , १ ६ , ११०, १ ३ योगे जातम् १३ एतान् रूपाद्
+@@SA: विशोध्य जातम् १ ३ ।
+@@SA: इति भिन्नसङ्कलितव्यवकलिते।
+@@EN: Fraction addition & subtraction: after reducing to a common denominator, add or subtract numerators as with whole numbers (1/15 + 1/6 + 1/10 + 1/3 = 2/3, and 1 − 2/3 = 1/3).
+@@TOPIC: Multiplication (Guṇana · vv. 13–15)
+@@PARA: 3
+@@SA: अथ भिन्नगुणने सूत्रम्।
+@@SA: छेदवधेन विभक्तो–
+@@SA: ऽशंवधो भिन्ने फलं गुणने॥२८॥
+@@SA: उदाहरणम्।
+@@SA: सत्र्यंशरूपाणि सखे चतुर्भिः साष्टांशकैः पञ्च हतानि किं स्यात्।
+@@SA: द्वौ पञ्चमांशापचितौ विनिघ्नौ त्र्यंशद्वयाढ्येन च रूपकेण॥१०॥
+@@SA: न्यासः। गुणकः ३३ ८ गुण्यः १३ ३ । गुणिते जातं २२ १ ।
+@@SA: न्यासः ५ ३ । ९ ५ फलम् ३१ ।
+@@SA: इति भिन्नगुणनम्।
+@@EN: Fraction multiplication (v. 28): multiply numerators together and divide by the product of denominators ((a/b)×(c/d) = ac/bd). Worked examples: (33/8)×(13/3) = 143/8 (printed 22/1 error in MS) and (5/3)×(9/5) = 3.
+@@TOPIC: Division (Bhāgahāra · v. 16)
+@@PARA: 4
+@@SA: अथ भिन्नभागहारे सूत्रम्।
+@@SA: कृत्वा भाजकराशे–
+@@SA: र्हरलवपरिवर्त्तनं विधिः प्राग्वत्।
+@@SA: उदाहरणम्। पूर्वगुणनफलानां स्वगुणच्छेदानां न्यासः
+@@SA: ३३ ८ , २२ १ । ५ ३ , ३ १ । भागे गृहीते जातौ गुण्यौ ५१ ३ । १४ ५
+@@SA: इति भिन्नभागहारः।
+@@EN: Fraction division: invert the numerator and denominator of the divisor and multiply as before ((a/b) ÷ (c/d) = (a/b) × (d/c)).
+@@TOPIC: Squares, Cubes & Roots of Fractions (v. 29)
+@@PARA: 5
+@@SA: अथ भिन्नवर्गादौ सूत्रम्।
+@@SA: कुर्याद् हारांशकयो-
+@@SA: र्वगौ च घनौ पदे तथा प्राग्वत्॥२९॥
+@@SA: उदाहरणम्।
+@@SA: सत्र्यंशपञ्चरूपाणां वर्गं वर्गात् पदं वद।
+@@SA: घनं तस्माद् घनपदं सखे भिन्नं प्रवेत्सि चेत्॥११॥
+@@SA: न्यासः। १६ ३ जातो वर्गः २५६ ९ । अस्माद् वर्गमूलम् ५१ ३ । जातो
+@@SA: घनः ४०९६ २७ । अस्माद् घनमूलम् ५१ ३ । इति भिन्नवर्गादि।
+@@EN: Powers and roots of fractions (v. 29): square, cube, or extract roots of numerator and denominator separately — e.g., (16/3)² = 256/9, (16/3)³ = 4096/27, and their inverse roots = 5⅓.
+@@TOPIC: Arithmetic of Zero (Śūnyaparikarma · v. 30)
+@@PARA: 6
+@@SA: अथ शून्यपरिकर्मसु सूत्रम्।
+@@SA: राशिः खेन युतोनो–
+@@SA: ऽविकृतस्तस्मिँश्च खेन गुणिते खम्।
+@@SA: खस्य वधादौ खं स्यात्
+@@SA: क्षेपसमं खं समायोगे॥३०॥
+@@SA: उदाहरणम्।
+@@SA: किं शून्येन युते शते विरहिते तस्मिंश्च शून्याहते
+@@SA: किं स्याच्छून्यहतं च खं खहृतमप्याचक्ष्व शीघ्रं मम।
+@@SA: किं वर्गं च पदं घनं घनपदं शून्यस्य खे संयुता
+@@SA: अष्टौ कोविद शून्यकर्मणि तव प्रौढिः प्रभूताऽस्ति चेत्॥१२॥
+@@SA: न्यासः। राशिः १००। अयं खेन युत ऊनितोऽविकृत एव जातः १००। न्यासः। १००। अस्मिन् खेन हते जातम्०। खं वाऽनेन हतं जातम्०। खहृतं खम्०। अस्य वर्गः०। वर्गमूलम्०। घनः०। घनमूलम्०। अस्मिन्नष्टौ ८ युक्ता जाताः क्षेपसमाः ८।
+@@SA: अत्र पाटीगणिते खहरे कृते लोकस्य व्यवहृतौ प्रतीतिर्नास्तीत्यतोऽत्र खहरो नोक्तः। अस्मदीये बीजगणिते बीजोपयोगित्वात् तत्र खहरः कथितः।
+@@SA: इति परिकर्माणि समाप्तानि।
+@@EN: Arithmetic of zero (śūnyaparikarma, v. 30): a ± 0 = a, a × 0 = 0, 0² = 0, √0 = 0, 0³ = 0, ∛0 = 0, and 0 + k = k. Nārāyaṇa remarks that division by zero (khahara) is omitted from commercial arithmetic (Pāṭīgaṇita) and reserved for his algebra treatise (Bījagaṇita).
+
+=== CHAPTER 5 ===
+@@META_SA: सङ्क्रमणप्रकरणम् (श्लो. ३१–३६+)
+@@META_IAST: Saṅkramaṇa (vv. 31–36+)
+@@META_EN: Concurrence — Simultaneous Algebraic Identities for Pairs of Numbers
+@@META_DATE: Prakīrṇakavyavahāra · Algebraic Identities
+@@TOPIC: Concurrence — Simultaneous Algebraic Identities for Pairs of Numbers
+@@PARA: 1
+@@SA: अथ सङ्क्रमणे सूत्रम्।
+@@SA: योगो द्विष्ठोऽन्तरयुत–
+@@SA: हीनस्तवर्धितौ च राशी स्तः।
+@@SA: आह्वा कारणस्यास्य च
+@@SA: सङ्क्रमणं सङ्क्रमश्च सङ्क्रामः॥३१॥
+@@SA: उदाहरणम्।
+@@SA: राश्योर्योगे ययोः षष्टिस्त्रियुता वियुतौ नव।
+@@SA: तौ राशी कोविद क्षिप्रं सङ्क्रमं वेत्सि चेद् वद॥१३॥
+@@SA: न्यासः। योगः ६३। वियोगः ९। अनयोर्योगः ७२। अन्तरम् ५४। अनयोरर्धे जातौ राशी ३६।२७।
+@@EN: Basic Concurrence (Saṅkramaṇa, v. 31): given sum S = x+y and difference D = x−y, x = (S+D)/2 and y = (S−D)/2. Example: S = 63, D = 9 → (36, 27).
+@@NOTE: Prakīrṇakavyavahāra · Algebraic Identities
+@@NOTE: Presents seven symmetrical rules of concurrence (saṅkramaṇa) for recovering two unknown numbers x and y from combinations of their sum, difference, product, sum of squares, and difference of squares: (1) x,y = ((x+y) ± (x−y))/2 (v. 31); (2) (x²−y²)/(x∓y) = x±y (v. 32); (3) x+y = √(2(x²+y²) − (x−y)²) (v. 33); (4) given xy and x²−y², apply concurrence to x²y² and x²−y² then take square roots (v. 34); (5) x+y = √((x−y)² + 4xy) and x−y = √((x+y)² − 4xy) (v. 35); (6) x²+y² = (x−y)² + 2xy and x+y = √((x²+y²)+2xy) (v. 36); and (7) x−y = √(2(x²+y²) − (x+y)²). Accompanied by Padmākara Dvivedī’s complete algebraic proofs.
+@@TOPIC: Concurrence Variant Rule (Saṅkramaṇāntara)
+@@PARA: 2
+@@SA: सङ्क्रमणान्तरे सूत्रम्।
+@@SA: वर्गान्तरं तु राश्यो–
+@@SA: र्वियोगभक्तं भवेद् योगः।
+@@SA: योगहृतमन्तरं स्यात्
+@@SA: ताभ्यां सङ्क्रमतो राशी॥३२॥
+@@SA: उदाहरणम्।
+@@SA: चतुःशती कयो राश्योर्दृष्टा वर्गान्तरं सखे।
+@@SA: राश्यन्तरेऽष्टौ योगे वा शतं तौ वद वेत्सि चेत्॥१४॥
+@@SA: न्यासः। राश्योर्वर्गान्तरम् ४००। राश्योरन्तरम् ८। राश्योर्वर्गान्तरे राश्यन्तरहृते जातो राश्योर्योगः ५०। 'योगो द्विष्ठ— 'इति जातौ राशी २९। २१।
+@@SA: पुनर्न्यासः। राश्योर्वर्गान्तरम् ४००। राश्योर्योगः १००। वर्गान्तरं योगहृतं जातमन्तरम् ४। 'योगो द्विष्ठ-' इति जातौ राशी ५२।४८।
+@@EN: Difference-of-squares Concurrence (v. 32): (x²−y²)/(x−y) = x+y and (x²−y²)/(x+y) = x−y, then apply v. 31. Examples: x²−y² = 400 with x−y = 8 → (29, 21); with x+y = 100 → (52, 48).
+@@TOPIC: Concurrence Variant Rule (Saṅkramaṇāntara)
+@@PARA: 3
+@@SA: सङ्क्रमणान्तरे सूत्रम्।
+@@SA: वर्गसमासाद् द्विगुणा–
+@@SA: दन्तरवर्गोनितात् पदं योगः॥३३॥
+@@SA: उदाहरणम्।
+@@SA: वर्गयोगः शतं राश्योरन्तरं द्विमितं ययोः।
+@@SA: तौ राशी शीघ्रमाचक्ष्व जानासि गणितं यदि॥
+@@SA: न्यासः। वर्गयोगः १००। अन्तरम् २। वर्गयोगाद्द्विगुणात् २००। अन्तरवर्गेण ४ ऊनितात् १९६। पदं जातो योगः १४। 'योगो द्विष्ठ— 'इति जातौ राशी ८।६
+@@EN: Sum-of-squares Concurrence (v. 33 / final rule): x+y = √(2(x²+y²) − (x−y)²) and conversely x−y = √(2(x²+y²) − (x+y)²). Example: x²+y² = 100, x−y = 2 → x+y = 14 → (8, 6).
+@@TOPIC: Concurrence Variant Rule (Saṅkramaṇāntara)
+@@PARA: 4
+@@SA: सङ्क्रमणान्तरे सूत्रम्।
+@@SA: वधवर्गो वधः कल्प्यः कृत्योरन्तरमन्तरम्।
+@@SA: ताभ्यां सङ्क्रमतो राशी स्यातां मूले तयोः पृथक्॥३४॥
+@@SA: उदाहरणम्।
+@@SA: वर्गान्तरं ययो राश्योः पञ्चसप्तेन्दवस्तथा।
+@@SA: वधः शतत्रयं वत्स तौ राशी वद वेत्सि चेत्॥
+@@SA: न्यासः। राश्योर्वधः ३००। वर्गान्तरम् १७५। अत्र वधवर्गो वधः ९००००। कृत्यन्तरमन्तरम् १७५। 'राश्योर्विवरकृतियुताद्-' इति वक्ष्यमाण सूत्रेण जातो योगः ६२५। 'योगो द्विष्ठ-' इति सूत्रेण जातौ राशी ४००। २२५। अनयोर्मूले २०। १५ एतावेव वास्तवौ राशी।
+@@EN: Product & Difference-of-squares Concurrence (v. 34): set P′ = (xy)² and D′ = x²−y²; then x²+y² = √(D′² + 4P′), yielding x² and y² by concurrence and x, y by square roots. Example: xy = 300, x²−y² = 175 → x²+y² = 625 → (20, 15). Accompanied by Padmākara Dvivedī’s Sanskrit algebraic proof (upapatti) and textual apparatus in the expandable Footnotes panel.
+@@APP: [Padmākara Dvivedī — Algebraic Proof (Upapatti) & Editorial Notes]
+@@APP: =या२ + का२, द्विगुणा =२या२ + २का२। अस्या अन्तरवर्गः ( या - का )२ =या२ - २याका + का२ विशोध्य जातो युतिवर्गः =या२ + २या का + का२। अस्य पदं योगो भवत्येव। 'कर्णस्य वर्गाद्द्विगुणाद्विशोध्यः' इत्यादिभास्करोक्तमेवेदम्।
+@@APP: १ अत्रोपपत्तिः। कल्प्यते राशी या, का। तदा प्रश्नोक्त्या
+@@APP: व = याका अं = या२ - का२अं२ = या४ - २या२ का२ + का४व२ = या२ का२
+@@APP: अतः अं२ + ४व२ =या४+ २या२ का२ + का४=(या२ + का२)२
+@@APP: ततः अं२ + ४व२ =या२ + का२
+@@APP: अं =या२ - का२
+@@APP: आभ्यां सङ्क्रमतो राशिवर्गौ ततस्तन्मूलाभ्यां राशीस्त इत्युपपद्यते।
+@@TOPIC: Saṅkramaṇa (vv. 31–36+) — Rule & Worked Examples (§5)
+@@PARA: 5
+@@SA: सूत्रम्।
+@@SA: राश्योर्विवरकृतियुताच्–
+@@SA: चतुराहतघाततः पदं योगः।
+@@SA: योगकृतेश्चतुराहत-
+@@SA: घातोनायाः पदं विवरम्॥३५॥
+@@SA: उदाहरणम्।
+@@SA: कयो राश्योर्वधः षष्टिरन्तरं सप्त का युतिः।
+@@SA: युतितोऽन्तरमाचक्ष्व जानासि यदि सङ्क्रमम्॥१५॥
+@@SA: न्यासः। राशिघातः ६०। राश्यन्तरम् ७। राश्यन्तरकृतिः ४९ अनया, राशिघातात् ६० चतुर्गुणाद् २४० युक्ताद् २८९ मूलम् १७ जातो योगः। 'योगो द्विष्ठ— 'इति क्रियया जातौ राशी १२। ५।
+@@EN: Product & Sum/Difference Concurrence (v. 35): x+y = √((x−y)² + 4xy) and x−y = √((x+y)² − 4xy). Example: xy = 60, x−y = 7 → x+y = 17 → (12, 5).
+@@TOPIC: Saṅkramaṇa (vv. 31–36+) — Rule & Worked Examples (§6)
+@@PARA: 6
+@@SA: सूत्रम्।
+@@SA: राश्योरन्तरकृतियुग्
+@@SA: द्विघ्नो घातश्च कृतिसमासः।
+@@SA: तस्माद् द्विगुणवधयुताद्
+@@SA: मूलं संजायते योगः॥३६॥
+@@SA: उदाहरणम्।
+@@SA: अन्तरं पञ्च यद्राश्योर्वधस्तु त्रिशती सखे।
+@@SA: कृतियोगं योगकृतिं योगं च वद वेत्सि चेत्॥१६॥
+@@SA: न्यासः। राश्योरन्तरम् ५। राश्योर्वधः३००। राश्यन्तरवर्गेण २५ द्विगुणो राशिवधो ६०० युतो ६२५ जातो वर्गयोगः। वर्गयोगेन ६२५ द्विगुणे राशिवधे ६०० युते जातो योगवर्गः १२२५। अस्य मूलं
+@@SA: अतो योगः ३५। अन्तरमुद्दिष्टम् ५। 'योगो द्विष्ठ' इति जातौ राशी २०। १५।
+@@EN: Recovering sum of squares and sum from product & difference (v. 36): x²+y² = (x−y)² + 2xy, and x+y = √((x²+y²) + 2xy). Example: x−y = 5, xy = 300 → x²+y² = 625, x+y = 35 → (20, 15).
+@@TOPIC: Saṅkramaṇa (vv. 31–36+) — Rule & Worked Examples (§7)
+@@PARA: 7
+@@SA: सूत्रम्।
+@@SA: वर्गसमासाद् द्विगुणाद्
+@@SA: युतिकृतिहीनात् पदं विवरम्।
+@@SA: उदाहरणम्।
+@@SA: शतं कृतियुती राश्योर्ययोर्योगश्चतुर्दश।
+@@SA: तौ राशी कथयाऽऽशु त्वं वेत्सि सङ्क्रमणं यदि॥१७॥
+@@SA: न्यासः। वर्गयोगः १००। राशियोगः १४। अत्रापि वर्गयोगाद् द्विगुणाद् २०० राशियोगवर्गेण १९६ हीनात् ४ पदं जातं विवरम् २। "योगो द्विष्ठ" इति जातौ राशी ८।६। शेषं क्षेत्रोपयोगि तत्रैव वक्ष्ये।
+@@SA: इति सङ्क्रमणम्।
+@@EN: Sum-of-squares Concurrence (v. 33 / final rule): x+y = √(2(x²+y²) − (x−y)²) and conversely x−y = √(2(x²+y²) − (x+y)²). Example: x²+y² = 100, x−y = 2 → x+y = 14 → (8, 6).
+
+=== CHAPTER 6 ===
+@@META_SA: जातिसमुदायः एवं मूल-वर्ग-जातयः (श्लो. ३७–४४)
+@@META_IAST: Jātisamudāya (vv. 37–44)
+@@META_EN: Rule of False Position & Quadratic Word-Problem Classes
+@@META_DATE: Prakīrṇakavyavahāra · Linear & Quadratic Equations
+@@TOPIC: Rule of False Position & Quadratic Word-Problem Classes
+@@PARA: 1
+@@SA: अथ जातिसमुदाये सूत्रम्।
+@@SA: उद्देशालापकवज्
+@@SA: ज्ञेयं रूपं प्रकल्प्य गुणितं वा॥३७॥
+@@SA: भक्तं सहितं रहितं
+@@SA: कृत्वा कर्माऽनुपातादि।
+@@SA: रूपसमुत्थफलं तद्
+@@SA: दृश्ये हारो भवत्येव॥३८॥
+@@SA: उदाहरणम्।
+@@SA: त्र्यब्ध्यर्कांशसमन्वितो निजनिजांघ्र्यंशस्त्रिभागान्वितः
+@@SA: सूर्यांशाङ्घ्रितदन्तरद्वययुतो राशिस्तु षष्टिर्भवेत्।
+@@SA: त्र्यंशोऽर्कस्मृतिभानवोऽथ सपदः षोढा सषड् दृश्यको
+@@SA: मूलोनस्तु षडूनदृश्य इति कः स्याज्जातिषट्कत्रये॥१८॥
+@@SA: धनांशजातौ न्यासः १ ३ | १ ४ | १ १२ | दृश्यः ६०। जातो राशिः ३६।
+@@SA: धनस्वांशजातौ न्यासः११ ४ १ ३ दृश्यः ६०। जातो राशिः ३६।
+@@SA: विश्लेषजातौ न्यासः १ १२ + १ ४ + २( १ ४ - १ १२ )। दृश्यः ६०। राशिः ३६।
+@@SA: व्यंशः, पूर्वोदितप्रश्नत्रये यद्यंशा ऋणास्तदा क्रमेण दृश्या अकस्मृतिभानवो द्वादशाष्टादश द्वादश स्युः। यथा
+@@SA: ऋणजातौ न्यासः १ ३ | १ ४ | १ १२ दृश्यः १२। जातो राशिः ३६।
+@@SA: भागापवाहजातौ न्यासः ११ ४ १ ३ दृश्यः १८। जातो राशिः ३६।
+@@SA: ऋणविश्लेषजातौ न्यासः १ १२ | १ ४ | २ १ ४ १ १२ दृश्यः १२। जातो राशिः ३६।
+@@SA: उपरि विहितः षोढा षड्विधः प्रश्नःसपदो राशिमूलेन सहितस्तदा सषड् दृश्यकः पूर्वोदितो दृश्यः षडधिको भवति,
+@@SA: षट्सूदाहरणेषु क्रमेण दृश्याः ६६।६६।६६।१८।२४।१८।
+@@SA: अथ पूर्वोदितः षड्विधः प्रश्नो मूलोनस्तदा षडूनदृश्यो भवति। तदा षट्सूदाहरणेषु क्रमेण दृश्याः
+@@SA: ५४।५४।५४।६।१२।६।
+@@SA: अपि च।
+@@SA: अविरलदलशाले सौरभोत्पत्तिकाले
+@@SA: स्थितमत्विकुलमस्याष्ट्यर्कभागौ परस्मात्।
+@@SA: त्वरितममिलतांस्ते भूपसंख्याः प्रजाताः
+@@SA: कथय गणक वृन्दं भ्रामरं प्राक्स्थितं मे॥१९॥
+@@SA: न्यासः १ ४ | १ १२ दृश्यः १६। अत्र रूपमिष्टं प्रकल्प्य जातो राशिः१२।
+@@SA: अपि च।
+@@SA: क्रौञ्चावली गगनवर्त्मनि सञ्चरन्ती
+@@SA: स्वत्र्यंशयुक् स्वदलयुक् च पुनः सषट्का।
+@@SA: दृष्टाः खगास्त्रिगुणदिक्प्रमिताः सखेऽस्मिन्
+@@SA: वृन्दे कति प्रवद तेऽस्ति परिश्रमश्चेत्॥२०॥
+@@SA: न्यासः ११ ३ २ २ दृश्यः ३०। ऋणम् ६।दृश्ये २४ जाताः क्रौञ्चाः १२।
+@@SA: अपि च।
+@@SA: शालेये नवपल्लवे सकालिके यत्कोकिलाकुलं
+@@SA: तत्र्यंशः सहकारतोऽष्टमलवाः किकिल्लतोऽभ्येत्य च।
+@@SA: विश्लेषोऽप्यमिलत् तयोस्त्रिगुणितः फुल्लादशोकात् सखे
+@@SA: जातास्ते शतमाशु कोविद कति स्युः पूर्ववृन्दे पिकाः॥२१॥
+@@SA: न्यासः १ ३ | १ ८ | ५ ८ दृश्यः १००। अत्रेष्टं रूपं प्रकल्प्य जाताः पिकाः ४८।
+@@SA: अपि च।
+@@SA: उत्तुङ्गपीवरपयोधरभारनम्रा
+@@SA: कान्ता च ये द्विलववेदलवाङ्गभागाः।
+@@SA: आनन्दवंशततवाद्यविचक्षणे स्यु-
+@@SA: र्वृन्दे कति प्रवद तत्र चला किलैका॥२२॥
+@@SA: न्यासः १ २ | १ ४ | १ ६ दृश्यः १। जाताः कान्ताः १२।
+@@SA: अपि च।
+@@SA: दृष्ट्वा पद्मपरागपिङ्गसलिले हंसे सरोहर्षिते
+@@SA: वासायाऽऽवरयत्यलिव्रज इतः प्रोत्थायभीतो ययौ।
+@@SA: जातीं पञ्चलवः सखे सचरणाः शेषत्रिभागान्वितं
+@@SA: शेषार्धं कुटजं भ्रमन्ति गगने भृङ्गाश्च षट् ते कति॥२३॥
+@@SA: न्यासः १ ५ | १ ४ | १ ३ | १ २ दृश्यः ६। जाताः भ्रमराः ३६।
+@@SA: अपि च।
+@@SA: गजचयदलं यूथाद् यातं प्रफुल्लसरोजिनीं
+@@SA: शरलवदलं रम्भाकुञ्जेषु भञ्जनलालसम्।
+@@SA: दलितविवरस्यार्धं तुङ्गाद्रिभानुजशल्लक-
+@@SA: ग्रसनचपलं दन्तीभीभिर्युतः कति पञ्चभिः॥२४॥
+@@SA: न्यासः १ २ | १ ५ | १ २ | १ १० दृश्यः ६। जाता गजाः २०।
+@@EN: Rule of False Position / Assumed Unit (Jātisamudāya, vv. 37–38): assume x = 1, perform all stated fractional operations to obtain f(1), and divide the observed remainder d by f(1) to find x = d / f(1). Demonstrated across 6 fraction classes and poetic puzzles of bees (12, 36), cranes (12), cuckoos (48), maidens (12), and elephants (20). Accompanied by Padmākara Dvivedī’s Sanskrit algebraic proof (upapatti) and textual apparatus in the expandable Footnotes panel.
+@@NOTE: Prakīrṇakavyavahāra · Linear & Quadratic Equations
+@@NOTE: Applies the method of an assumed unit value (iṣṭakarma / false position, vv. 37–38) and quadratic completion (vv. 39–44) across richly poetic Sanskrit word problems involving swarms of bees, cranes, elephants, swans, warriors, monkeys, and broken pearl necklaces. Covers linear fraction classes, square-root classes (ax ± b√x = c, v. 39), nested remainder-root problems solved backward from the end, multiplier-root classes (√(kx)), subtracted-square classes (x − ((x−a)/b)² = c, vv. 42–43, noting when both quadratic roots are valid vs. only one), pure squared-fraction classes, and fractional-product classes (x − (x/a)(x/b) = c or cx, v. 44).
+@@APP: [Padmākara Dvivedī — Algebraic Proof (Upapatti) & Editorial Notes]
+@@APP: अं= या - काघा= याकाअं२ + २घा= (या-का)२+ २याका= या२+ का२।
+@@APP: ततः या२ + का२ + २याका= (या + का)२= अं२ + ४घा= यु२ इति सर्वं भास्करोक्तमेव।
+@@TOPIC: Square-Root Quadratic Class (Mūlasvarṇajāti · v. 39)
+@@PARA: 2
+@@SA: अत्र मूलस्वर्णजातायां सूत्रम्।
+@@SA: १रूपोत्थहृतपदाग्रे
+@@SA: स्यातामन्तरवधौ ततस्ताभ्याम्।
+@@SA: प्राग्वद् योगः साध्यः
+@@SA: स्यातां सङ्क्रामतो राशी॥३९॥
+@@SA: क्षयगे मूलेऽनल्पं तत्कृती राशिः।
+@@SA: अपि च।
+@@SA: सरसि सारससङ्कुल आगतौ
+@@SA: दलचतुर्थलवौ सपदौ सखे।
+@@SA: बिसविकाशि रदोन्मितसारसाः
+@@SA: प्रविहरन्ति च पूर्वचयं वद॥२५॥
+@@SA: न्यासःम १२१४ मू १। दृ ३२। जातं सारसवृन्दम् १६।
+@@SA: अपि च।
+@@SA: दुर्योधनप्रधनभूमिषु वीर वार-
+@@SA: दुर्वारमन्युमभिमन्युमभिप्रयाताः।
+@@SA: सार्धं स्वपञ्चमलवैश्च पदद्वयेन
+@@SA: साकं सकण्ठकभटा द्विशती कथं स्यात्॥३६॥
+@@SA: न्यासः १२ । १५ मू २। दू २००॥ जाता भटाः १००।
+@@SA: अपि च।
+@@SA: आकणर्य ध्वनिमद्रिमूर्ध्नि शिखिनोऽब्दानां स्फुरद्विद्युतां
+@@SA: वृन्दार्धत्रिलवौ तदन्तरचतुर्भागैस्त्रिभिः संयुतौ।
+@@SA: अध्यर्धैकपदाधिकौ ननृततुः प्रीत्याऽऽप्तवृन्दौ सखे
+@@SA: जातं तत्र शतत्रयं प्रवद से तत्पूर्ववृन्दे कति॥२७॥
+@@SA: न्यासः। १२ । १३ । १८ । मू ३२। दृ ३००। जाताः केकिनः १४४।
+@@SA: अपि च।
+@@SA: लङ्कोद्यानविमोटने प्रचलितो युद्धाय रक्षोगणो-
+@@SA: ऽष्टांशाऽष्टा१दशभागयुग् विदलितः क्रीडावनीं २पावनिः।
+@@SA: तेनापि स्वकठोरमूललतया बद्धा मृतिं प्रापिते
+@@SA: सप्तघ्ने तु पदे भटौ करतलेनाताडितौ ते कति॥३१३॥
+@@SA: न्यासः १८। ११८ । मू १४। दृ० २। जाता भटाः १४४॥
+@@SA: अपि च।
+@@SA: साङ्घ्रिस्वपञ्चांशयुताद्गजानां
+@@SA: ब्रजान्मृगारेर्भयतः पदानि।
+@@SA: यातानि पञ्चाद्रिमिभः स्विभीभिः
+@@SA: सरित्तटं ते तिसृभिः कति स्युः॥३२॥
+@@SA: न्यासः १ ४। १ ५मू पूं। दृ ४। जाता गजाः १६॥
+@@SA: धनविशेषजातौ न्यासः१ १२। १ ४ । १ ३। मू १। दृ० ५४। जातो राशिः ३६॥
+@@SA: अपि च।
+@@SA: पुष्पेषुकेलिभवनं वनिताजनानां
+@@SA: वृन्दं त्रिभागनवभागतदन्तरैर्युक्।
+@@SA: तस्मात् पदानि जलकेलिकलापभाञ्जि
+@@SA: त्रीणि प्रिय प्रवद ताः प्रियषड्विशिष्टाः॥३३॥
+@@SA: न्यासः१ ३ । १ ९। २ ९ मूलम् ३। दृ० ६ । जाता चनिताः ९॥
+@@SA: ऋणांशविमूलजातौ न्यासः१ ३। १ ४। १ १२मू १। दृ ६। जातो
+@@SA: राशिः ३६॥
+@@SA: अपि च।
+@@SA: शम्भौ पङ्कजपुञ्जपञ्चमलवोऽप्यर्द्धं हरावर्पितं
+@@SA: दुर्गायां दशमांशकश्च सदलं मूलं रमापादयोः।
+@@SA: विघ्नेशे कमलद्वयं च दिनपे युग्मं गुरौ पङ्कजं
+@@SA: ब्रूहि त्वं यदि वेत्सि वत्स सकलं राजीवपुञ्जं द्रुतम्॥३४॥
+@@SA: ११. न्यासः १५।१२।११० मू ११२। दृ० ५। जातं राजीवमानम् १००।
+@@SA: अपि च।
+@@SA: शरांशो भृङ्गाणां कुटजकुसुमे शेषचरणः
+@@SA: कदम्बे तच्छेपत्रिलब उपविष्टस्तु सरले।
+@@SA: लवङ्ग्यां शेषोऽर्धं पदशरलबः फुल्लबकुले
+@@SA: लवङ्गेषु द्वन्द्वद्वयमलिकुलं मे वद सखे॥३५॥
+@@SA: न्यासः१५१४१३१२। मूलम् १५। दू०४। जातेा राशिः २५।
+@@SA: अपि च।
+@@SA: कामिन्यो निवसन्ति राजभवने तासां त्रिभागः सखे
+@@SA: द्वन्दस्यङ्घ्रिरपि प्रवन्धकरणे बिघ्नो विशेषः स्वरे।
+@@SA: अध्यर्धे स्वपदे सुगीतिचतुरे तिस्रः कथाकोविदाः
+@@SA: कञ्चुक्यौ महिषी च ताः कति बद प्रौढोऽसि पाठ्यां यदि॥३६॥
+@@SA: न्यासः१३१४१६ मूलम्५२ दृ० ६। जाताः कामिन्यः १४४।
+@@SA: इति सङ्कीर्णाष्टजातयः।
+@@EN: Quadratic Square-Root Class (Mūlasvarṇajāti, v. 39): solves a·x ± b√x = c by dividing by the unit-result a to get y² ± (b/a)y = c/a (where y = √x), then applying concurrence to find y = (∓(b/a) + √((b/a)² + 4c/a))/2 and squaring. Examples: cranes (16), Abhimanyu’s warriors (100), peacocks (144), Hanumān’s battle in Laṅkā (144), elephants (16), ladies (9), lotuses (100), bees (25), court maidens (144). Accompanied by Padmākara Dvivedī’s Sanskrit algebraic proof (upapatti) and textual apparatus in the expandable Footnotes panel.
+@@APP: [Padmākara Dvivedī — Algebraic Proof (Upapatti) & Editorial Notes]
+@@APP: १ अत्रेपपत्तिः। प्रश्नालापानुसारेण यदि राशिः=य२ तदा
+@@APP: य२+य२अ य२क±य=दृ
+@@APP: =य२१+१अ+१क+१ग±य
+@@APP: अत्र कोष्ठकान्तर्गता संख्या रूपेष्टे उद्देशकालापभवं फलं तदेवाचार्येण रूपोत्थं फलं कथ्यते तेन हृतं य-गुणकं रूपं पदसंज्ञं तथा तेनैव हृतमग्रं दृश्यं क्रमेणान्तरवधसंज्ञौ जातौ ततः पूर्वसमीकरणस्य रूपान्तरम्।
+@@APP: य२±अं. य = ब
+@@APP: ततः य =±अंअं२+४ ब२
+@@APP: क्षयगे मूले य = +अंअं२+४ ब२
+@@APP: धने मूले य = - अंअं२+४ ब२
+@@APP: अत उपपन्नम्।
+@@APP: १ रक्षो गणस्याष्टांशोऽष्टादशभागश्च तत्रैव गणे मिलित इत्यर्थः।
+@@APP: २ पावनिः = हनूमान्।
+@@APP: ३ यन्त्रालयकर्मचारिगणासावधानतया २८, २९, ३०, श्लोकत्रयाङ्कितमेकं पत्रं विनष्टम्।
+@@TOPIC: Jātisamudāya (vv. 37–44) — Rule & Worked Examples (§3)
+@@PARA: 3
+@@SA: अथादृश्यजातावुद्देशकः।
+@@SA: लीलाम्बुजेनाऽम्बुजलोचना च कान्ता स्वकान्तं निजघान मूर्ध्नि।
+@@SA: शीर्णानि पर्णानि नले दलाङ्घ्री पदे पदव्यां पतिते कति स्युः॥
+@@SA: न्यासः१२१४। मू २। दू०। जातानि कमलपत्राणि ६४।
+@@SA: निरंशजाताबुद्देशकः।
+@@SA: * बालिकानां कुले चित्रशालिकायां पदत्रयम्।
+@@SA: मालिकां कुरुते मूलं कालिकां पश्चकं ययौ॥
+@@SA: न्यासः। मू ४। दू ५। जाता वालिकाः २५।
+@@EN: Sanskrit rule, worked example (udāharaṇa), and numerical layout (nyāsa) from Rule of False Position & Quadratic Word-Problem Classes (Jātisamudāya (vv. 37–44)).
+@@TOPIC: Jātisamudāya (vv. 37–44) — Rule & Worked Examples (§4)
+@@PARA: 4
+@@SA: अन्यत् सूत्रं गीत्यर्धम्।
+@@SA: उक्तनिजविधिवदन्त्या–
+@@SA: च्छेषविधौ जायते राशिः।
+@@SA: शेषमूलजातावुद्देशकः।
+@@SA: याते नृपे मृगयुभिर्मृगयार्थमाशु
+@@SA: पाशान् प्रसारयति तत्त्रिलवोऽप्यटव्याम्।
+@@SA: शेषस्य घोरतरकेलरिपीडितानि
+@@SA: त्रीणि प्रचक्ष्व सचतुष्कपदानि विद्वन्॥
+@@SA: न्यासः१३ शेमू ३। दू ४। जाता मृगयवः २४।
+@@SA: अपि च।
+@@SA: *कान्तायाः सुरतप्रसङ्गसमये भिन्ना च मुक्तावली
+@@SA: मुक्तानां च पदद्वयं विचरणं शय्यापटस्योपरि।
+@@SA: तच्छेषस्य पदं त्रिभागयुगलेनाऽऽढ्यं प्रियेणाऽऽहृतं
+@@SA: तच्छेषस्य पदं क्षितौ निपतितं सूत्रे द्वयं किं वद॥
+@@SA: न्यासः। स्व मू२ १४। शेमू१ २३। शेमू १। दू २। जातानि मौक्तिकानि १६।
+@@EN: Adṛśya, Niraṁśa & Remainder-Root (Śeṣamūlajāti) classes: solves nested sequential square-root problems (hunters = 24, broken pearl necklace = 16) by working backward from the final visible remainder using v. 39 and inversion. Accompanied by Padmākara Dvivedī’s Sanskrit algebraic proof (upapatti) and textual apparatus in the expandable Footnotes panel.
+@@APP: [Padmākara Dvivedī — Algebraic Proof (Upapatti) & Editorial Notes]
+@@APP: * वालिकासंकुले चित्रशालिकां च पदत्रयम्।
+@@APP: मालिकां कुरुते मूलं केलिकां पञ्चकं प्रिये॥
+@@APP: इति पाठान्तरम्।
+@@APP: १ अत्रोपपत्तिः। विलोमविधिनाऽन्त्यायुक्तवत् कर्म कर्त्तव्यमिति सुगमा।
+@@APP: यथाचार्योक्तोदाहरणे प्रथमं राशो राशिसूलत्रयोनिते शेषं दृश्यम् = ४।
+@@APP: अतः, ३९ सूत्रेण अन्तरम् = ३, बधः = ४।
+@@APP: ततो योगः = अं2+ ४वृ= ९+१६ = ५।
+@@APP: सङ्क्रमणतो जातौ राशी ४। १। 'क्षयगे मूलेऽनल्पम्' इत्यादि विशेषवाक्येन राशिः = ४२ = १६
+@@APP: पुनः स को राशिर्यः स्वत्रिलवानः षोडश स्युः" इत्यत्र स्व१३ दू १६। विलोमविधिना 'अथ स्वांशाधिकाने तु लवाढ्योनो हो हरः' इत्यादिना जातो राशिः २४। एवं सर्वत्र।
+@@TOPIC: Jātisamudāya (vv. 37–44) — Rule & Worked Examples (§5)
+@@PARA: 5
+@@SA: सूत्रमार्यार्थम्।
+@@SA: रूपोत्थघ्नाद्याग्रं
+@@SA: योज्यान्त्याग्रे विधिः प्राग्वत्॥
+@@SA: उदाहरणम्।
+@@SA: १गणेशं पद्मेन त्रिनयनहरिब्रह्मदिनपान्
+@@SA: विलोमैः शेषांशैर्विषयलबपूर्वैश्च कमलाम्।
+@@SA: पदेनाऽऽपूज्यैकेन च गुरुपदाम्भोजयुगलं
+@@SA: सरोजेनाऽऽचक्ष्व द्रुतमखिलमम्भोजनिचयम्॥
+@@SA: न्यासः११५१४१३१२मू १।दृ १।
+@@SA: जातं पङ्कजमानम् ३६।
+@@EN: Initial-and-final visible remainder rule: solves f(1)·(y² − a₀) − y = a₁ by combining f(1)·a₀ + a₁ as the effective remainder before applying v. 39. Example: offering lotuses to Gaṇeśa, Śiva, Viṣṇu, Brahmā, Sūrya, Lakṣmī, and Guru → 36 lotuses. Accompanied by Padmākara Dvivedī’s Sanskrit algebraic proof (upapatti) and textual apparatus in the expandable Footnotes panel.
+@@APP: [Padmākara Dvivedī — Algebraic Proof (Upapatti) & Editorial Notes]
+@@APP: *अत्राप्यन्तात् कर्म कर्त्तव्यम्।
+@@APP: १ अत्रोपपत्तिः। कल्प्यते राशिः = य२। आद्याग्रम् = आ। अन्त्याग्रं = अं तदाऽऽलापानुसारेण
+@@APP: य२-आ, अत्र कर्मणि कृते रूपोत्थफलं गुणको भवति, अतः रूफ (य२-आ)—य = अं
+@@APP: वा रूफ. य२-आ. रूफ-य = अं
+@@APP: समशोधनेन रूफ. य२-य अं+ आ. रूफ
+@@APP: अस्मात् ३९ सुत्रविधिना राशिज्ञानं सुगमम्। इति।
+@@TOPIC: Jātisamudāya (vv. 37–44) — Rule & Worked Examples (§6)
+@@PARA: 6
+@@SA: सूत्रम्।
+@@SA: "गुणकपदे तु पदाग्रे
+@@SA: हत्वा गुणकेन पूर्वविधिनाऽन्र*।
+@@SA: उत्पन्नं तं राशि
+@@SA: समुद्धरेत् तेन गुणकेन॥
+@@SA: गुणमूलजाताबुद्देशकः।
+@@SA: उद्याने कनकावदातगरुतं हंसं विलोक्याऽङ्गना-
+@@SA: वृन्दे वृन्दगजांशको नगगुणः षड्भागमूलैस्त्रिभिः।
+@@SA: पादोनैः सहितो गतस्तत इतो धर्तुं च तं भीमजा *
+@@SA: मञ्जीरध्वनिमञ्जुलाऽलसगतिर्गत्वा गृहीतः कति॥
+@@SA: न्यासः।७८। गुणकः१६। मू गु ११४। दू १।
+@@SA: जाता अङ्गनाः ९६।
+@@SA: अपि च।
+@@SA: त्रिघ्नस्य यूथस्य पदानि यूथाद्
+@@SA: गतानि च त्रीणि पयोजखण्डे।
+@@SA: सार्धानि यातं कुटजं वदाऽऽशु
+@@SA: त्रयत्रयस्तेऽप्यलयः कति स्युः॥
+@@SA: न्यासः । गुणकः ३। मू गु ३१२।दृ ६।
+@@SA: जाता अलयः ४८।
+@@EN: Multiplier-Root Class (Guṇamūlajāti): when the square root of a multiple kx appears, multiply the visible remainder by k, solve for kx by the standard root rule, and divide by k. Examples: Damayantī & swans (96 maidens), bees at lotus grove (48). Accompanied by Padmākara Dvivedī’s Sanskrit algebraic proof (upapatti) and textual apparatus in the expandable Footnotes panel.
+@@APP: [Padmākara Dvivedī — Algebraic Proof (Upapatti) & Editorial Notes]
+@@APP: * पूर्वविधिना च, इति पाठान्तरम्।
+@@APP: १ अत्राद्यात्रम् = १ = आ। छन्त्याग्रम् = १ = अ। रूपोत्थं फलम् =१५
+@@APP: तत्र सूत्रानुसारेण अग्रमानम् रूफआ + अ=१५+१= ६५।
+@@APP: (ततो रूपोत्थहृतपादत्रे इत्यादिना)
+@@APP: अन्तरम् =१रूफ= ५, वधः =६५÷रूफ = ६।
+@@APP: ततो योगः =अ२+४ब= २५+२४= ४९+७।
+@@APP: जातौ राशी ६।१। क्षयगे मूले, इति विशेषवाक्येन राशिः = ६२ = ३६।
+@@APP: २ अत्रोपपत्तिः। येन गुणेन राशिर्मूलदो भवति स गुणकसंज्ञः। मूलं यद्गुणं स मूलगुणकोऽत्र ज्ञेयः।
+@@APP: ततो राशिः =य२गु य। आलापानुसारेण
+@@APP: य२गु- ग य = ह क. गु + घ य-+य = द्व. गु यगु-अ-य2क. गु±गघय=दृ
+@@APP: अतो पदाग्रस्य दृश्याग्रस्य स्थाने द्व.गु, पदगुणकस्य स्थाने चचगघगु इदं संस्थाप्य पूर्वविधिना राशिः= य2 भवति। ततोऽभीष्टराशिश्चायम्यगु प्रसिद्धो भविष्यतीति।
+@@APP: * भीमजा = दमयन्ती।
+@@TOPIC: Jātisamudāya (vv. 37–44) — Rule & Worked Examples (§7)
+@@PARA: 7
+@@SA: सूत्रं सार्धगीतिः।
+@@SA: स्वांशक भक्तश्छेदो
+@@SA: रूपहराख्यो द्विनिघ्नहीनहतः॥ ४२॥
+@@SA: रूपहरवर्गयुक्तो
+@@SA: योगः स्याद् द्दीनवर्गयुतदृश्यः॥
+@@SA: रूपहरवर्गगुणितो
+@@SA: घातो राशिद्विधा प्राग्वत्॥४३॥
+@@SA: हीनवर्ग जाताबुदेशकः।
+@@SA: मल्लाहने सदसि मत्स्यमहीपतेश्च
+@@SA: पट्कोनिताङ्गिकृतिमङ्घितलेन भीमः।
+@@SA: कक्षाद्वयेन युगलं निजघान मल्ल-
+@@SA: मेकं निपीडितगलं वद ते कति स्युः॥
+@@SA: न्यासः।१४ही ६।व। दृ।३।
+@@SA: जाता मल्लाः पू२ वा १२।
+@@SA: अत्र द्वितीयो राशिर्न श्राह्मोऽनुपपन्नत्वात्।
+@@SA: क्वचिदु ग्राह्य एव—
+@@SA: उदाहरणम्।
+@@SA: यूथाद् विंशांशकस्यैकवर्जितस्य कृतिः सखे।
+@@SA: प्रयाता मानसे हंसाः खं पञ्चोनशतं कति ॥
+@@SA: न्यासः।११२ ही १ व। हृ ९५।
+@@SA: जाता हंसाः ३२० वा १२०।
+@@SA: अत्र द्वावपि राशी ग्राह्यौ।
+@@SA: अंशवर्गजातानुदेशकः।
+@@SA: शालालवालजललालसबालहंस—
+@@SA: कोलाहलाद लिकुलस्य दशांशवर्गः।
+@@SA: गुज्जन् ययौ सुरभिपुञ्जितजम्बुभूज—
+@@SA: मम्भोजिनीं जिनमिताः कति तेऽलयः स्युः ॥
+@@SA: न्यासः।११० ही०। दृ २४। जाता अलयः ६० वा २४।
+@@SA: "अत्र करणम्। यथा
+@@SA: प्रथमोदाहरणे न्यासः।१४ स्वांशकभक्तश्छेदः४१।
+@@SA: अयं रूपहराख्यः। हीनः ६। द्विगुणः १२। अनेन गुणितो रूपहरः ४८। रूपहरवर्गः १६। अनेन युतो जातः ६४ (योगः)। गुणितं जातो घातः ६२४ | एवं जाता योगघाता ६४। ६२४ आभ्यां सङ्क्रमणविधिना जातौ राशि ५२।१२"
+@@EN: Subtracted-Square & Fraction-Square Classes (Hīnavargajāti & Aṁśavargajāti, vv. 42–43): solves x − (x/r − h)² = d as a quadratic x² − (r² + 2hr)x + r²(h² + d) = 0. Examples: Bhīma’s wrestlers (52; rejects 12 as inadmissible), swans (both 320 and 120 valid), bees (60 or 24). Accompanied by Padmākara Dvivedī’s Sanskrit algebraic proof (upapatti) and textual apparatus in the expandable Footnotes panel.
+@@APP: [Padmākara Dvivedī — Algebraic Proof (Upapatti) & Editorial Notes]
+@@APP: १ अत्रोपपत्तिः। कल्यते राशिः या। ततः प्रश्नाक्या या या -२ = या - (या-ही रूह) या -ही) = या-या
+@@APP: = रूह रूह' या - या² + २ ही रूह या - ही रूह रूह = द्व।
+@@APP: ततः या-या ( रूह + २ही रूह ) } = रूह (ही + ह) वा या यो या = घा यो-४ घा ... या = २
+@@APP: अतोऽत्र ३५ सूत्रस्य क्रियोत्पद्यत इत्युपपन्नं सर्वम्।
+@@TOPIC: Jātisamudāya (vv. 37–44) — Rule & Worked Examples (§8)
+@@PARA: 8
+@@SA: सूत्रम्।
+@@SA: १दृश्येंऽशाभ्यां भक्ते
+@@SA: घातो रूपे च योगः स्यात्॥
+@@SA: भागसंगुण्यजातावुद्देशकः।
+@@SA: षडंशकघ्नोऽर्कलवः कपीना–
+@@SA: मधीत्यकायां विचरत्यगस्य।
+@@SA: दृष्टा नितम्बे झरवारिकेलि–
+@@SA: व्यग्राः सखे षोडश ते कियन्तः॥
+@@SA: न्यासः १६ भा। ११२ भा। दृ १६। जाताः कपयः ४८ वा २४।
+@@SA: अत्र द्वावेव राशी ग्राह्यौ।
+@@EN: Fraction-Product Classes (Bhāgasaṅguṇya & Bhinnasandṛśya, v. 44): solves x − (p₁/q₁)(p₂/q₂)x² = d (monkeys = 48 or 24) and x − (p₁/q₁)(p₂/q₂)x² = (d₁/d₂)x → x = (1 − d₁/d₂)/((p₁/q₁)(p₂/q₂)) (bees = 36).
+@@TOPIC: Jātisamudāya (vv. 37–44) — Rule & Worked Examples (§9)
+@@PARA: 9
+@@SA: सूत्रं गीत्यर्धम्।
+@@SA: २रूपे दृश्यांशोनें
+@@SA: ऽशकयोर्घातेन भाजितो राशिः॥४४॥
+@@SA: भिन्नसंदृश्यजातावुद्देशकः।
+@@SA: ✽शालतालदलनीपकोकिला–
+@@SA: सङ्कुलस्य कलभीतितोऽलिनाम्।
+@@SA: षड्लवोऽङ्कलनसङ्गुणोऽब्जिनीं
+@@SA: पाटलीं गुणलवोऽगमत् कति॥
+@@SA: न्यासः। १६ भा। १९भा। दृ१३। जाता अलयः ३६।
+@@SA: परिभाषा।
+@@EN: Fraction-Product Classes (Bhāgasaṅguṇya & Bhinnasandṛśya, v. 44): solves x − (p₁/q₁)(p₂/q₂)x² = d (monkeys = 48 or 24) and x − (p₁/q₁)(p₂/q₂)x² = (d₁/d₂)x → x = (1 − d₁/d₂)/((p₁/q₁)(p₂/q₂)) (bees = 36). Accompanied by Padmākara Dvivedī’s Sanskrit algebraic proof (upapatti) and textual apparatus in the expandable Footnotes panel.
+@@APP: [Padmākara Dvivedī — Algebraic Proof (Upapatti) & Editorial Notes]
+@@APP: १. अत्रोपपत्तिः। कल्प्यते राशिः = या। ततः प्रश्नोक्त्या
+@@APP: या-प्रअं.दिअंप्रछे.द्विछेया२=दृ
+@@APP: ततःया२-प्रछे.द्विछेप्रअं.द्विअंया=-प्रछे.द्विछेप्रअं.द्विअंदृ
+@@APP: वा या२-१प्रअंप्रछे.१द्विअंद्विछेया=-दृप्रअंप्रछे.द्विअंद्विछे
+@@APP: या२-यो.या=-घा
+@@APP: ततःया=यो±या२-४घा२
+@@APP: अत्राचार्येण प्रअंप्रछे= प्रथमांशः। द्विअंद्विछे=द्वितीयांशः कल्पित इत्युपपन्नम्।
+@@APP: २. अत्रोपपत्तिः। कल्प्यते राशिः या। ततः प्रश्नोक्त्या
+@@APP: या-याप्र अं.याद्वि अं=यादृ अं। यावत्तावन्तापवर्तिते
+@@APP: १-१दृ अं=दृअं-१दृ अं=याप्र अं. द्वि अं
+@@APP: या=प्र अं.द्वि अं.(दृ अं-१)दृ अं
+@@APP: =प्र अं. द्वि अं.(१-१दृ अं)१
+@@APP: =१-१दृ अं१प्र अं.१द्वि अं
+@@APP: अत्राचार्येणा १दृ अं स्य द्वश्यांशसंज्ञा तथाऽ १प्र अं, १द्वि अं नयोरंशसंज्ञे कृते इत्युपपन्नम्।
+@@APP: शालशालदलनीलकोकिलासंकुलस्य कलमीलितोऽलिनाम्।
+@@APP: इति पाठान्तरम्।
+
+=== CHAPTER 7 ===
+@@META_SA: कृतिकौतूहलम् (श्लो. ४५–५५)
+@@META_IAST: Kṛtikautūhala (vv. 45–55)
+@@META_EN: Curiosities of Squares — Indeterminate Diophantine Systems
+@@META_DATE: Prakīrṇakavyavahāra · Diophantine Number Theory
+@@TOPIC: Curiosities of Squares — Indeterminate Diophantine Systems
+@@PARA: 1
+@@SA: अथ कृतौ किञ्चित् कुतूहलमुच्यते।
+@@SA: सूत्रमार्या।
+@@SA: १इष्टः प्रथमो राशि–
+@@SA: स्तद्वर्गदलं प्रजायते चाऽन्यः।
+@@SA: अनयोः कृतियुतिवियुती
+@@SA: रुपयुते मूलदे भवतः॥४५॥
+@@SA: उदाहरणम्।
+@@SA: वर्गयोगवियोगौ च ययो रूपयुतौ कृती।
+@@SA: ✽बहुधा तौ वद क्षिप्रं वेत्सि वर्गचमत्कृतिम्॥
+@@SA: अत्र द्विकेनेष्टेन जातौ राशी २, २। त्रिकेण ३ ९२।
+@@SA: चतुष्केण ४, ८। सत्र्यंशयेन ७३,४९१८,।
+@@SA: सार्धद्वयेन ५२,२५८। एवमिष्टवशादानन्त्यम्।
+@@SA: + अत्रेष्टं रूपद्वयादूनं न प्रकल्पयेत्।
+@@EN: Kṛtikautūhala I (v. 45): find pairs (x, y) such that both x² + y² + 1 and x² − y² + 1 are perfect squares. Rule: choose any t ≥ 2, set x = t and y = t²/2 — giving (2, 2), (3, 9/2), (4, 8), etc. Accompanied by Padmākara Dvivedī’s Sanskrit algebraic proof (upapatti) and textual apparatus in the expandable Footnotes panel.
+@@NOTE: Prakīrṇakavyavahāra · Diophantine Number Theory
+@@NOTE: One of Nārāyaṇa Paṇḍita’s hallmark contributions to medieval number theory: eleven compact parametric generators for systems of simultaneous Diophantine square and cube conditions: (v. 45) x² ± y² + 1 = □ via (t, t²/2); (v. 46) x² ± y² − 1 = □ via (t³, t⁴/2 + 1); (v. 47) x ± y = □ and xy + 1 = □ via 2(t⁴ ± t²); (v. 48) x ± y = □ via (a²+b², 2ab); (v. 49) x ± y = □ and xy = cube; (v. 50) x²+y² = cube and x³+y³ = □ via (t⁶/25, 2t⁶/25); (v. 51) double equation ax + 1 = □, bx + 1 = □ via x = 8(a+b)/(a−b)² (with a vargaprakṛti / Pell-equation generalization in the footnote!); (vv. 52–54) x + a = □, x ± b = □; and (v. 55) rational solutions to the Eisenstein-norm quadratic form x² + xy + y² = □.
+@@APP: [Padmākara Dvivedī — Algebraic Proof (Upapatti) & Editorial Notes]
+@@APP: १. अत्रोपपत्तिः। कल्प्येते राशी या। का ततः प्रश्नालापेन या२± का२ +१ अयं वर्गः। अतो मूलानयनविधिना यदि या२+का२+१ = (या±१)२= या२± २ या +१ततो यावत्तावन्मानम् = या = का२२।
+@@APP: अतः प्रथमः कालकस्तद्वर्गदलसमोऽपरो जायत इत्युपपद्यते।
+@@APP: * 'तौ वदानेकधा विद्वन् वेत्सि चेत् कृतिकौतुकम्' इति पाठान्तरम्।
+@@APP: + अन्यथा यावत्तावन्महान् राशिरेव लघुर्भवति।
+@@TOPIC: Kṛtikautūhala (vv. 45–55) — Rule & Worked Examples (§2)
+@@PARA: 2
+@@SA: सूत्रमार्या।
+@@SA: १अद्योऽभीष्टघनः स्यात्
+@@SA: कृतिकृतिदलमेकयुग् भवेदन्यः।
+@@SA: अनयोः कृतियुतिवियुती
+@@SA: रूपोने मूलदे स्याताम्॥४६॥
+@@SA: उदाहरणम्।
+@@SA: वर्गयोगवियोगौ च ययो रूपोनितौ कृती।
+@@SA: बहुधा तौ वद क्षिप्रं वेत्सि चेत् कृतिकौतुकम्॥
+@@SA: अत्रैकेष्टेन जातौ राशी १, ३२। द्वाभ्यां जातौ ८,९। त्रिभिः २७, ८३२।
+@@SA: अर्धेन १८,३३३२। त्र्यंशेन १२७, ८२८१। एवमिष्टवशादनेकधा।
+@@EN: Kṛtikautūhala II (v. 46): find pairs (x, y) such that both x² + y² − 1 and x² − y² − 1 are perfect squares. Rule: x = t³, y = t⁴/2 + 1 — giving (1, 3/2), (8, 9), (27, 83/2), etc.
+@@TOPIC: Kṛtikautūhala (vv. 45–55) — Rule & Worked Examples (§3)
+@@PARA: 3
+@@SA: सूत्रम्।
+@@SA: २इष्टवर्गकृतिर्द्विष्ठा वर्गोनाढ्या द्विसङ्गुणा।
+@@SA: तयोर्योगान्तरे वर्गो घाते रूपयुते भवेत्॥४७॥
+@@SA: उदाहरणम्।
+@@SA: ययोर्योगे वियोगे च वर्गो घाते सरूपके।
+@@SA: तौ वदाऽस्ति तवाऽलं चेदभ्यासः कृतिकौतुके॥
+@@SA: द्विकेनेष्टेन जातौ राशी ४०,२४। त्रिकेण १८०,१४४। सार्धेनैकेन ११७८,४५८। एवमिष्टवशादनेकधा।
+@@EN: Kṛtikautūhala III (v. 47): find pairs (x, y) such that x + y, x − y, and xy + 1 are all perfect squares. Rule: x = 2(t⁴ + t²), y = 2(t⁴ − t²) — giving (40, 24), (180, 144), etc. Accompanied by Padmākara Dvivedī’s Sanskrit algebraic proof (upapatti) and textual apparatus in the expandable Footnotes panel.
+@@APP: [Padmākara Dvivedī — Algebraic Proof (Upapatti) & Editorial Notes]
+@@APP: १. अत्रोपपत्तिः। इष्टस्य वर्गवर्गो घनश्चेत्यादि भास्करसूत्रे यदीष्टमानम् = इ२ तदा राशी, ८(इ२)४+१,८(इ२)३वाइ४२+१, इ३।
+@@APP: अत उपपद्यते सूत्रम्।
+@@APP: २. अत्रोपपत्तिः। कल्प्येते राशी २ (या२ + का२), २( या२– का२)। अत्रालापद्वयं घटत एव। अनयोर्घातः। सैकः = ४ या४ – ४ का४ + १ अयं वर्गः। अतो मूलानयनविधिना २×२ या२ × १ = ४ या२ = ४ का३। या = का२।उत्थापनेन जातौ राशी २ ( का४ + का२ ), २ ( का४ – का२ )। अत उपपन्नं सूत्रम्।
+@@TOPIC: Kṛtikautūhala (vv. 45–55) — Rule & Worked Examples (§4)
+@@PARA: 4
+@@SA: सूत्रमार्या।
+@@SA: १वर्गयुतिः प्रथमा स्या–
+@@SA: दभीष्टयोराहतिर्द्विगुणिताऽन्यः।
+@@SA: संयोगे च वियोगे
+@@SA: पृथक् तयोर्जायते वर्गः॥४८॥
+@@SA: उदाहरणम्।
+@@SA: ययोर्योगे वियोगे च सखे वर्गः प्रजायते।
+@@SA: तौ कौ वद त्वयाऽत्यर्थं यदि वर्गे कृतः श्रमः॥
+@@SA: इष्टे १,२ आभ्यां जातौ राशी ५,४। अथवेष्टे २,३ आभ्यां जातौ राशी १२,१३। वेष्टे १,३ आभ्यां जातौ राशी ६,१०। एवमिष्टवशादनेकधा।
+@@EN: Kṛtikautūhala IV (v. 48): find pairs (x, y) whose sum x + y and difference x − y are both squares. Rule: x = a² + b², y = 2ab — giving (5, 4), (13, 12), (10, 6), etc.
+@@TOPIC: Kṛtikautūhala (vv. 45–55) — Rule & Worked Examples (§5)
+@@PARA: 5
+@@SA: सूत्रमार्या।
+@@SA: २प्रागुक्तौ यौ च तयो–
+@@SA: र्वधकृतिभक्तेष्टघनकृतिहतौ तौ।
+@@SA: राश्योर्योगे विवरे
+@@SA: वर्गो घाते घनो भवति॥४६॥
+@@SA: उदाहरणम्।
+@@SA: राश्योर्योगे वियोगे च वर्गो घाते घनो भवेत्।
+@@SA: सखे यदि विजानासि वद तौ त्वरितं मम॥
+@@SA: अत्र प्राग्वत् राशी ४,५। आभ्यामिष्टदशकघनेन जातौ राशी १००००,१२५००। पञ्चघनेन ६२५४,३१२५४। अथवा राशी १२,१३। आभ्यामिष्टदशकघनेन २५००००५०७,६२५००११७। पञ्चकघनेन १५६२५२०२८,
+@@SA: १५६२५१८७२। एवमिष्टवशादनेकधा।
+@@EN: Kṛtikautūhala V (v. 49): find pairs (x, y) such that x + y = □, x − y = □, and xy = cube. Rule: scale (a²+b², 2ab) by t⁶ / (2ab(a²+b²))² — yielding (10000, 12500), etc. Accompanied by Padmākara Dvivedī’s Sanskrit algebraic proof (upapatti) and textual apparatus in the expandable Footnotes panel.
+@@APP: [Padmākara Dvivedī — Algebraic Proof (Upapatti) & Editorial Notes]
+@@APP: १. अत्रोपपत्तिः स्फुटैव यतः या२ + का२ + २ या.का = (या + का)२ तथा या२ + का२ – २ या. का = (या – का)२।
+@@APP: अतः प्रथमो राशिः = या२ + का२। द्वितीयश्च = या. का। अत उपपद्यते
+@@APP: २. अत्रोपपत्तिः। पूर्वसूत्रेण यदि राशी या२ + का२, २ या. का। केनापीष्टवर्गेण नीलकवर्गेण गुणौ नी२ (या२ + का२),
+@@APP: २ या. का. नी२ कल्प्येते तदाप्यालापद्वयं घटते। अथानयोर्घातः =नी३×२या.का(या२+का२) । अयं धनोऽतो यदि
+@@APP: नी२=(इ३)२(२ या.का.)२.(या२+का२)२
+@@APP: तदा नी४=(इ३)४(२ या. का.)४.(या२+का२)४
+@@APP: अतो घातः =(इ३)४(२ या. का.)३.(या२+का२)३ अयं घनो भवत्येव यतोऽयम्
+@@APP: =इ१२२ या. का(या२+का२)३
+@@APP: =इ३२ या. का(या२+का२)३।
+@@APP: अथ नी२= (इ३)२(२ या. का)२ (या२+ का२)२
+@@APP: =(इ३)२२ या. का(या२+का२)२
+@@APP: अत एतद्गुणा पूर्वोक्तौ राशी कल्प्येतां तदाऽऽलापत्रयं घटत इत्युपपद्यते सर्वम्।
+@@TOPIC: Kṛtikautūhala (vv. 45–55) — Rule & Worked Examples (§6)
+@@PARA: 6
+@@SA: सूत्रमार्या।
+@@SA: १इष्टघनवर्ग एको
+@@SA: विघ्नोऽन्यः पञ्चकृतिहृतौ राशी।
+@@SA: वर्गयुतौ च घनः स्यात्
+@@SA: तयोर्भवेद् धनयुतौ वर्गः॥५०॥
+@@SA: उदाहरणम्।
+@@SA: घनयोगे कयोर्वर्गो वर्गयोगे घनो भवेत्।
+@@SA: तौ वदाशु सखे वर्गकौतुके कुशलोऽसि चेत्॥
+@@SA: एकेनेष्टेन जातौ राशी १२५,२२५। द्विकेन ६४२५,१२८२५।
+@@SA: पञ्चकेन ६२५, १२५०। अर्धेन ११६००,१८००।
+@@SA: त्र्यंशेन ११८२२५,२१८२२५। एवमिष्टवशादनेकधा।
+@@EN: Kṛtikautūhala VI (v. 50): find pairs (x, y) such that x² + y² is a cube and x³ + y³ is a square! Rule: x = t⁶/25, y = 2t⁶/25 (since 1²+2² = 5 and 1³+2³ = 9 = 3²!) — giving (1/25, 2/25), (625, 1250), etc. Accompanied by Padmākara Dvivedī’s Sanskrit algebraic proof (upapatti) and textual apparatus in the expandable Footnotes panel.
+@@APP: [Padmākara Dvivedī — Algebraic Proof (Upapatti) & Editorial Notes]
+@@APP: १. अत्रोपपत्तिः। कल्प्येते राशी इ६का२,या. इ६का२।
+@@APP: अनयोर्वर्गयुतिः =इ१२१+या२का४। अत्र प्रथमखण्डोऽयं इ१२ घनो भवत्येवातो यदि १+या२का२ अयं घनस्तदालापो घटते। कल्प्यते
+@@APP: १+या२का४=१का३∴१+या२=का
+@@APP: ∴या२=का-१ततः या=का-२
+@@APP: ततो राशी इ६का२,इ६का-१का२। अनयोर्घनयुतिः
+@@APP: =इ१८का६१+(का-१)३२। अत्र यदि १+(का-१)३२
+@@APP: अयं वर्गो भवेत्तदा द्वितीयालापश्च घटते। अथ यदि का = ५, तदा या=का-१=२, तथा १+(का-१)३२=१+८=९ अयं स्वत एव वर्गो भवत्यतस्तदुत्थापनेन जातौ राशी इ६२५,२ इ६२५ । अत उपपद्यते।
+@@TOPIC: Kṛtikautūhala (vv. 45–55) — Rule & Worked Examples (§7)
+@@PARA: 7
+@@SA: सूत्रमार्या।
+@@SA: १गुणितो राशिर्याभ्यां
+@@SA: द्विष्ठो रूपान्वितो भवेद् वर्गः।
+@@SA: तद्युतिरष्टविगुणिता
+@@SA: विवरकृतिविभाजिता राशिः॥५१॥
+@@SA: उदाहरणम्।
+@@SA: पञ्चभिस्त्रिभिरभ्यस्तः को राशिः पृथगेकयुग्।
+@@SA: मूलदो जायते तं मे वद कोविद सत्वरम्॥
+@@SA: गुणौ ५,३। जतो राशिः १६।
+@@SA: उदाहरणम्।
+@@SA: को राशिर्निगमैः शैलैः पृथक् क्षुण्णस्त्रिवर्जितः।
+@@SA: मूलदो जायते ब्रूहि कृतिकौतुककोविद॥
+@@SA: उक्तवज्जातो राशिः १। २१ वा १०५७।
+@@EN: Kṛtikautūhala VII — Double Equation (v. 51): find x such that ax + 1 = □ and bx + 1 = □. Rule: x = 8(a+b)/(a−b)² (for a=5, b=3 → x = 16). Footnote gives the general vargaprakṛti (Pell-equation) method for arbitrary constant c (ax − 3 = □, bx − 3 = □ with a=4, b=7 → x = 1, 21, 1057). Accompanied by Padmākara Dvivedī’s Sanskrit algebraic proof (upapatti) and textual apparatus in the expandable Footnotes panel.
+@@APP: [Padmākara Dvivedī — Algebraic Proof (Upapatti) & Editorial Notes]
+@@APP: १. अत्रोपपत्तिः। कल्प्यन्ते क्रमेण गुणकौ, = अ, क, १ = क्षे, राशिः = य, मूले = र, ल। अतः समीकरणद्वयम्
+@@APP: अय+क्षे = र३... (१)। क.य+क्षे = ल२ .............(२)
+@@APP: अनयोरन्तरेण (अ–क) य = (र२–ल२) = (र–ल) (र+ल)
+@@APP: अत्र र–ल = इ (अ–क प्रकल्पनेन, र+ल=यइ
+@@APP: आभ्यां संक्रमणेन र=१२यइ+इ (अ-क=य+इ२(अ-क)२ इ
+@@APP: वर्गकरणेन य२+ २इ२. य (अ-क)-इ३ (अ-क)२४ इ२=अय+क्षे
+@@APP: द्रष्टव्यं (१) समीकरणम्।
+@@APP: छेदगमेन य२ + र इ२ य (अ–क) + इ२ (अ–क)२ = ४ अ.इ.२ य + ४ इ२क्षे।
+@@APP: समशोधनेन य२– २इ.२ य(अ+क) = ४इ२क्षे–इ२(अ–क)२।
+@@APP: वर्गपूरणेन य२–२इ.२ य(अ+क) + इ४ (अ+क)२ = ४इ२(अकइ२+क्षे)।
+@@APP: मूलग्रहणेन य-इ२ (अ+क)±२ इअक. इ२+क्षे
+@@APP: *अतः य=इ२(अ+क)±२इअकइ२+क्षे
+@@APP: प्रकृते क्षे = १ तेन परमाल्पं राशिमानं शून्यं भवितुमर्हति तच्च तदैव संपद्यते
+@@APP: यदा इ२(अ+क)=२इअक.इ२+१ स्यात्। तथा च वर्गकरणेन
+@@APP: इ४(अ+क)२=४ अकइ४+४इ२
+@@APP: समशोधनेन इ४(अ-क)२=४इ२।
+@@APP: अतः इ२=४(अ-क)२। तदा च शून्याधिकं परमाल्पराशिमानम् = २ इ२ (अ+क) उत्थापनेन तादृशराशिमानम् =८(अ+क)(अ-क)२ इत्युपपन्नम्।
+@@APP: ✽ कृतिप्रकृत्या निर्दिष्टक्षेपे ज्येष्ठकनिष्ठके।
+@@APP: साध्ये गुणकयोर्घातं प्रकल्प्य प्रकृतिं ततः॥
+@@APP: द्विगुणज्येष्ठगुणितकनिष्ठेन युतानितः।
+@@APP: गुणयोगहतो ह्रस्ववर्गो राशिर्भवेदिह॥ इति प्रकारान्तरम्।
+@@TOPIC: Kṛtikautūhala (vv. 45–55) — Rule & Worked Examples (§8)
+@@PARA: 8
+@@SA: सूत्रमार्या।
+@@SA: १राशिर्येन समेतो
+@@SA: येनोनः स्यात् कृतिस्तयोरैक्यम्।
+@@SA: इष्टहृदूनं दलितं
+@@SA: स्वघ्नं हीनेन युग् राशिः॥५२॥
+@@SA: उदाहरणम्।
+@@SA: द्विष्ठः सप्तदशाढ्यः कश्चतुर्भिवर्जितः कृतिः।
+@@SA: तं गाणितिकवर्याशु वद वेत्सि कृतिं यदि॥
+@@SA: १७।४ ऐकेनेष्टेन जातो राशिः १०४। त्रिकेण ८।
+@@SA: अर्धेन ६९५३१६। एवमिष्टवशादनेकधा।
+@@EN: Kṛtikautūhala VIII (v. 52): find x such that x + a = □ and x − b = □. Rule: choose t, let m = ((a+b)/t − t)/2, then x = m² + b (for a=17, b=4 → x = 104, 8, etc.). Accompanied by Padmākara Dvivedī’s Sanskrit algebraic proof (upapatti) and textual apparatus in the expandable Footnotes panel.
+@@APP: [Padmākara Dvivedī — Algebraic Proof (Upapatti) & Editorial Notes]
+@@APP: १. अत्रोपपत्तिः। कल्प्यते राशिः = या। ततः प्रश्नोक्त्या
+@@APP: या+क्षे१=का२या-क्षे२=नी२ अनयोरन्तरेण
+@@APP: क्षे१+क्षे२=का२-नी२=(का+नी)(का-नी) अत्र यदि का-नी=इ तदा
+@@APP: क्षे१+क्षे२इ=का+नी=फ
+@@APP: का-नी=इ
+@@APP: ∴नी=फ-इ२
+@@APP: ततः या-क्षे२=नी२∴या=नी२+क्षे३।
+@@APP: अत उपपद्यते सर्वम्
+@@TOPIC: Kṛtikautūhala (vv. 45–55) — Rule & Worked Examples (§9)
+@@PARA: 9
+@@SA: सुत्रमार्या।
+@@SA: १द्विष्ठो राशिर्याभ्यां
+@@SA: सहितो वर्गो भवेत् तयोर्विबरः।
+@@SA: सैको द्विहृतः स्वध्नो-
+@@SA: ऽनल्पविद्वीनो भवेद् राशिः॥५३॥
+@@SA: उदाहरणम्।
+@@SA: पृथक् समन्वितो राशिस्त्रिनिभिश्च दशभिः सखे।
+@@SA: मूलदो जायते तं मे वद वर्गेऽसि चेत् पटुः॥
+@@SA: १०।३ जातो राशिः ६।
+@@EN: Kṛtikautūhala IX–X (vv. 53–54): find x such that x + a = □ and x + b = □ (v. 53: x = ((a−b+1)/2)² − a; for 10, 3 → x = 6) or x − a = □ and x − b = □ (v. 54: x = ((b−a−1)/2)² + b; for 4, 27 → x = 148).
+@@TOPIC: Kṛtikautūhala (vv. 45–55) — Rule & Worked Examples (§10)
+@@PARA: 10
+@@SA: सूत्रमार्या।
+@@SA: २राशिर्द्विष्ठो याभ्यां
+@@SA: रहितः कृतियां प्रयान्ति तद्विवरः।
+@@SA: व्येको दलितः स्वघ्नो-
+@@SA: ऽनल्पसमेतो भवेद् राशिः॥५४॥
+@@SA: उदाहरणम्।
+@@SA: को राशिः सप्तविशत्या चतुर्भिर्वर्जितः पृथक।
+@@SA: मूलदो विद्धि तं पाट्यां पाटवं तेऽस्ति चेत् सखे॥
+@@SA: न्यासः ४।२७ जातो राशिः १४८॥
+@@EN: Kṛtikautūhala IX–X (vv. 53–54): find x such that x + a = □ and x + b = □ (v. 53: x = ((a−b+1)/2)² − a; for 10, 3 → x = 6) or x − a = □ and x − b = □ (v. 54: x = ((b−a−1)/2)² + b; for 4, 27 → x = 148). Accompanied by Padmākara Dvivedī’s Sanskrit algebraic proof (upapatti) and textual apparatus in the expandable Footnotes panel.
+@@APP: [Padmākara Dvivedī — Algebraic Proof (Upapatti) & Editorial Notes]
+@@APP: १ अत्रोपपत्तिः। कल्प्यते राशिः = या। ततः प्रश्नोक्त्या
+@@APP: या + क्षे१ = का२
+@@APP: या + क्षे२ = नी२
+@@APP: अन्तरेण क्षे१ – क्षे२ = का२ – नी२ = (का ⊥ नी) (का - नी)
+@@APP: यदि का – नी = इ तदा
+@@APP: क्षे१-क्षे२इ = फ= का + नी
+@@APP: इ = का – नी
+@@APP: ततः फ+ इ = २ का
+@@APP: ∴ का = फ+इ२
+@@APP: तथा या = का२ – क्षे१। अत्र यदि इ = १ तदाचार्योक्तमुपपद्यते।
+@@APP: २ अत्रोपपत्तिः। कल्प्यते राशिः = या। ततः प्रश्नोक्त्या
+@@APP: या – क्षे१ = का२
+@@APP: या – क्षे२ = नी२
+@@TOPIC: Kṛtikautūhala (vv. 45–55) — Rule & Worked Examples (§11)
+@@PARA: 11
+@@SA: सूत्रमार्या।
+@@SA: १यत्किञ्चित् प्रथमस्त-
+@@SA: वर्गः स्वाङ्घ्र्यून इष्टभक्तोनः।
+@@SA: आद्योनो दलितोऽन्यो
+@@SA: वर्गौक्याढ्यो वधो वर्गः॥५५॥
+@@SA: उदाहरणम्।
+@@SA: वर्गयोगः कयोराश्योर्घाताढ्यः स्यात् पदप्रदः।
+@@SA: तमाशु वद चेद् वर्गकुतुकेऽसि कुतूहली॥
+@@SA: यत्किंचित् प्रथम इति कल्पितः १२। एकेनेष्टेन जातौ राशी हु १२, ९५२। एतावभिन्नार्थं द्विगुणितौ २४।९५। द्विकेनेष्टेन जातौ १२,२०। एतौ सति संभवे चतुर्भिरपवर्तितौ ३,५। एवमिष्टवशादानन्त्यम्। शेषं क्षेत्रोपयोगि तत्रैव वक्ष्ये।
+@@SA: इति कृतिकौतूहलम्।
+@@EN: Kṛtikautūhala XI (v. 55): find pairs (x, y) such that x² + xy + y² = □. Rule: pick arbitrary x and parameter t, set y = ((3x²/4)/t − t − x)/2 — yielding rational/integer triples like (3, 5) since 3²+15+5² = 49 = 7², and (24, 95). Accompanied by Padmākara Dvivedī’s Sanskrit algebraic proof (upapatti) and textual apparatus in the expandable Footnotes panel.
+@@APP: [Padmākara Dvivedī — Algebraic Proof (Upapatti) & Editorial Notes]
+@@APP: अन्तरेण क्षे२ – क्षे१ = का२ – नी२ = (का + नी) (का – नी) अत्रापि यदि का – नी = इ
+@@APP: तदा क्षे२-क्षे१इ = फ = का + नी
+@@APP: इ = का – नी
+@@APP: फ-इ२=नी
+@@APP: तथा या = नी२ + क्षे२।
+@@APP: यदि इ = १ तदाऽऽचार्योक्तमुपपद्यते।
+@@APP: १. अत्रोपपत्तिः। कल्प्येते राशी या, का। ततः प्रश्नोत्त्या
+@@APP: या२ + या का + का२ = नी२
+@@APP: वा या+का२२+३ का२४=नी२
+@@APP: वा ३ का२४=नी२-या+का२२
+
+=== CHAPTER 8 ===
+@@META_SA: घातसमासादिसाम्यम् / योगादितुल्यसाधनम् (श्लो. ५६–५८)
+@@META_IAST: Ghātasamāsādisāmya (vv. 56–58)
+@@META_EN: Parametric Equality of Sums, Products, Squares & Cubes
+@@META_DATE: Prakīrṇakavyavahāra · Rational Homogeneity Methods
+@@TOPIC: Parametric Equality of Sums, Products, Squares & Cubes
+@@PARA: 1
+@@SA: अथ घातसमासादिसाम्यमुच्यते।
+@@SA: सूत्रमार्या।
+@@SA: १इष्टद्वयसंयोगो
+@@SA: द्विष्टस्ताविष्टभाजितौ राशी।
+@@SA: *अभ्यासेन समासः
+@@SA: समस्तयोर्जायते नियतम्॥५६॥
+@@SA: उदाहरणम्।
+@@SA: समे समाससंहती ययोश्च तावनेकधा।
+@@SA: वद द्रुतं त्वया परिश्रमः कृतोऽत्र कर्मणि॥
+@@SA: दृष्टे १।१ अभ्यां जातौ राशी २,२। अथवेष्टे १।२
+@@SA: आभ्याम् ३, ३२ वा ३।४ आभ्याम् ७३, ७४।
+@@SA: एवमिष्टवशादानन्त्यम्।
+@@EN: Sum Equals Product (v. 56): find pairs (x, y) with x + y = xy. Rule: x = (a+b)/a, y = (a+b)/b (or x = a, y = a/(a−1)) — giving (2, 2), (3, 3/2), (7/3, 7/4), etc. Accompanied by Padmākara Dvivedī’s Sanskrit algebraic proof (upapatti) and textual apparatus in the expandable Footnotes panel.
+@@NOTE: Prakīrṇakavyavahāra · Rational Homogeneity Methods
+@@NOTE: Uses homogeneous scaling parameters (a, b) to construct infinitely many rational pairs (x, y) satisfying polynomial equalities: (v. 56) x + y = xy via ((a+b)/a, (a+b)/b) or (a, a/(a−1)); (v. 57) x² + y² = x + y via (a(a+b)/(a²+b²), b(a+b)/(a²+b²)); and (v. 58) six families where x²+y², (x+y)², or xy equals either x³+y³ or (x+y)³.
+@@APP: [Padmākara Dvivedī — Algebraic Proof (Upapatti) & Editorial Notes]
+@@APP: = नी+या+का२नी-या+का२
+@@APP: अत्र यदि नो– य+का२=इ
+@@APP: तदा ३ का२४इ =नी+या+का२=फ
+@@APP: सङ्क्रमेण फ-इ२=या+का२
+@@APP: या = फ-इ-का२।
+@@APP: अत उपपद्यते।
+@@APP: १. अत्रोपपत्तिः। कल्प्येते याशी या, का। ततः प्रश्नोक्त्या या + का = याका ∴या = याका – का =का (या – १)
+@@APP: ∴का = याया-१। अनेन प्रकारान्तरमुपपद्यते।
+@@TOPIC: Ghātasamāsādisāmya (vv. 56–58) — Rule & Worked Examples (§2)
+@@PARA: 2
+@@SA: सूत्रमार्या।
+@@SA: १इष्टे योगेन गुणे२
+@@SA: तस्कृतियोगोद्धृते व राशी स्तः।
+@@SA: वर्गसपासेन तयोः
+@@SA: संयोगो जायते तुल्यः३॥५६॥
+@@SA: उदाहरणम्।
+@@SA: ययोश्च वर्गसंयुतेः समा भवेद् युतिः सखे।
+@@SA: वदाशु तावनेकधा यदीह तेऽस्ति पाटवम्॥
+@@SA: इष्टे १।२ आभ्यां जातौ राशी ३५, ६५।
+@@SA: अथवेष्टे २।३ आभ्यां जातौ राशी १०१३,१५१३।
+@@SA: एवमिष्टवशादानन्त्यम्।
+@@EN: Sum Equals Sum of Squares (v. 57): find pairs (x, y) with x² + y² = x + y. Rule: scale arbitrary (a, b) by (a+b)/(a²+b²) — giving (3/5, 6/5), (10/13, 15/13), etc. Accompanied by Padmākara Dvivedī’s Sanskrit algebraic proof (upapatti) and textual apparatus in the expandable Footnotes panel.
+@@APP: [Padmākara Dvivedī — Algebraic Proof (Upapatti) & Editorial Notes]
+@@APP: अथ या + का = या का या+काया=का
+@@APP: तथा = या + काका =या
+@@APP: अतो यावत्तावत्कालकौ कावपीष्टौ कल्यौ।
+@@APP: अनेन प्रथमः प्रकार उपपद्यते।
+@@APP: * इष्टः प्रथमो राशिर्व्येकेष्टहृतः स एवाऽन्यः। प्रकारान्तरमेतत्।
+@@APP: १. अत्रोपपत्तिः। कल्प्येते राशी या, का। ततः प्रश्नोक्त्या
+@@APP: या२ + का२ = या + का
+@@APP: वा या (या२ + का२) = या (या + का) ∴या = या य+काया२+क२
+@@APP: एवम् का (या२ + का२) = का (या + का) का = का या+काया२+का२
+@@APP: अत उपपद्यते सूत्रम्।
+@@APP: २. इष्टे तद्युतिनिध्ने।
+@@APP: ३. योगः संजायते तुल्यः। इति पाठान्तरम्।
+@@TOPIC: Ghātasamāsādisāmya (vv. 56–58) — Rule & Worked Examples (§3)
+@@PARA: 3
+@@SA: सूत्रमार्या।
+@@SA: + १धनयुतिसके कृतियुति–
+@@SA: युतिकृतिधाताहते त्विष्टे।
+@@SA: घनयुतियुतिघनतुल्या
+@@SA: कृतियुतियुतिकृतिवधां राश्योः॥५८॥
+@@SA: उद्देशकषट्कम्।
+@@SA: ययोश्च वर्गसंयुतियुतेः कृतिर्वधस्तथा।
+@@SA: धनैक्यतुल्यतां ययोर्युतेर्धनस्य तौ वद॥
+@@SA: प्रथमोदाहरणे धनयोगार्थमिष्टे १।२ कृतियुतौ जातौ राशी ५९,१०९।
+@@SA: इष्टे १।२ युतिकृतौ राशी १२।
+@@SA: इष्टे १।२ घाते जातौ राशी २९,४९।
+@@SA: अथवा योगघनार्थमिष्टे १।२ कृतियुतौ जातौ राशी ५२७,१७२७।
+@@SA: इष्टे १।२ युतिकृतौ राशी १३,२३।
+@@SA: इष्टे १।२ घाते जातौ राशी २२३,४२७।
+@@SA: एवं स्वबुद्ध्याऽन्तरादिराशी ज्ञेयौ।
+@@SA: इति योगादितुल्यसाधनम्।
+@@EN: Higher Homogeneous Equalities (v. 58): six families solving x²+y², (x+y)², or xy equal to x³+y³ or (x+y)³ by scaling (a, b) by the appropriate ratio of homogeneous forms. Accompanied by Padmākara Dvivedī’s Sanskrit algebraic proof (upapatti) and textual apparatus in the expandable Footnotes panel.
+@@APP: [Padmākara Dvivedī — Algebraic Proof (Upapatti) & Editorial Notes]
+@@APP: १. अत्रोपपत्तिः। कल्प्येते राशी या, का। ततः प्रश्नोक्त्या
+@@APP: या२ + का२ = या२ + का२
+@@APP: वा, या (या२ + का२) = या (या२ + का२)
+@@APP: या या२+का२या३+का३=या
+@@APP: एवम् का (या + का२) = का (या२ + का२)
+@@APP: का या२+का२या२+का२=का।
+@@APP: एवं द्वितीयप्रश्ने या या+का२या३+का३=या।
+@@APP: का या+का२या३+का३=का।
+@@APP: एवमन्यप्रश्नेष्वपि राशी भवत इति।
+@@APP: + घनयुतियुतिघनभक्ते कृतियुतियुतिकृतिवधाहतेऽभीष्टे। इति पाठान्तरम्
+
+=== CHAPTER 9 ===
+@@META_SA: व्यस्तविधिः, त्रैराशिकम्, बहुराशिकम्, विनिमयः एवं जीवविक्रयः (श्लो. ५९–६३)
+@@META_IAST: Vyastavidhi, Trairāśika, Bahurāśika, Vinimaya & Jīvavikraya (vv. 59–63)
+@@META_EN: Inversion, Rules of Three to Eleven, Barter & Prakīrṇaka Colophon
+@@META_DATE: End of First Vyavahāra (Prakīrṇakavyavahāra)
+@@TOPIC: Inversion, Rules of Three to Eleven, Barter & Prakīrṇaka Colophon
+@@PARA: 1
+@@SA: अथ व्यस्तविधौ सूत्रमार्या।
+@@SA: ✽कृतिपदयोर्हरगुणयो-
+@@SA: र्धनर्णयोर्दृश्यतो विपर्यासः।
+@@SA: स्वांशाधिके विहीने
+@@SA: रूपाढ्याोनांशहृद्राशिः॥५९॥
+@@SA: उदाहरणम्।
+@@SA: + को राशिश्वतुराहतो निजचतुर्भागैस्त्रिभिर्वर्जितः
+@@SA: (षड्युक्तः स्वहतो रसेन विहृतःस्वत्र्यंशयुग्मोनितः।
+@@SA: को राशिश्चतुराहतो निजचतुर्भागैस्त्रिभिर्वर्जितः
+@@SA: षड्युक्तः स्वहतश्च षष्टिविहृतः स्वत्र्यंशयुग्मान्वितः।
+@@SA: तन्भूले द्विविवर्जिते यदि सखे शिष्टं च रूपं द्रुतं
+@@SA: राशि तं वद कोविदास्ति गणिताभ्यासः प्रभूतस्तव॥
+@@SA: न्यासः। गुणः ४। ऋृ ३४। ध त्र वर्गः हारः ६०। ध २३। मू ऋृ २।
+@@SA: दृ १। जातो राशिः १२।
+@@EN: Method of Inversion (Vyastavidhi, v. 59): working backward from the final output, swap × with ÷, + with −, square with square root, and divide by (1 ± p/q) for fractional increases/decreases. Example: solving backwards from 1 recovers x = 12. Accompanied by Padmākara Dvivedī’s Sanskrit algebraic proof (upapatti) and textual apparatus in the expandable Footnotes panel.
+@@NOTE: End of First Vyavahāra (Prakīrṇakavyavahāra)
+@@NOTE: Completes the First Vyavahāra (Prakīrṇakavyavahāra) with: the method of inversion (vyastavidhi, v. 59 — working backward by swapping ×/÷, +/−, and square/root); Direct Rule of Three (trairāśika, v. 60, with unit conversions across drammas, palas, khārīs, and a crawling serpent taking 213 years 4 months for 5½ yojanas); Inverse Rule of Three (vyastatrairāśika, v. 61); Rules of Five, Seven, Nine, and Eleven quantities (pañca- to ekādaśarāśika, v. 62 — interest, textile dimensions, timber volume, and transport wages); commodity barter (vinimaya / bhāṇḍapratibhāṇḍaka); inverse age-pricing (jīvavikraya, v. 63); and Nārāyaṇa’s ornate chapter colophon naming his father Narasiṁha.
+@@APP: [Padmākara Dvivedī — Algebraic Proof (Upapatti) & Editorial Notes]
+@@APP: * छेदं गुणं गुणं छेदमित्यादि भास्करोक्तानुरूपमेवेदम्।
+@@APP: + हस्तलिखितपुस्तके लोकत्रुटिः। अतः कोष्टान्तर्गतो भागो निवेशितः।
+@@TOPIC: Direct Rule of Three (Trairāśika · v. 60)
+@@PARA: 2
+@@SA: अथ त्रैराशिके सूत्रमार्या।
+@@SA: + आद्यान्त्वयोः प्रमाणे–
+@@SA: च्छे समजाती फलं त्वितरजाति।
+@@SA: मध्ये तदन्तताडित–
+@@SA: मादिहृदिच्छाफलं भवति॥६०॥
+@@SA: उदाहरणम्।
+@@SA: नारिकेलफलान्यष्टौ लभ्यन्ते पञ्चभिः पणैः।
+@@SA: चत्वारिंशत्फलानां किं मौल्यं वद सखे मम॥
+@@SA: न्यासः ८।५।४० जातैा ✽द्रम्मौ २ पणश्च १।
+@@SA: अपि च।
+@@SA: सदलानि पलान्यष्टौ कुङ्कुमस्य त्रिभिः पणैः।
+@@SA: सपादैस्तत्षडंशोनैः पणैः किं दशभिर्वद॥
+@@SA: न्यासः ३१४। ८१२। १०१६।
+@@SA: जातानि पलानि २५ कर्षौ २ माषाः १२।
+@@SA: पुञ्जाः ४ गुञ्जाभागाश्च २९३९।
+@@SA: अपि च।
+@@SA: त्रिलवाधिकस्य गुग्गुलफ्लाष्टकस्यार्धयुक् पणत्रितयम्।
+@@SA: तत् किं सगुञ्जकस्य प्रवद सखे पलशतस्याशु॥
+@@SA: न्यास ८१३। ३३२। १००१३२०
+@@SA: जाता द्रम्माः ३ पणाः ६ काकिणी० वराटक० वराटकभागाश्च २१३२०
+@@SA: अपि च।
+@@SA: द्रम्मैश्चतुर्भिर्दशभागहीने-
+@@SA: स्त्रिपादिकोनं कुडवत्रयं चेत्।
+@@SA: अवाप्यते तत् कुडवाधिकायाः
+@@SA: किं खारिकायाः कथयाशु मौल्यम्॥
+@@SA: न्यासः ३१३। ४११०। ११२०
+@@SA: आद्यन्तयेाः पादिकाः कृताः ४५१। ४११०। ३३६१
+@@SA: जाता द्रमाः २९ पणः १ काकिणी १ वराटकाश्च १५१५।
+@@SA: अपि च।
+@@SA: अङ्गुलैश्च सदलैः करं त्रिभिः
+@@SA: संयुतं दिनदलेन याति चेत्।
+@@SA: सर्पिणी च समयेन केन सा
+@@SA: योजनानि सदलानि पञ्च च॥
+@@SA: तत्खण्डस्य पदं विवर्जितमथो द्वाभ्यां) च रूपं द्रुतम्॥
+@@SA: राशिं तं वद कोविदोऽस्ति गणिताभ्यासः प्रभूतस्तव॥
+@@SA: न्यासः। गुणः ४। स्व ३४। ध ६व. भ ६। स्व २३। भा २। मू. अं २। दृ १। जातो राशिः १२।
+@@SA: न्यासः। १३। १२। ५१२। आद्यन्तयोरङ्गुलानि
+@@SA: ५५२।१२।४२२४०००१ जातानि वर्षाणि २१३, मासाः ४।
+@@SA: इति त्रैराशिकम्।
+@@EN: Direct Rule of Three (Trairāśika, v. 60): place Measure (pramāṇa) and Requisition (icchā) of identical kind at the two ends and Fruit (phala) in the middle; answer = (phala × icchā) / pramāṇa. Examples: coconuts, saffron, bdellium, grain khārīs, and a serpent crawling 1½+3 aṅgulas per half-day taking 213 years 4 months to travel 5½ yojanas. Accompanied by Padmākara Dvivedī’s Sanskrit algebraic proof (upapatti) and textual apparatus in the expandable Footnotes panel.
+@@APP: [Padmākara Dvivedī — Algebraic Proof (Upapatti) & Editorial Notes]
+@@APP: + 'प्रमाणमिच्छा च समानजाती' इत्यादि भास्करोक्तमेवेदम्।
+@@APP: * अत्र द्वादशभिः पणैरेको द्रम्मस्तदर्थं परिभाषा द्रष्टव्या।
+@@TOPIC: Inverse Rule of Three (Vyastatrairāśika · v. 61)
+@@PARA: 3
+@@SA: व्यस्तत्रैराशिके सूत्रमार्या।
+@@SA: मौल्याऽसूनां वयसा
+@@SA: हेम्नो वर्णस्य तुल्यधरणेऽपि।
+@@SA: धान्यादीनां कुडवा–
+@@SA: ऽऽदिकस्य मानान्तरे व्यस्तम्॥६१॥
+@@SA: उदाहरणम्।
+@@SA: प्राप्नोति भावपरिहासविलासरम्या
+@@SA: चेत् षोडशाब्दवनिता दशनिष्कभाटीम्।
+@@SA: तन्मे द्रुतं प्रवद विंशतिवत्सरायाः
+@@SA: का भाटिका गणकवर्य विटेन देया॥
+@@SA: न्यासः १६।१०।२०। जाता भाटिका निष्काः ८।
+@@SA: अपि च।
+@@SA: द्विधूरुक्षाऽष्टभिर्निष्कैर्यदि संप्राप्यते सखे।
+@@SA: स पञ्चधूरवाप्येत निष्कैश्च कतिभिर्वद॥
+@@SA: न्यासः।२।८।५। जाता निष्काः ३१५।
+@@SA: अपि च।
+@@SA: षड्गुञ्जिकेन माषेण सुवर्णत्रिशती सखे।
+@@SA: तुलिता यदि सा पञ्चमाषेण वद किं भवेत्॥
+@@SA: न्यासः ६।३०००।५। जाताः सुवर्णाः ३६०।
+@@SA: अपि च।
+@@SA: मापितं कुडवेनैव पादिका षोडशेन चेत्।
+@@SA: खारिका शतषट्कं स्यात् पादिकाष्टादशेन किम्॥
+@@SA: न्यासः १६। ३००।१८। जाताः खार्यः ५३३,
+@@SA: कुडवा ६, पादिकाश्च १२१३।
+@@SA: इति व्यस्तत्रैराशिकम्।
+@@EN: Inverse Rule of Three (Vyastatrairāśika, v. 61): used when output decreases as input increases — value vs. age of living beings, gold weight vs. fineness, and grain count vs. larger measuring vessels (answer = pramāṇa × phala / icchā).
+@@TOPIC: Rules of Five, Seven, Nine & Eleven (Bahurāśika · v. 62)
+@@PARA: 4
+@@SA: पञ्चराशिकादौ सूत्रमार्या।
+@@SA: व्यत्यासं हरफलयोः
+@@SA: ✽कृत्वाऽल्पराशिंघाताऽऽप्ते।
+@@SA: बहुराशिवधे व स्यात्
+@@SA: पञ्चादिषु राशिकेषु फलम्॥६२॥
+@@SA: उदाहरणम्।
+@@SA: मासेन पञ्चकशतेन हि वत्सरेण
+@@SA: किं स्यात् फलं द्रुततरं वद पञ्चषष्टेः।
+@@SA: मूलं फलात् कथय मूलकलान्तराभ्यां
+@@SA: कालं प्रचक्ष्व यदि कोविद वेत्सि पाटीम्॥
+@@SA: न्यासः १०१००५१२६५जातं कलान्तरम् ३९।
+@@SA: पुनर्न्यासः। ११००५१२. . .३९
+@@SA: जातं मूलधनम् ६५।
+@@SA: पुनर्न्यासः। ११००५. . .६५३९ जाता मासाः १२।
+@@SA: एवं प्रमाणकालादि।
+@@SA: अपि च।
+@@SA: व्यङ्घ्रेः शतस्य हि फलं सदलद्वयं यत्
+@@SA: पक्षेण पक्षसहितैर्दशभिश्च मासैः।
+@@SA: षस्मां तदा सदलषष्टिसमन्वितानां
+@@SA: कि स्यात् फलं प्रवद भो यदि वेत्सि पाटीम्॥
+@@SA: न्यासः १२१००१४२१२१०१२१८०. . . जातं कलान्तरम् ३५।
+@@SA: अपि च।
+@@SA: प्राप्यते च पणसप्तकं त्रिभि–
+@@SA: र्वासरैर्भृतिभुजा नरेण च।
+@@SA: वामरैर्द्विगुणितैस्तु पञ्चभिः
+@@SA: षड्भिरत्र पुरुषैः किमाप्यते॥
+@@SA: न्यासः १३७५१० जाता द्रम्माः ११, पणाः ८।
+@@SA: सप्तराशिकोदाहरणम्।
+@@SA: त्रिहस्तविस्तारपटी त्रिवर्ग–
+@@SA: देर्घ्या पुराणैर्दशभिः कतिंश्चेत्।
+@@SA: अवाप्यते द्वादशहस्तदैर्घ्ये
+@@SA: पटीत्रये पञ्चकविस्तृतौ किम्॥
+@@SA: न्यासः ३९१०१०५१२३ जातो निष्कः १ द्रम्माः ३ पणाः ८।
+@@SA: नवराशिकोद्देशकः।
+@@SA: विस्तारे च करद्वयं नवकरा दैर्घ्ये च पिण्डे करो
+@@SA: दारोर्यस्य स लभ्यते गजमितैर्द्रम्मैस्तु दारुद्वयम्।
+@@SA: विस्तारे त्रिकरं दिवाकरकरायामं द्विपिण्डं द्रुतं
+@@SA: मौल्यं तस्य कियद् वदाऽमलमते त्वं वेत्सि पाटीं यदि॥
+@@SA: न्यासः २९११८३१२२२ जातौ निष्कौ २ द्रम्माः ४।
+@@SA: एकादशराशिकोदाहरणम्।
+@@SA: स्तम्भः पञ्चदशोच्छ्रयो गुणकरव्यासोऽर्धपिण्डश्व तत्
+@@SA: पञ्चक्रोशविचालनाय शकटी प्राप्नोति चेत् षट् पणान्।
+@@SA: क्रोशाष्टानयनाय दारुदशकं माने त्रियुक्ते सखे
+@@SA: तस्मिन् किं वद भाटकं द्रुततरं त्वं वेत्सि पाटीं यदि॥
+@@SA: न्यासः १५३१२१५५१८६३१२१०८ जाता भाटके निष्काः ३ द्रम्माः ६ पणाः ४ काकिण्यः ३ वराटकाः ४।
+@@SA: इति पञ्चराशिकादिचतुष्टयम्।
+@@EN: Compound Proportion — Rules of 5, 7, 9 & 11 Quantities (v. 62): write the two sides in columns, transpose the fruit (phala) and denominators across sides, and divide the product of the larger column by the product of the smaller column. Examples: simple interest (finding interest, principal, or time), wage bills, cloth pricing, timber volume pricing, and hauling logs over 8 krośas. Accompanied by Padmākara Dvivedī’s Sanskrit algebraic proof (upapatti) and textual apparatus in the expandable Footnotes panel.
+@@APP: [Padmākara Dvivedī — Algebraic Proof (Upapatti) & Editorial Notes]
+@@APP: * 'र्मिथो विधायाऽल्पराशिघाताऽऽप्ते' इति पाठोऽनुमीयते। प्रकारश्च 'पञ्चसप्तनवराशिकादिके' इत्यादि भास्करोक्तानुरूप एव।
+@@TOPIC: Barter (Vinimaya / Bhāṇḍapratibhāṇḍaka)
+@@PARA: 5
+@@SA: विनिमये सूत्रम्।
+@@SA: १व्यस्तस्वहृते मौल्ये
+@@SA: भाण्डप्रतिभाण्डको भवति विधिः प्राग्वत्।
+@@SA: उदाहरणम्।
+@@SA: द्रम्मेण दाडिमफलत्रिशती पणेन
+@@SA: पञ्चोनितं च विपणौ शतमाम्रकाणाम्।
+@@SA: ब्रूह्याम्रकाणि दशकेन हि दाडिमानां
+@@SA: दक्षोऽसि चेद् विनिमये कति मित्र तानि॥
+@@SA: न्यासः १३००१०११२९५ जातान्याम्रकाणि ३८।
+@@SA: इति विनिमयविधिः।
+@@EN: Barter (Vinimaya) & Inverse Age-Pricing (Jīvavikraya, v. 63), followed by the colophon of Prakīrṇakavyavahāra (First Vyavahāra): transpose prices in barter (300 pomegranates/dramma vs. 95 mangoes/paṇa → 10 pomegranates = 38 mangoes) and transpose ages in inverse living-being valuation.
+@@TOPIC: Inverse Age Valuation (Jīvavikraya · v. 63) & Colophon
+@@PARA: 6
+@@SA: अथ जीवविक्रये सूत्रम्।
+@@SA: विहिते तु वैपरीत्ये
+@@SA: वयसोः प्राणिक्रये विधिः प्राग्वत्॥६३॥
+@@SA: उदाहरणम्।
+@@SA: चेत् षोडशाब्दवनितायुगलस्य निष्क–
+@@SA: षष्टिर्भवेत् कथय मे नखवत्सराणाम्।
+@@SA: षण्णां नितम्बभरमन्थरगामिनीनां
+@@SA: मौल्यं च किं गणकवर्य सुलोचनानाम्॥
+@@SA: न्यासः १६२६० २०६ लब्धं निष्काः १४४।
+@@SA: पञ्चराशिके द्विवारं त्रैराशिकं सप्तराशिके त्रिवारं नवराशिके चातुर्वारमेकादशराशिके पञ्चवारं भाण्डप्रतिभाण्डजीवविक्रययोर्व्यस्तत्रैराशिकं त्रैराशिकं चेति।
+@@SA: इति सकलकलानिधिनरसिंहनन्दनगणितविद्याचतुराननश्री–
+@@SA: नारायणपण्डितविरचितायां गणितपाट्यां कौमुद्यां
+@@SA: प्रकीर्णकानि समाप्तानि।
+@@SA: इति प्रकीर्णकव्यवहारः प्रथमः।
+@@EN: Barter (Vinimaya) & Inverse Age-Pricing (Jīvavikraya, v. 63), followed by the colophon of Prakīrṇakavyavahāra (First Vyavahāra): transpose prices in barter (300 pomegranates/dramma vs. 95 mangoes/paṇa → 10 pomegranates = 38 mangoes) and transpose ages in inverse living-being valuation. Accompanied by Padmākara Dvivedī’s Sanskrit algebraic proof (upapatti) and textual apparatus in the expandable Footnotes panel.
+@@APP: [Padmākara Dvivedī — Algebraic Proof (Upapatti) & Editorial Notes]
+@@APP: १ तथैव भाण्डप्रतिभाण्डके विधिः' इत्यादि भास्करोत्कानुरूपमेवेदम्।
+@@APP: 'व्यत्ययविहिते मौल्ये भाण्डप्रतिभाण्डके विधिस्तद्वत्'। इति पाठान्तरम्
+
+=== CHAPTER 10 ===
+@@META_SA: मिश्रव्यवहारः (१) — प्रक्षेपकाः
+@@META_IAST: Miśravyavahāra I · Prakṣepaka
+@@META_EN: Mixture Mathematics: Proportional Partnerships & Allocation
+@@META_DATE: Second Vyavahāra (Miśravyavahāra) · Part 1
+@@TOPIC: Mixture Mathematics: Proportional Partnerships & Allocation
+@@PARA: 1
+@@SA: अथ मिश्रव्यवहारः।
+@@SA: तत्र सूत्रम्।
+@@SA: प्रक्षेपास्तद्युतिहृत
+@@SA: मिश्रेण हताः पृथक् फलानि स्युः।
+@@SA: उदाहरणम्।
+@@SA: त्रिपञ्चसप्ताङ्कमितानि येषां
+@@SA: नवहतान्यादिधनानि विद्वन्।
+@@SA: चतुःशती षोडशवर्जिता च
+@@SA: जाता पृथग् लाभमितिं वदाशु॥
+@@SA: न्यासः २७।४५।६३।८१ मिश्रधनम् ३८५। जातानि पृथग् लाभमूलानि ४८।८०।११२।१४४। एतानि पूर्वमूलैरूनितानि जाता लाभाः २१।३५।४९।६३॥ अथ वा मूलधनैक्यम् २१६ मिश्रधनैक्यादपास्य जातो लाभयोगः १६८ अस्मात् प्राग्वज्जाता लाभास्त एव २१।३५।४९।६३।
+@@SA: अपि च।
+@@SA: मध्याज्यदुग्धदधिभिर्दशगुणितत्र्यादिचयफलप्रमितैः।
+@@SA: आलोड्यैकत्र शिवं संस्नाप्यापूरितेषु कलशेषु॥
+@@SA: मध्वादिपलानां मे पृथक् पृथक् तेषु का संख्या।
+@@SA: न्यासः ३०।६०।९०।१२० अत्र मध्वानयने मिश्रम् ३०। प्रक्षेपकरणे मधुघटे जातानि मध्वादीनां पलानि ३।६।९।१२ एतावन्त्येव सर्वघटेषु मधुपलानि। एवमाज्यघटे मध्वादीनां पलानि ६।१२।१८।२४ एतावन्त्येव सर्वघटेष्वाज्यपलानि। एवं क्षीरघटे मध्वादीनां पलानि ९।१८।२७।३६ एतावन्त्येव सर्वघटेषु क्षीरपलानि। एवं दधिघटे मध्वादीनां पलानि १२।२४।३६।४८ एतावन्त्येव सर्वघटे दधिपलानि॥
+@@SA: अपि च।
+@@SA: सखे चतुर्णां वणिजां क्रमेण
+@@SA: पञ्चादिकाश्वैर्दिवसैः षढश्वैः।
+@@SA: संचारितैः क्षेत्रधनं पणानां
+@@SA: सहस्रमेकं वद किं पृथक् स्यात्॥
+@@SA: न्यासः ५६६७७८८९ मिश्रपणाः १००।
+@@SA: निजदिनगुणततुरङ्गा जाताः प्रक्षेपकाः ३०।४२।५६।७२।
+@@SA: अतो जाताः पृथक् पृथक् पणाः १५०।२१०।२८०।३६०।
+@@SA: इति प्रक्षेपकाः।
+@@EN: Proportional Sharing (Prakṣepaka): each share = (individual contribution × total mixture) / (sum of contributions). Applied to business partnerships, equalizing honey/ghee/milk/curd mixtures across four ritual pots, and horse-grazing rent weighted by horses × days.
+@@NOTE: Second Vyavahāra (Miśravyavahāra) · Part 1
+@@NOTE: Opens the Second Vyavahāra (Miśravyavahāra — commercial and mixture problems) with proportional division (prakṣepaka): dividing joint mercantile profits in proportion to capital investments (27, 45, 63, 81), equalizing blended liquids (honey, ghee, milk, curds) across four ritual vessels, and apportioning pasture rent among four merchants weighted by horses × days.
+
+=== CHAPTER 11 ===
+@@META_SA: मिश्रव्यवहारः (२) — क्रयविक्रयविधानम् (श्लो. १–३)
+@@META_IAST: Miśravyavahāra II · Krayavikraya (vv. 1–3)
+@@META_EN: Buying, Selling, Equal-Profit Allocation & Mixed Commodity Pricing
+@@META_DATE: Miśravyavahāra · Part 2
+@@TOPIC: Buying, Selling, Equal-Profit Allocation & Mixed Commodity Pricing
+@@PARA: 1
+@@SA: अथ क्रयविक्रयविधानम्।
+@@SA: सूत्रम्।
+@@SA: मिश्रं भवेत् क्रयार्घः
+@@SA: क्रयश्च मिश्रं तु विक्रयो मूलम्॥१॥
+@@SA: मूलं च विक्रयार्घो
+@@SA: विक्रयहीनः क्रयो लाभः।
+@@SA: ज्ञेयमनुपातविधिना
+@@SA: यद्यदविदितं फलं तत् तत्॥२॥
+@@SA: प्राग्वद्रूपसमुत्थित–
+@@SA: मिश्रात् प्रक्षेपकरणेन॥
+@@SA: उदाहरणम्।
+@@SA: गृहीत्वाऽष्टक्रयेणैव शालितण्डुलखारिकाः।
+@@SA: विक्रीताः पञ्चकेनाऽत्र लाभः षष्टिर्धनं वद॥
+@@SA: न्यासः। क्रयः ८ विक्रयः ५ लाभः ६०। अत्र 'मिश्रं भवेत् क्रयार्घ'—इत्यादिविधिना क्रयो मिश्रधनाख्यः। विक्रयोनः क्रयो लाभः। यदि लाभस्याऽस्य ३ मिश्रधनमूले ८।५ तदा षष्टेः ६० के इति जाते मिश्र–मूलधने १६०।१००॥
+@@SA: अथाऽज्ञातक्रये न्यासः। क्रयः ८ विक्रय ५ मिश्र–धनमूलधने १६०।१००। अत्रानुपातः। यदि विक्रयस्याऽस्य १०० अयं क्रयः १६० तदाऽस्य ५ क इति जातः क्रयः ८॥
+@@SA: अज्ञाते विक्रये न्यासः। क्रयः ८ विक्रयः ० मिश्रधनमूलधने १६०।१००। अत्रानुपातः। यदि क्रयस्याऽस्य १६० विक्रयोऽयं १०० तदाऽस्य ८ क इति जातो विक्रयः ५॥
+@@SA: अपि च।
+@@SA: शालिगोधूमकुल्माषखार्यः सखे
+@@SA: रामवाणाऽद्रिसंख्याः क्रयाः सप्ततिः।
+@@SA: रूपहीना धनं विक्रया भूकरा–
+@@SA: ग्न्युन्मितास्तुल्यलाभं धनं किं पृथक्॥
+@@SA: लाभयुक्तानि तुल्यानि वित्तानि वा
+@@SA: लाभहीनानि वा स्युः कथं ब्रूहि मे।
+@@SA: न्यासः ३११५२१७३१ मूलानां मिश्रधनम् ६९। अत्रानुपाताद्रपलाभ–
+@@SA: मूलानि १२२३३४ प्रक्षेपकरणेन जातानि मूलधनानि १८।२४।२७।
+@@SA: समलाभाः ३६।
+@@SA: अथ द्वितीयोदाहरणे सलाभमूलधने आलापिते सलाभमूलधनानि १३२५३७ प्रक्षेपकरणेन जातानि मूलधनानि १९९७१२२२३९२१२२२५५५१२२। तृतीयोदाहरणे विलाभमूलधने आलापिते तदुदाहरणम्।
+@@SA: अपि च।
+@@SA: रसाद्रीभाः क्रया बाणरसशैलाश्च विक्रयाः।
+@@SA: मिश्रेऽत्यष्ट्यश्विनो मूलं विलाभं सदृशं कथम्॥
+@@SA: न्यासः। ६५७६८७ मूलानां मिश्रधनम् २१७।
+@@SA: अत्रानुपातादुविलाभरूपाज्जातानि मूलधनानि ७५।७२।७०। लाभोनमूलधनं समधनम् ६०।
+@@EN: Commercial Buying & Selling (Krayavikraya, vv. 1–3): maps purchase rate, sale rate, profit, and capital onto proportional sharing to find unknown prices or equal-profit / equal-proceeds commodity allocations, weighted spice rates, and fruit/bird exchanges.
+@@NOTE: Miśravyavahāra · Part 2
+@@NOTE: Establishes commercial buying-and-selling proportions (vv. 1–3): recovering capital, proceeds, buying rate, or selling rate from profit; partitioning total capital across grain commodities (rice, wheat, pulses) to achieve equal profit, equal gross proceeds, or equal profit-reduced shares; purchasing equal or fixed-ratio quantities of spices (ginger, asafoetida, pepper, sandalwood, saffron) for a given sum; and mixed currency-rate fruit and swan-peacock exchange problems.
+@@TOPIC: Miśravyavahāra II · Krayavikraya (vv. 1–3) — Rule & Worked Examples (§2)
+@@PARA: 2
+@@SA: सुत्रम्।
+@@SA: निजभागहते मूल्ये
+@@SA: स्वपण्यसक्ते विधिः प्राग्वत्॥२॥
+@@SA: उदाहरणम्।
+@@SA: द्रम्मेण पादयुतमेकपलं च शुण्ठ्या
+@@SA: द्वाभ्यां त्रिभागयुतमेकपलं च हिङ्गोः।
+@@SA: द्रम्मैस्त्रिभिर्मगधिकापलमेकमाद्यं
+@@SA: पञ्चांशकेन वद किं दशभिः समं मे॥
+@@SA: न्यासः। १११२१३ मिश्नम् १०। रूपसमभागमौल्यानि ४५३२५२। अतः प्राग्वत् प्रक्षेपकरणेन जातानि शुण्ठ्यादीनां मौल्यानि ५३२५८१२५२४
+@@SA: शुण्ठ्यादीनां समपलानि २५१२
+@@SA: अपि च।
+@@SA: निष्केण चन्द्रनपलद्वयमाप्यते चेद्
+@@SA: द्वाभ्यां च कुङ्कुमपलं शरसम्मितं च।
+@@SA: ईशार्चनाय मम देहि सुचन्दनं च
+@@SA: सत्कुङ्कुयं द्विगुणितं दशभिश्च निष्कैः॥
+@@SA: न्यासः। ११२१२१५१ मिश्रधनम् १०।
+@@SA: एकद्विरूपभागमूल्यम् १२४५। प्रक्षेपकरणेन जाते चन्दनकुङ्कुममूल्ये ५०१३ ८०१३ अतश्चन्दनकुङ्कुमलमाने १००१३ २००१३।
+@@SA: अपि च।
+@@SA: द्वित्रिचतुर्भिर्निष्कैस्त्रिचतुःपञ्चार्घकेण च क्रीत्वा।
+@@SA: चणगोधूमतिलानां तुल्यास्ते राशयश्च पुनः॥
+@@SA: पञ्चाङ्गनगप्रमितैर्निष्कैरङ्गागवसुमितार्घेण।
+@@SA: विक्रीतो लाभानां योगे सप्तोनिता त्रिशती॥
+@@SA: तत्र पृथक्त्वाल्लाभश्चणकादीनां पृथक् च मूलधनम्।
+@@SA: वद यदि गणिताऽहङ्कृतिरस्ति कृतिन् कौशलं तव चेत्।
+@@SA: न्यासः। १२३५६१३४६७१४५७८ लाभमिश्रम् २९३।
+@@SA: अत्रापि 'निजभागहते मूल्ये' इत्यादिना रूपसमराशीनां सलाभमूलधनानि ५६६७७८। एभ्यः पूर्वमूलान्यपास्य जाताः पृथग्लाभाः
+@@SA: १६३२८३४०। अत्र प्रक्षेपकरणेन जाताः पृथग्लाभाः १४०। ९०। ६३। अत्र त्रैराशिकम्। यदि लाभयोगस्यास्य २९३८४० एतानि मूलधनानि २३३४४५ सलाभानि ५६६७७८तदा लाभयोगस्य २९३ कानीति जातानि मूलधनानि ५६०। ६३०। ६७२। सलाभानि च ७००। ७२०। ७३५।
+@@SA: अपि च।
+@@SA: द्रम्मेण दाडिमफलं शतपञ्चकोनं
+@@SA: विद्वन् पणेन सहकारफलानि पञ्च।
+@@SA: लब्धानि यैर्वद फलानि पणैश्च तेषां
+@@SA: योगेन सप्तरहितं च शतं कथं स्यात्॥
+@@SA: न्यासः १२९५१५ मिश्रम् ९३। अत्रानुपातेन सममौल्यफलानि ज्ञेयानि। तद्यथा। यद्येकेन पणेन पञ्च सहकारफलानि तदा पणद्वादशकेन किमिति जाते पणद्वादशफलमाने ९५। ६०। प्रक्षेपकरणेन जाते सहकारदाडिमफलमाने ३६। ५७। अथवा द्वादशपणानां दाडिमानां पञ्चोनशतं तदैकस्य पणस्य किमिति जाते एकपणफलमाने ९५१२५१प्रक्षेपकरणेन ते एव दाडिमसहकारफलमाने ५७। ३६।
+@@SA: अपि च।
+@@SA: लभ्यन्ते नवकेकिनोऽलसमणिप्रौढैः सखे पञ्चभि–
+@@SA: र्हंसैर्हंसशरांशकैस्त्रिभिरपि प्राप्ताश्च ये केकिनः।
+@@SA: तेषां शिष्टमरालबालवयसां योगाश्चतुर्वर्जिता
+@@SA: जाता मे त्रिशती वदाशु कति ते हंसा मयूराः पृथक्॥
+@@SA: न्यासः। हं ५म ९ हंसानां मिश्रम् १९६।
+@@SA: अत्र त्रैराशिकम्। यदि पञ्चभिर्मरालैर्नव केकिनो लभ्यन्ते तदा पञ्चमांशैस्त्रिभिः कतीति न्यासः ५, ९, ३५लब्धम् २७२५। पञ्चमांशत्रयं रूपादपास्य शेषम् २५। अनेन लब्धमेतद्युतं जातम् ३७२५। यद्यनेन मिश्रेण ३७२५ हंसप्रमाणं रूपं १ तदोद्दिष्टमिश्रेण २९६ किमिति जातं हंसयूथमानम् २००।
+@@SA: इति क्रयविक्रयौ।
+@@EN: Commercial Buying & Selling (Krayavikraya, vv. 1–3): maps purchase rate, sale rate, profit, and capital onto proportional sharing to find unknown prices or equal-profit / equal-proceeds commodity allocations, weighted spice rates, and fruit/bird exchanges.
+
+=== CHAPTER 12 ===
+@@META_SA: मिश्रव्यवहारः (३) — वृद्धिधनम् एवं स्कन्धक-निर्मुक्तकालः (श्लो. ४–१७)
+@@META_IAST: Miśravyavahāra III · Vṛddhidhana & Skandhaka Installments (vv. 4–17)
+@@META_EN: Interest, Mutual Loan Equalization & Installment Debt Extinction
+@@META_DATE: Miśravyavahāra · Part 3
+@@TOPIC: Interest, Mutual Loan Equalization & Installment Debt Extinction
+@@PARA: 1
+@@SA: अथ वृद्धिधनम्।
+@@SA: तत्र रूपोत्थितोद्देशः।
+@@SA: शतेन मासेन च पञ्चकेन वर्षेण साष्टं शतमेव जातम्।
+@@SA: सवृद्धिमूलं वद किं पृथग् मे कलान्तरं मूलधनं च मित्र॥
+@@SA: न्यासः। ११००५१२१ मिश्रम् १०८। अत्र रूपं मूलं कृत्वा जाते मूलकलान्तरे १२३५। प्रक्षेपकरणेन जाते मूलकलान्तरे १३५२। ८१२।
+@@SA: अपि च।
+@@SA: मासेन निष्कयुगलेन धनं गृहीत्वा
+@@SA: दत्तं हि पञ्चकशतेन पुनस्तदेव।
+@@SA: लाभस्तु पञ्च नवसङ्गुणिताः प्रजातो
+@@SA: मासैः सखे वद धनं दशभिश्च किं स्यात्॥
+@@SA: न्यासः। १ १००२१०१११००५१०१लाभयोगः ४५। रूपमूलधनलाभः३१०
+@@SA: अतोऽनुपातः। यद्यस्य लाभस्येदं मूलधनं रूपं तदोद्दिष्टलाभस्य किमिति न्यासः ३१०। १। ४५। जातं मूलधनम् १५०। अतः पञ्चराशिकेन जाते कलान्तरे ३०। ७५।
+@@SA: अपि च।
+@@SA: दत्तं द्विकत्रिकचतुष्कफलेन वित्तं
+@@SA: खण्डैस्त्रिभिश्च शतमाशु वदाऽर्यवर्य।
+@@SA: मात्रेषु पञ्चगजदिक्प्रमितेषु तस्मिन्
+@@SA: खण्डत्रयेऽपि च फलं सदृशं कथं स्यात्॥
+@@SA: यद्वा फलेन सहितं निजखण्डवित्तं
+@@SA: तुल्यं भवेदपि फलोनधनं समं वा।
+@@SA: प्रथमोदाहरणे समफलमालापितं रूपं फलं प्रकल्प्य न्यासः १५१००२११८१००३१११०१००४१ अत्र रूपफलानां मूलधनानि१०१।२५६।५२।
+@@SA: प्रक्षेपकरणेन जातानि मूलधनानि ६०। २५। १५।
+@@SA: समकलान्तरम् ६। अथ द्वितीयोदाहरणे सफलं सममूलमालापितं तत्र रूपं सममूलं प्रकल्प्य न्यासः
+@@SA: ११००२ ५११८१००१३११०१००१४ मिश्रधनम् १००।जातानि रूपमूलधनस्य कलान्तराणि
+@@SA: १११०।३११५।७५। यदि सकलान्तरस्य १११० मूलधनं १ तदा रूपस्य किमिति जातं प्रथममूलधनम् १०११। एवमन्ययोः २५३१। ५७। प्रक्षेपकरणेन जातानि मूलधनानि
+@@SA: २१७०५८। १९२५५८।१७०५५८।
+@@SA: एभ्योऽनुपातेन कलान्तराणि २१७५८। ४६२५८। ६८२५८सकलान्तरं सममूलधनम् २३८७५८। तृतीयोदाहरणे विकलान्तराणि समधनानि न्यासः।
+@@SA: ११००२५१८११०१००१००३४ मिश्रधनम् १०० अत्र प्राग्वद्रूपमूलानि११०६२५२५एतानि पृथग्रूपादपादल्प शेषम् ९१०। १९२५। ३५। त्रैराशिकम्। यदि शेषस्यास्य ९१०मूलधनं रूपं तदा रूपस्य किमिति जातं मूलधनम् १०९ एवमन्ययोः २५१९। ५३। प्रक्षेपकरणाज्जातानि मूलधनानि १९०७। २२५७। २८५७। एभ्योऽनुपातेन कलान्तराणि १९७। ५४७। ११४७। फलोनसमधनम् १७१७।
+@@SA: अपि च।
+@@SA: दत्तं धनं धनवता कियदाद्यवर्षे
+@@SA: विप्राय केनचिदपि द्विगुणं च विद्वन्।
+@@SA: वर्षं प्रति प्रवद पञ्चभिरेव वर्षै–
+@@SA: र्जातं शतं च षडशीत्यधिकं किमाद्यम्॥
+@@SA: अत्र प्रथमवर्षे क्रियावतरणार्थं रूपमेव कल्पितं परेषु यथोत्तरं द्विगुणम्। न्यासः १। २। ४। ८। १६। मिश्रधनम् १८६। प्रक्षेपकरणेन जातानि धनानि ६। १२। २४। ४८। ९६।
+@@SA: सूत्रम्
+@@SA: इष्टकलान्तरहीना—
+@@SA: धिकेष्टभक्तेष्टमिह भवेन्नीवी।
+@@SA: १इष्टान्तरिता नीवी
+@@SA: कलान्तरं जायते नियतम्॥४॥
+@@SA: अन्योऽन्यकलान्तरयुत—
+@@SA: हीने नीव्यौ समे भवतः।
+@@SA: उदाहरणम्।
+@@SA: मासेन पञ्चकचतुष्कशतेन दत्तं
+@@SA: द्वैधं हि मासदशसप्तसमुद्भवाभ्याम्।
+@@SA: अन्योऽन्यसम्मिलितमेव कलान्तराभ्यां
+@@SA: तुल्यं धनं भवति चापि विवर्जिताभ्याम्॥
+@@SA: ११००५७१ ११०१००१४ अत्र७२०|करणमिष्टम्२५ १। अस्य कलान्तरम् 'हीनाधिकेष्ट—'इति, इष्टाद्रूपादपास्य शेषे १३२०। ३५। आभ्यां पृथगिष्टे भक्ते जाते मूलधने २०१३। ५३। एते पृथग् रूपान्तरिते जाते कलान्तरे ७२०। २५। अभिन्नार्थमेकोनचत्वारिंशता गुणिते जाते मूलधने ६०। ६५ कलान्तरे च २६। २१। समधने ८६। ८६
+@@SA: द्वितीयोदाहरणे अन्योऽन्यकलान्तरवर्जिते समे मूलधने आलापिते तदर्थं न्यासः।
+@@SA: ११००५ ७१ ११०१००१४ अत्र करणम्। प्राग्वत् कलान्तरे ७२०। २५। हीनाधिकेष्ट—इति रूपाधिके २७२०। ७५। आभ्यां पृथगिष्टे हृते जाते मूलधने २०२७। ५७। एते रूपान्तरिते जाते कलान्तरे ७२७। २७। अन्योऽन्यकलान्तरवर्जिते मूलधने समे ८६१८९। ८६१८९। अभिन्नार्थमेकोननवत्यधिकशतगुणिते जाते अभिन्ने १४०। १३५। कलान्तरे ५४। ४९। समधने ८६। ८६।
+@@EN: Simple Interest & Capital Partitioning (Vṛddhidhana): separates principal and interest from a combined maturity sum, computes arbitrage profit on re-lent funds, partitions ₹100 into three loans yielding equal interest / equal maturity / equal discounted value, and sums a 5-year doubling donation. Mutual Interest Equalization (v. 4): determines two principals whose cross-added (P₁+I₂ = P₂+I₁) or cross-subtracted (P₁−I₂ = P₂−I₁) amounts are equal, using an assumed unit interest rate. Accompanied by Padmākara Dvivedī’s Sanskrit algebraic proof (upapatti) and textual apparatus in the expandable Footnotes panel.
+@@NOTE: Miśravyavahāra · Part 3
+@@NOTE: One of the richest financial-mathematics sections in classical Sanskrit: separating principal and accrued interest from a mixed sum; lending borrowed money at a higher interest rate; splitting capital into three parts for equal interest, equal maturity amount, or equal interest-deducted value; doubling-by-year donations; cross-exchanged mutual interest equalization (v. 4); separating sums of mixed principals, times, and rates via linear and quadratic equations (vv. 5–9); and Nārāyaṇa’s remarkable series of installment loan-amortization rules (skandhaka / nirmuktakāla, vv. 10–17) covering constant-principal interest, blended-installment extinction, step-by-step present-value principal reduction, and periodic interest-first payment schedules.
+@@APP: [Padmākara Dvivedī — Algebraic Proof (Upapatti) & Editorial Notes]
+@@APP: (१) अत्रोपपत्तिः। कल्प्यन्ते प्रथमप्रमाणमास–प्रमाणधन–प्रमाणफल–नियतमासाः क्रमेण प्रमा, प्रध, प्रफ, निमा। एवं द्वितीयप्रमाणमासप्रमाणधनप्रमाणफलनियतमासाः क्रमेण प्र। मा, प्र। ध, प्र। फ नि। मा। प्रथममूलधनप्रमाणम्=या, द्वितीयमूलधनप्रमाणम्=का तदा प्रश्नानुसारेण का±प्रफ.या×निमाप्रध×प्रमा=या±प्र। फ.काप्र। ध×नि। माप्र। मा
+@@APP: पक्षान्तरानयनेन का १∓प्र।फ.नि।माप्र।ध.प्र।मा=या १∓प्रफ.निमाप्रध.प्रमा
+@@APP: वा इष्टवर्गेण पक्षौ सङ्गुण्य इ.का इ ∓प्र।फ.इप्र।ध×नि।माप्र।मा=इ.या इ ∓प्रफ.इप्रध×निमाप्रमा
+@@APP: वा इइ ∓प्रफ.इप्रध×निमाप्रमाका=इइ ∓प्र।फ.इप्र।×नि।माप्र।मा या
+@@APP: अत्र यदि या=इइ ∓प्रफ.इप्रध×निमाप्रमा, का=इइ ∓प्र।फ.इप्र।ध×नि।माप्र।मा
+@@APP: तदा पक्षद्वयसाम्यं स्यात्। अत उपपद्यते। कलान्तरानयनमतिसुगममिति
+@@TOPIC: Miśravyavahāra III · Vṛddhidhana & Skandhaka Installments (vv. 4–17) — Rule & Worked Examples (§2)
+@@PARA: 2
+@@SA: सूत्रम्।
+@@SA: विहिते विपरीतफले
+@@SA: पक्षद्वितये मिथस्तु फलयोर्वा॥५॥
+@@SA: १धनयोश्च कालयोर्वा
+@@SA: धनफलयोः कालफलयोर्वा।
+@@SA: मूलधनकालयोर्वा
+@@SA: मिश्रं यदि दृश्यते तदा तत्र॥६॥
+@@SA: तत्पक्षयोश्च घातौ
+@@SA: ताभ्यां प्रक्षेपतो जाती।
+@@SA: उदाहरणम्।
+@@SA: मासेन शतस्य कियत् षष्टेर्वर्षस्य यत् फलं फलयोः।
+@@SA: योगे चत्वारिंशद्रूपयुतं मे फलं कथय॥
+@@SA: ताभ्यां पक्षद्वितये मिथो विमिश्रे पृथक् कृते ब्रूहि।
+@@SA: न्यासः ११००० १२६००११२००५३६ मिश्रधनम् ४१।
+@@SA: अत्र 'विहिते विपरीतफले—' इति पक्षयोर्घातौ १००।७२०। प्रक्षेपकरणेन जाते कलान्तरे ५।३६।
+@@SA: धनयोर्न्यासः १०५१२०३६मिश्रम् १६०। जाते धने १००।६०।
+@@SA: कालयोगे न्यासः ०१००५१२०३६मिश्रम् ६१। जाते कालधने १।६०।
+@@EN: Mixed Interest Systems (vv. 5–9): solves problems where only the sum of two principals, times, or interests is known — using proportional sharing when both unknowns lie on opposite sides (vv. 5–6), quadratic concurrence when on the same side (vv. 7–8), and a quadratic in P when principal equals rate (v. 9). Accompanied by Padmākara Dvivedī’s Sanskrit algebraic proof (upapatti) and textual apparatus in the expandable Footnotes panel.
+@@APP: [Padmākara Dvivedī — Algebraic Proof (Upapatti) & Editorial Notes]
+@@APP: १ अत्रोपपत्तिः। कल्प्यन्ते प्रमाणधन–प्रमाणकाल–प्रमाणफल–इच्छामास–इच्छाधनमानानि क्रमेण प्रध, प्रमा, प्रफ, इमा, इध, तदा त्रैराशिकद्वितयेन इच्छाधनस्य फलम्=इफ=प्रफ. इध. इमाप्रध×प्रमा
+@@APP: अतः प्रश्नालापानुसारेण इफ+प्रफ=मिश्र=प्रफ. इध. इमा+प्रफ. प्रध. प्रमाप्रध. प्रमा=प्रफ (इध. इमा+प्रध. प्रमाप्रध. प्रमा
+@@APP: ∴ प्रफ=मि (प्रध. प्रमा)इध. इमा + प्रध. प्रमा
+@@APP: तथा इफ +मि इध. इमाइध. इमा + प्रध. प्रमा
+@@APP: एवमन्यान्यपि भवन्तीति सर्वमुपपद्यते।
+@@TOPIC: Miśravyavahāra III · Vṛddhidhana & Skandhaka Installments (vv. 4–17) — Rule & Worked Examples (§3)
+@@PARA: 3
+@@SA: सूत्रम्।
+@@SA: विहिते१ विपरीतफले
+@@SA: पक्षद्वितये स्वपक्षफलधनयोः॥७॥
+@@SA: फलकालयोश्च धनका–
+@@SA: लयोर्यदा दृश्यते मिश्रम्।
+@@SA: बहुराशिपक्षघाते
+@@SA: परवधभक्तं बधो विधिः प्राग्वत्॥८॥
+@@SA: उदाहरणम्।
+@@SA: मासि शतस्य फलं यद् वर्षेण च षट्कृतिः फलं यस्य।
+@@SA: तद्योगे पञ्चगुणास्त्रयोदश सखे पृथक् कथय॥
+@@SA: काले निजधनयुक्ते शतफलयुक्तेऽथवा गणितम्।
+@@SA: न्यासः ११०००१२०३६ मिश्रम् ६५। अत्र 'विहिते विपरीतफले—' इति बहुराशिघातः ३६०० अल्पराशिघातेन १२ भक्तो जातो घातः ३००।
+@@SA: योगः ६५। 'योगकृतेश्च—' इति जातमन्तरम् ५५। 'योगो द्विष्ठ—' इति जाते प्रमाणफलमूलधने ५। ६०।
+@@SA: प्रमाणफलकालयेागे न्यासः। ११००००६०३६ मिश्रम् १७। प्राग्वज्जातो घातः ६०। अतो जातौ प्रमाणकालौ ५। १२। कालधनयोगे न्यासः ११००५००३६ मिश्रम् ७२। जातो घातः ७२०। अतो जातौ मूलधनकालौ ६०। १२।
+@@EN: Mixed Interest Systems (vv. 5–9): solves problems where only the sum of two principals, times, or interests is known — using proportional sharing when both unknowns lie on opposite sides (vv. 5–6), quadratic concurrence when on the same side (vv. 7–8), and a quadratic in P when principal equals rate (v. 9). Accompanied by Padmākara Dvivedī’s Sanskrit algebraic proof (upapatti) and textual apparatus in the expandable Footnotes panel.
+@@APP: [Padmākara Dvivedī — Algebraic Proof (Upapatti) & Editorial Notes]
+@@APP: १ अत्रोपपत्तिः। पूर्ववदत्रापि सङ्केतेन
+@@APP: इध=प्रमा. इफ. प्रधइमा. प्रफ
+@@APP: प्रफ. इध=प्रमा. इफ. प्रधइमा अयं बधो जातः
+@@APP: योगस्तु प्रमाणफलेच्छाधनयोर्ज्ञात एव ततः प्राग्वदिच्छाधनम्। एवमपरत्र च बहुराशिघातो भाज्यः परबधश्च हारो भवति लब्धिश्च तद्वघातः। इत्युपपद्यते सर्वम्।
+@@TOPIC: Miśravyavahāra III · Vṛddhidhana & Skandhaka Installments (vv. 4–17) — Rule & Worked Examples (§4)
+@@PARA: 4
+@@SA: सूत्रम्।
+@@SA: १निजकालगुणे मूले
+@@SA: परकालहृते भवेत् कयोर्वियुतिः।
+@@SA: स द्वेधा मिश्रहता–
+@@SA: घातस्ताभ्यां तु धनमूलम्॥९॥
+@@SA: उदाहरणम्।
+@@SA: पञ्चांशदुत्तरशतस्य कलान्तरं यद्
+@@SA: मासैश्चतुर्भिरपि तद्धनिना प्रदत्तम्।
+@@SA: मासैस्त्रिभिर्वद सखे फलमूलयोगे
+@@SA: जातं धनं द्विगुणितेशमितं पृथक् किम्॥
+@@SA: न्यासः ४१५० ३ मिश्रम् २२। अत्र धनं १५० निजकाल ४ हतं ६०० परकाल ३ हृतं २०० कयो राश्योरन्तरम्। एतस्मिन् मिश्र २२ हते जातो घातः ४४००। 'राश्योर्विवरकृतियुताद्—' इत्यादिना जातो योगः २४०। संक्रमेण जातौ राशी २२०।२०। मूलोनिते कलान्तरं भवेदिति धनराशिरल्पो ग्राह्यः।
+@@EN: Mixed Interest Systems (vv. 5–9): solves problems where only the sum of two principals, times, or interests is known — using proportional sharing when both unknowns lie on opposite sides (vv. 5–6), quadratic concurrence when on the same side (vv. 7–8), and a quadratic in P when principal equals rate (v. 9). Accompanied by Padmākara Dvivedī’s Sanskrit algebraic proof (upapatti) and textual apparatus in the expandable Footnotes panel.
+@@APP: [Padmākara Dvivedī — Algebraic Proof (Upapatti) & Editorial Notes]
+@@APP: १ अत्रोपपत्तिः। अत्रापि पूर्ववत् सङ्केतेन। प्रमाणफलसमेन इच्छाधनेन या कल्पनेन।
+@@APP: इफ=इमा. या२प्रमा. प्रध
+@@APP: ततः इफ + या=मिश्र=इमा. या२+ प्रमा. प्रध. याप्रमा. प्रध
+@@APP: वा इमा. या२+ प्रमा. प्रध. या-मि. प्रमा. प्रध=०
+@@APP: वा या२+प्रमा. प्रधइमाया-मि. प्रमा. प्रधइमा=०
+@@APP: अत्र वर्गसमीकरणसिद्धान्तेन यावत्तावन्मानयोर्वधः
+@@APP: =-मि. प्रमा. प्रधइमा ऋणात्मकः। अत एकमानमृणमन्यच्च धनमतस्तयोर्योगो धनर्णयोरन्तरमेव योग इत्यादिना तयोरन्तरम् =प्रमा. प्रधइमा। अतोऽन्तरवधाभ्यां यावत्तावन्मानद्वयं व्यक्तम्। तत्र धनमानमेव मूलं धनं तत्समं प्रमाणफलं चेति।
+@@TOPIC: Miśravyavahāra III · Vṛddhidhana & Skandhaka Installments (vv. 4–17) — Rule & Worked Examples (§5)
+@@PARA: 5
+@@SA: सूत्रम्।
+@@SA: १स्कन्धककालकलान्तर–
+@@SA: हीनस्कन्धेन भाजिते वित्ते।
+@@SA: स्कन्धककालविगुणिते
+@@SA: नियतं निर्मुक्तकालः स्पात्॥१०॥
+@@SA: अधमर्णो येन नियतकालेन यन्नियतधनमुत्तमर्णाय ददाति तत्स्कन्धमानम्। नियतकालश्च स्कन्धकालः कथ्यते। अत्रोत्तमर्णः सर्वदा स्वप्रथमदत्तमूलधनस्यैव कलान्तरं गृह्णाति।
+@@SA: उदाहरणम्।
+@@SA: मासेन पञ्चकशतेन शतं दशोनं
+@@SA: दत्तं कुसंकट इहाप्यधमर्णकाय।
+@@SA: मासद्वयं प्रति सखे दशपञ्चयुक्तात्
+@@SA: स्कन्धं द्रुतं कथय मे परिमुक्तकालम्॥
+@@SA: न्यासः। १ १००२९०स्कन्धमासौ २ स्कन्धमानम् १५। जातो निर्मुक्तकालः ३०। अत्र करणम्। स्कन्धकालः २ नवतेः कलान्तरम् ९। एतत् स्कन्धधनाद् विशोध्य शेषम् ६। अनेन स्कन्धकाल २ गुणिते धने १८० भक्ते जातो निर्मुक्तकालः ३०।
+@@EN: Installment Debt Extinction (Skandhaka / Nirmuktakāla, vv. 10–17): four distinct debt-repayment models — (vv. 10–11) constant simple interest on original principal paid off in periodic installments S: T = (t·P)/(S − I_t); (vv. 12–13) blended principal-plus-interest schedules; (vv. 14–15) iterative present-value amortization deducting each installment’s principal component; and (vv. 16–17) periodic interest-first amortization deducting monthly interest from each payment before reducing principal. Accompanied by Padmākara Dvivedī’s Sanskrit algebraic proof (upapatti) and textual apparatus in the expandable Footnotes panel.
+@@APP: [Padmākara Dvivedī — Algebraic Proof (Upapatti) & Editorial Notes]
+@@APP: १ अत्रोपपत्तिः। कल्प्यते या मासो निर्मुक्तकालः। तदा प्रश्नोक्त्या प्रफ. इध. याप्रध. प्रमा + इध=इध ( प्रफ. या + प्रध. प्रमा )प्रध. प्रमा
+@@APP: =स्कध. यास्कका
+@@APP: ततः स्कध.प्रध.प्रमा.या=स्कका.इध.प्रफ.या+स्कका.इध.प्रध.प्रमा
+@@APP: ∴ या (स्कध.प्रध.प्रमा–स्कका.इध.प्रफ) = स्कका.इध.प्रध.प्रमा
+@@APP: या=स्कका. इध. प्रध. प्रमास्कध. प्रध. प्रमा-स्कका. इध. प्रफ=स्कका. इधस्कध-स्कका. इध. प्रफप्रध. प्रमा
+@@APP: अत उपपद्यते।
+@@TOPIC: Miśravyavahāra III · Vṛddhidhana & Skandhaka Installments (vv. 4–17) — Rule & Worked Examples (§6)
+@@PARA: 6
+@@SA: सूत्रम्।
+@@SA: १निर्मुक्तकालवृद्ध्या
+@@SA: रूपस्य हि सैकया हतेन भजेत्।
+@@SA: स्कन्धककालेन च गत–
+@@SA: कालस्कन्धाहतिर्मूलम्॥११॥
+@@SA: गतकालस्कन्धाहतिर्निर्मुक्तकालस्कन्धधनयोराहतिः।
+@@SA: उदाहरणम्।
+@@SA: पञ्चकशतेन वित्तं मासद्वितयेन सदलेन।
+@@SA: स्कन्धः पञ्चदशाऽथ त्रिंशन्मासा विनिर्मुक्तः॥
+@@SA: कालस्त्विह वद मूलं किं वृद्धिः का च यदि वेत्सि।
+@@SA: न्यासः। १ १००५३० स्कन्धकालः धनम्५२ स्कन्धधनम् १५। जातं मूलधनम् ७२।
+@@SA: करणम्। रूपस्य निर्मुक्तकालवृद्धिः ३२ सैका ५२ऽनया स्कन्धकालो ५२ गुणितः २५४। अनेन निर्मुक्तः कालः ३०। स्कन्धधनम् १५। अनयोराहति ४५० र्भक्ता जाता मूलधनम् ७२।
+@@EN: Installment Debt Extinction (Skandhaka / Nirmuktakāla, vv. 10–17): four distinct debt-repayment models — (vv. 10–11) constant simple interest on original principal paid off in periodic installments S: T = (t·P)/(S − I_t); (vv. 12–13) blended principal-plus-interest schedules; (vv. 14–15) iterative present-value amortization deducting each installment’s principal component; and (vv. 16–17) periodic interest-first amortization deducting monthly interest from each payment before reducing principal. Accompanied by Padmākara Dvivedī’s Sanskrit algebraic proof (upapatti) and textual apparatus in the expandable Footnotes panel.
+@@APP: [Padmākara Dvivedī — Algebraic Proof (Upapatti) & Editorial Notes]
+@@APP: १ अत्रोपपत्तिः। मूलधनमानम्=या। तदा पूर्वसूत्रेण यदि निर्मुक्तकालः=मुका।
+@@APP: मुका=स्कका. या. प्रध. प्रमास्कध. प्रध. प्रमा- स्कका. या. प्रफ
+@@APP: अतः मुका.स्कध.प्रध.प्रमा-मुका.स्कका.प्रफ.या=स्कका.प्रध.प्रमा.या
+@@APP: ∴ या=मू=मुका. स्कध. प्रध. प्रमामुका, स्कका. प्रफ + स्कका. प्रध. प्रमा
+@@APP: =मुका. स्कधस्कका मुका. प्रफप्रध. प्रमा + १
+@@TOPIC: Miśravyavahāra III · Vṛddhidhana & Skandhaka Installments (vv. 4–17) — Rule & Worked Examples (§7)
+@@PARA: 7
+@@SA: सूत्रम्।
+@@SA: स्कन्धकभक्तं वित्तं
+@@SA: लब्धं पदसंज्ञकं च शेषांशः।
+@@SA: अग्राख्यः पदवर्गः
+@@SA: पदयुक् स्कन्धार्धसंगुणो युक्तः॥१२॥
+@@SA: अग्रांशघ्नधनेन
+@@SA: प्रजायते मूलपिण्डाख्यः।
+@@SA: तस्य स्कन्धककालात्
+@@SA: समानयेद् वृद्धिमानमथ॥१३॥
+@@SA: १स्कन्धककालघ्नधने
+@@SA: स्कन्धहृते मुख्यकालः स्यात्।
+@@SA: उदाहरणम्।
+@@SA: पञ्चकशतेन दत्त्वा पञ्चयुताः सप्ततिः केन।
+@@SA: स्कन्धेन च प्रयच्छति मासाभ्यां ग्राहकवृद्धिभयात्॥
+@@SA: वृद्धिं विमुक्तिकालं कथय सखे त्वं पुरा वेत्सि।
+@@SA: न्यासः १ १००५७५ स्कन्धमासौ २ स्कन्धधनम् ९ जातं कलान्तरम् ३४९१० निर्मुक्तकालो मासाः १६ दिनानि २०। अथ करणं मूलधनम् ७५ स्कन्धधनेन ९ भक्तं लब्धं पदसंज्ञम् ८ शेषमग्रसंज्ञम् १३। पदवर्गः ६४ पदयुतः ७२ स्कन्धधनार्धेन ९२ हतः ३२४। अत्रांशघ्न १३ धनेन २५ युक्तः पूर्वराशिरयं ३२४ जातो मूलपिण्डः ३४९। अस्य स्कन्धककालेन २ कलान्तरम् ३४९१०। अथ स्कन्धकालेन २ गुणिते धने १५० स्कन्धधनेन ९ भक्ते जातो निर्मुक्तकालो मासाः १६ दिनानि २०।
+@@EN: Installment Debt Extinction (Skandhaka / Nirmuktakāla, vv. 10–17): four distinct debt-repayment models — (vv. 10–11) constant simple interest on original principal paid off in periodic installments S: T = (t·P)/(S − I_t); (vv. 12–13) blended principal-plus-interest schedules; (vv. 14–15) iterative present-value amortization deducting each installment’s principal component; and (vv. 16–17) periodic interest-first amortization deducting monthly interest from each payment before reducing principal. Accompanied by Padmākara Dvivedī’s Sanskrit algebraic proof (upapatti) and textual apparatus in the expandable Footnotes panel.
+@@APP: [Padmākara Dvivedī — Algebraic Proof (Upapatti) & Editorial Notes]
+@@APP: मुका. प्रफप्रध. प्रमा इदं रूपस्य निर्मुक्तकालसंबन्धिकलान्तरमर्थाद् वृद्धिः। अत उपपद्यते सूत्रम्।
+@@APP: १ कलान्तरमूलधनमिश्रितमत्र मूलधनमुच्यते तथा स्कन्धकाले स्कन्धधनं देयमित्युभयोः प्रतिज्ञा। एवं निर्मुक्तकालः=स्कका. मूधस्कध।
+@@APP: अथ कल्प्यते निर्मुक्तकाले वास्तवमूलधनस्य वृद्धिरर्थात् कलान्तरम्=या। तदा वास्तवमूलधनम्=मू-या। अस्य निर्मुक्तकाले कलान्तरम्
+@@APP: =या=प्रफ मू-या प्रध. प्रमा×मू. स्ककास्कध।
+@@APP: ∴ या=मू२. प्रफ. स्ककाप्रफ. मू. स्कका + प्रध. प्रमा. स्कध। स्कन्धकाले
+@@APP: "यस्य धनस्य मूलपिण्डाख्यस्य कलान्तरमिदं तन्मानं त्रैराशिकेन।
+@@APP: मूपि=मू२. प्रध. प्रमाप्रफ. मू. स्कका + प्रध. प्रमा. स्कध। मन्मते वास्तवं मूलपिण्डमिदमेव । अत्र हरेण यदि भाज्यो विभज्यते तर्हि शेषत्यागेन स्थूला लब्धिः
+@@APP: =मू२. प्रध. प्रमा.प्रध. प्रमा. स्कध + प्रफ. मू. स्कका=मू२स्कध।
+@@APP: यदि मू=स्कध प + शे तदा
+@@APP: मू२स्कध=स्कध२ प + शे २स्कध=स्कध प + शे २
+@@APP: =स्कध प२ + २प. शे + शे२ = स्कध प२ + पशे + पशे + शे२
+@@APP: =स्कध प२ + प. शे + शे. स्कध प + शे
+@@APP: =स्कध प२ + प. शे + शे. मू
+@@APP: अत्र शेषमानं सदा रूपाल्पम्। आचार्येण पदगुणस्य शेषस्य मानं परमं रूपं स्थूलं कल्पितम्। अतः 'स्कन्धेन सङ्गुणो युक्तः' इति पाठः साधुर्भवति।
+@@TOPIC: Miśravyavahāra III · Vṛddhidhana & Skandhaka Installments (vv. 4–17) — Rule & Worked Examples (§8)
+@@PARA: 8
+@@SA: सूत्रम्।
+@@SA: स्कन्धककालोपनया–
+@@SA: न्मूलं मूलात् पृथक् पृथक् व्यक्त्वा॥१४॥
+@@SA: १अवशिष्टस्य च मासिक–
+@@SA: फलं त्यजेन्मासिकोपनयात्॥
+@@SA: शेषेण मासिकफलं
+@@SA: मासघ्नं मूलशेषयुग् विभजेत्॥१५॥
+@@SA: लब्धं गतमासयुतं
+@@SA: धनस्य निर्मुक्तकालः स्यात्॥
+@@SA: उदाहरणम्।
+@@SA: दशकशतेन तु दत्तं शतं च पञ्चाशदुत्तरं धनिना।
+@@SA: प्रतिमासमृणी सफलं पञ्चाशत् स्कन्धकं प्रयच्छति च॥
+@@SA: अनृणी कालेन सखे प्रजायते केन कथयाऽऽशु।
+@@SA: व्यासः १ १००१०१५० स्कन्धकालः १ सकलान्तरं स्कन्धधनम् ५० लब्धो विमुक्तकालः ३५४४७८१६१। अत्र करणम्। स्कन्धधनं मिश्रं कृत्वा स्कन्धकालस्य मूलकलान्तरे साध्ये। तद्यथा। मिश्रम् ५० अत्र मूलकलान्तरे ५००११। ५०११। मूलधनमेतत् ५००११ पूर्वमूलादपास्य शेषम्
+@@SA: ११५०११। पुनर्द्वितीयस्कन्धे पञ्चाशन्मिश्रान्मासद्वयमूलकलान्तरे १२५३।२५३। मूलं १२५३ पूर्वमूलादस्माद् ११५०११ अपास्य शेषम् २०७५४३। पुनस्तृतीयस्कन्धे प्राग्वन्मूलकलान्तरे ५००१३।५०१३ पूर्वमूलमेतच्छेषादपास्य शेषम् १०४५७४२९। अस्य मासकलान्तरं २०९५८५८। एतत्स्कन्धधनादस्मात् ५० विशोध्य शेषम् ४०८०५८५८। अयं छेदः। मासफलम् २०९५८५८ गतमासैस्त्रिभिर्गुणितं पूर्वमूलशेषेणाऽनेन १०४७५४२९ युतं जातं २७२३५८२८। पूर्वच्छेदेनानेन ४०८०५८५८ हृतं जातं लब्धम् ५४४७८१६१ एतद्गतमासत्रययुतं जातो निर्मुक्तकालः ३५४४७८१६१।
+@@SA: अस्योपपत्तिः पञ्चराशिकेन। न्यासो यथा
+@@SA: ११ २९९३०८१६११००११०४७५४२९१०१ ०लब्धं कलान्तरं ३१३५१६७५३५०१०६९एतन्मूलधनेनाऽनेन१०४७५४२९युतम्। अत्र त्रैराशिककम्। यदि पञ्चांशत्स्कन्धेनैका
+@@SA: मासस्तदाऽनेन किमिति ५०। १। ११६८३८१५०३५०१०६९ लब्धम् ५४४७८१६१
+@@SA: एतद्गतमासयुतं जातो निर्मुक्तिकालः ३५४४७८१६१
+@@EN: Installment Debt Extinction (Skandhaka / Nirmuktakāla, vv. 10–17): four distinct debt-repayment models — (vv. 10–11) constant simple interest on original principal paid off in periodic installments S: T = (t·P)/(S − I_t); (vv. 12–13) blended principal-plus-interest schedules; (vv. 14–15) iterative present-value amortization deducting each installment’s principal component; and (vv. 16–17) periodic interest-first amortization deducting monthly interest from each payment before reducing principal. Accompanied by Padmākara Dvivedī’s Sanskrit algebraic proof (upapatti) and textual apparatus in the expandable Footnotes panel.
+@@APP: [Padmākara Dvivedī — Algebraic Proof (Upapatti) & Editorial Notes]
+@@APP: अत्र मूलधनस्य च वर्गः
+@@APP: स्कन्धहतो भवति वृद्धिमितिः।
+@@APP: स्कन्धककालघ्नधने
+@@APP: स्कन्धहृते मुख्यकालः स्यात्॥
+@@APP: इति लाघवेन सूत्रं भवति। आचार्येण गुरुकल्पना स्थूला च किमर्थं कृतेति सुधियो विभावयन्तु॥
+@@APP: १ अत्र प्रथमस्कन्धधनदानसमये स्कन्धकाले स्कन्धधनं मूलकलान्तरमिलितं प्रकल्प्य तत् संबन्धि मूलधनमेव धनिना लभ्यते। एवं द्वितीयस्कन्धधनदानसमये द्विगुणस्कन्धकाले सकलान्तरं मूलधनं स्कन्धधनं प्रकल्प्य यन्मूलधनं तदेव धनिना मूलधने लब्धमित्येवमग्रेऽपि। अन्ते यदवशिष्टं तत् संबन्धि गतस्कन्धकालिककलान्तरमानीय तदन्त्यावशिष्टधने संयोज्य मिश्रधनं कृत्वा ततोऽवशिष्टधनस्य माससंबन्धिकलान्तरं स्कन्धधनात् संशोध्य शेषस्कन्धधनेनैको मासस्तदा पूर्वानीतमिश्रधनेन किं लब्धं गतमासयुक्तं निर्मुक्तकाल आनीत इति।
+@@TOPIC: Miśravyavahāra III · Vṛddhidhana & Skandhaka Installments (vv. 4–17) — Rule & Worked Examples (§9)
+@@PARA: 9
+@@SA: सूत्रम्।
+@@SA: प्रतिमासिकफलशुद्धौ
+@@SA: मूलं मूलात् पृथक् पृथग् जह्यात्॥१६॥
+@@SA: शेषस्य मासिकफलं
+@@SA: विशोधयेद् मासिकोपनयात्।
+@@SA: शेषेणाऽनेन मूल–
+@@SA: विशेषमाप्तं तु मासयुक् कालः॥१७॥
+@@SA: उदाहरणम्।
+@@SA: दत्तं दशकशतेन च शतं च कस्यापि केनचिद्धनिना।
+@@SA: प्रतिमासिकफलसहिता पञ्चाशत्स्कन्धकं प्रयच्छति च।
+@@SA: अनृणी कालेन सखे केन भवेद् ग्राहकस्य वद॥
+@@SA: न्यासः १ १००१००१०००स्कन्धकालः १ प्रतिमासं फलशुद्धिस्कन्धधनम् ५० लब्धो विमुक्तिकालः २४०१२१।
+@@SA: अत्र करणम्। शतस्य मासेन कलान्तरम् १० स्कन्धादपास्य शेषम् ४० एतन्मूलधनादस्माद् १०० अपास्य शेषम् ६० मूलधनम्। द्वितीयस्कन्धे एभ्यो मासफलम् ६। एतत् स्कन्धादपास्य ४४ एतन्मूलधनादस्माद् ६० अपास्य शेषं मूलधनम् १६। अस्य मूलशेषस्य मासफलम् ८५। इदं स्कन्धधनादपास्य शेषम् २४२५। अनेन पूर्वधनमेतत् १६ भक्तं जातः शेषकालः ४०१२१। गतमासद्वययुतो
+@@SA: जातो निर्मुक्तिकालः २४०१२१
+@@SA: इति वृद्धिज्ञानम्।
+@@EN: Installment Debt Extinction (Skandhaka / Nirmuktakāla, vv. 10–17): four distinct debt-repayment models — (vv. 10–11) constant simple interest on original principal paid off in periodic installments S: T = (t·P)/(S − I_t); (vv. 12–13) blended principal-plus-interest schedules; (vv. 14–15) iterative present-value amortization deducting each installment’s principal component; and (vv. 16–17) periodic interest-first amortization deducting monthly interest from each payment before reducing principal.
+
+=== CHAPTER 13 ===
+@@META_SA: मिश्रव्यवहारः (४) — सुवर्णगणितम् (श्लो. १८–२६)
+@@META_IAST: Miśravyavahāra IV · Suvarṇagaṇita (vv. 18–26)
+@@META_EN: Gold Assay, Fineness Alligation & Alloy-Exchange Equations
+@@META_DATE: Miśravyavahāra · Part 4
+@@TOPIC: Gold Assay, Fineness Alligation & Alloy-Exchange Equations
+@@PARA: 1
+@@SA: अथ सुवर्णगणितम्।
+@@SA: तत्र सूत्रम्।
+@@SA: १निजवर्णस्वर्णाहति–
+@@SA: योगं विभजेत् सुवर्णयोगेन।
+@@SA: वर्णः स्यादथ पक्वै–
+@@SA: र्वर्णैः स्वर्णस्तु वर्णकैः स्वर्णम्॥१८॥
+@@SA: उदाहरणम्।
+@@SA: रन्ध्रेशविश्वतिथिवर्णसुवर्णमाषा
+@@SA: नेत्राङ्कतर्कदहनप्रमिताश्च ते तु।
+@@SA: आवर्तिताः कथय कोविदवर्णमान–
+@@SA: मत्राशु हेमगणितेऽस्ति तव श्रमश्चेत्॥
+@@SA: तच्छोधने कथय मे तिथिवर्णकानां
+@@SA: मितिं नृपसुवर्णजवर्णकानाम्।
+@@SA: न्यासः। ९२। ११९।१३६।१५३। जातः समावर्तने वर्णः १२ माषाः २०। यदि शोधने कृते पञ्चदशवर्णहेम्नां संख्या १५ तर्हि शोधने कृते षोडशसुवर्णकानां जाता वर्णसंख्या १५।
+@@EN: Gold Assay & Alligation (Suvarṇagaṇita, vv. 18–21): average fineness V = (∑w_i v_i)/(∑w_i); recovering an unknown fineness (v. 19) or unknown weight (v. 20); and generating infinitely many multi-gold mixtures by choosing all weights except one arbitrarily (v. 21).
+@@NOTE: Miśravyavahāra · Part 4
+@@NOTE: Treats metallurgical gold-fineness (varṇa, measured out of 16) calculations (vv. 18–26): weighted-average fineness of melted alloys and weight changes upon refining (v. 18); solving for an unknown fineness (v. 19) or unknown gold weight (v. 20); indeterminate multi-gold mixtures (v. 21); constructing a stepped series of 15 touchstone test-needles (varṇaśalākā) from 12-varṇa and 16-varṇa gold in ¼-varṇa increments (v. 22); two-alloy alligation (v. 23); and a sophisticated 2×2 linear system for finding the unknown finenesses of two gold bars when given fractions of each are melted with the entirety of the other (vv. 24–26).
+@@TOPIC: Miśravyavahāra IV · Suvarṇagaṇita (vv. 18–26) — Rule & Worked Examples (§2)
+@@PARA: 2
+@@SA: सूत्रम्।
+@@SA: २कनकयुतिताडिताग्निज–
+@@SA: वर्णे स्वर्णघ्नवर्णयुतिविहीने।
+@@SA: अज्ञातवर्णहेम्नो-
+@@SA: द्धृते तदज्ञातवर्णमितिः॥१६॥
+@@SA: उदाहरणम्।
+@@SA: त्रिद्व्येकमाषा दशभानुशक्र–
+@@SA: वर्णाश्च विश्वप्रमितोग्निजातः।
+@@SA: अज्ञातवर्णस्य च पञ्चमाषा–
+@@SA: स्तद्वर्णसंख्यां वद कोविदाशु॥
+@@SA: न्यासः १०३।१२२।१४१।०५ अग्निजवर्णः १३।
+@@SA: ज्ञातोऽज्ञातवर्णः १५।
+@@EN: Gold Assay & Alligation (Suvarṇagaṇita, vv. 18–21): average fineness V = (∑w_i v_i)/(∑w_i); recovering an unknown fineness (v. 19) or unknown weight (v. 20); and generating infinitely many multi-gold mixtures by choosing all weights except one arbitrarily (v. 21). Accompanied by Padmākara Dvivedī’s Sanskrit algebraic proof (upapatti) and textual apparatus in the expandable Footnotes panel.
+@@APP: [Padmākara Dvivedī — Algebraic Proof (Upapatti) & Editorial Notes]
+@@APP: १ 'सुवर्णवर्णाहतियोगराशौ स्वर्णैक्यभक्ते कनकैक्यवर्णः' इत्यादिभास्करोक्तानुरूपमेवेदम्।
+@@APP: २ 'स्वर्णैक्यनिघ्नाद्युतिजातवर्णात् सुवर्णतद्वर्णवधैक्यहीनात्'। इत्यादि भास्करोक्तानुरूपमेवेदम्।
+@@TOPIC: Miśravyavahāra IV · Suvarṇagaṇita (vv. 18–26) — Rule & Worked Examples (§3)
+@@PARA: 3
+@@SA: सूत्रम्।
+@@SA: स्वर्णैक्याग्निजघाते
+@@SA: स्वर्णाहतवर्णयोगविश्लेषे।
+@@SA: ज्ञातकनकवर्णाग्निज–
+@@SA: वर्णान्तरहृते कनकम्॥२०॥
+@@SA: उदाहरणम्।
+@@SA: वर्णा महीपतिथिभानुमिताः सुवर्णा
+@@SA: नेत्रानलाम्बुनिधयोऽत्र हि वह्निजातः।
+@@SA: ईशोन्मितो वद सखे नववर्णहेम्नां
+@@SA: संख्यां प्रवेत्सि कनकव्यवहारमार्गम्॥
+@@SA: न्यासः १६२।१५३।१४९।९०। अग्निजवर्णः ११। जातमज्ञातसुवर्णमानम् १३।
+@@EN: Gold Assay & Alligation (Suvarṇagaṇita, vv. 18–21): average fineness V = (∑w_i v_i)/(∑w_i); recovering an unknown fineness (v. 19) or unknown weight (v. 20); and generating infinitely many multi-gold mixtures by choosing all weights except one arbitrarily (v. 21).
+@@TOPIC: Miśravyavahāra IV · Suvarṇagaṇita (vv. 18–26) — Rule & Worked Examples (§4)
+@@PARA: 4
+@@SA: सूत्रम्।
+@@SA: एकं मुक्त्वा हेम्नो–
+@@SA: ऽन्येषां मानं सुवर्णमानानि।
+@@SA: परिकल्प्येष्टानि ततः
+@@SA: प्राग्वज्ज्ञेयं यदज्ञातम्॥२१॥
+@@SA: उदाहरणम्।
+@@SA: गजदशतिथिभूपा वर्णसंख्याग्निजातो
+@@SA: भवति मनुमितश्चानेकधा ब्रूहि हेम्नाम्।
+@@SA: गणक परिमितिं मे प्रौढताऽस्ति प्रभूता
+@@SA: कनकगणितकर्मण्यर्कसंख्योऽग्निजो वा॥
+@@SA: प्रथमन्यासः ८०।१००।१५०।१६०। अग्निजः १४। अत्राद्यं मुक्त्वाऽन्येषां कल्पितानि सुवर्णमानानि ८०।१०१।१५२।१६३। प्राग्वज्जातं सुवर्णमानम् २३ अभिन्नार्थं त्रिभिर्गुणिता जाताः २।३।६।९ षड्गुणा वा ४।६।१२।१८।
+@@SA: अथ वा द्वितीयं तैरेवेष्टैर्जातं सुवर्णमानम् १२। सर्वे द्विगुणिता जाता अभिन्नाः २।१।४।६। एवं तृतीयचतुर्थे कृत्वा स्वर्णमानानि साध्यानि।
+@@SA: द्वितीयोदाहरणे न्यासः।८०।१००।१५०।१६ ३अग्निजः १२ आद्यं मुक्त्वा तैरेवेष्टैर्जातानि हेम्नां मानानि ४।१।२।३ एते स्वयमेवाभिन्नाः। द्वाभ्यां गुणिता जाताः ८।२।४।६ एवमिष्टवशादानन्त्यम्।
+@@EN: Gold Assay & Alligation (Suvarṇagaṇita, vv. 18–21): average fineness V = (∑w_i v_i)/(∑w_i); recovering an unknown fineness (v. 19) or unknown weight (v. 20); and generating infinitely many multi-gold mixtures by choosing all weights except one arbitrarily (v. 21).
+@@TOPIC: Miśravyavahāra IV · Suvarṇagaṇita (vv. 18–26) — Rule & Worked Examples (§5)
+@@PARA: 5
+@@SA: सूत्रम्।
+@@SA: १अधमोत्तमवर्णान्तर–
+@@SA: मिष्टांशाप्तं विरूपकं कृत्वा।
+@@SA: एकैकोनं च पृथग्
+@@SA: यावद् रूपान्त्यमुपयाति॥२२॥
+@@SA: न्यग्वर्णेः स्वर्णास्ते
+@@SA: व्यस्ता अप्युत्तमवर्णस्य।
+@@SA: अत्र स्वर्णैक्यमानं सदा स्थिरं युतिजवर्णमानमधमवर्णमानतश्चैकादिगुणितेष्टांशसममधिकम्।
+@@SA: उदाहरणम्।
+@@SA: द्वादशषोडशवर्णे
+@@SA: गुटिके ताभ्यां सुवर्णतुलिताश्च।
+@@SA: वर्णशलाका अधमा
+@@SA: वर्णाश्चरणोक्त्या कथय।
+@@SA: न्यासः ।१२०।१६० इष्टवर्णांशः १४ तौल्यमाषः १ अत्र वर्णान्तरम् ४ इष्टांशेनानेन १४ भक्तम् १६ व्येकम् १५ एकोनं कृत्वा रूपान्तम्—
+@@SA: १५।१४।१३।१२।११।१०।९।८।७।६।५।४।३।२।१ उत्तमस्य व्यस्ताः १।२।३।४।५।६।७।८।९।१०।११।१२।१३।१४।१५। एते प्रक्षेपकरणेन माषतुल्या जाताः।
+@@SA: १५१६।१४१६।१३१६।१२१६।१११६।१०१६।९१६।८१६।७१६।६१६।५१६।४१६।३१६।२१६।११६
+@@SA: उत्तमस्य—
+@@SA: ११६।२१६।३१६।४१६।५१६।६१६।७१६।८१६।९१६।१०१६।१११६।१२१६।१३१६।१४१६।१५१६
+@@EN: Touchstone Needles & Simultaneous Gold-Bar Exchange (vv. 22–26): constructs 15 graduated alloy needles between 12- and 16-varṇa gold in ¼-varṇa steps (v. 22); solves two-alloy alligation (v. 23); and solves the 2×2 linear system when fractional pieces of two unknown-fineness gold ingots are melted with the other entire ingot (vv. 24–26, yielding finenesses 7 and 14). Accompanied by Padmākara Dvivedī’s Sanskrit algebraic proof (upapatti) and textual apparatus in the expandable Footnotes panel.
+@@APP: [Padmākara Dvivedī — Algebraic Proof (Upapatti) & Editorial Notes]
+@@APP: १ अत्रोपपत्तिः। कल्प्यते, अधमवर्णमानम्=अव, उत्तमवर्णमानम्
+@@APP: =उव। सुवर्णैक्यम्=स्थि, युतिजवर्णमानम्=अव+अक॥ तदाऽधमस्य स्वर्णमानम्=या। तदोत्तमस्य स्थि–या। ततः या. अव + उव स्थि-या स्थि=अव +अक
+@@APP: वा या.अव + स्थि. उव - उव. या=अव- स्थि +स्थि. अक
+@@APP: पक्षान्तरेण या ( उव-अव )=स्थि उव-अव-अक
+@@APP: =स्थि.अकउव-अवअक-१
+@@APP: अत्राचार्येण स्थिअक=उव-अव। इति कल्पितम्।
+@@APP: तदा या=उव-अवअक-१स्थि=उव-अवअक।
+@@APP: अक इत्यस्य स्थाने २अक,३अक इत्यादि प्रकल्प्य अव+२ अक।
+@@APP: अव+३ अक इत्यादि युतिजवर्णसंबन्धिन्यग्वर्णसुवर्णमानं ज्ञेयं तत् स्थिरात् संशोध्योत्तमसुवर्णस्य मानं भवतीत्युपपद्यते।
+@@TOPIC: Miśravyavahāra IV · Suvarṇagaṇita (vv. 18–26) — Rule & Worked Examples (§6)
+@@PARA: 6
+@@SA: सूत्रम्।
+@@SA: १वर्णौ मिश्रविगुणितौ
+@@SA: पक्वस्वर्णघ्नवर्णकान्तरितौ॥२३॥
+@@SA: वर्णान्तरेण (भक्तौ)
+@@SA: सुवर्णमाने मिथो भवतः॥
+@@SA: उदाहरणम्।
+@@SA: दशमनुवर्णौ खोटौ मिश्रे स्वर्णं तु पञ्चपञ्चाशत्।
+@@SA: त्रियुतदशवर्णपक्वाः पञ्चाशन्मे पृथक् पृथक् कथय॥
+@@SA: न्यासः। १००। १४० मिश्रम् ५५ पक्वः १३। जाते स्वर्णमाने ३०।२५।
+@@EN: Touchstone Needles & Simultaneous Gold-Bar Exchange (vv. 22–26): constructs 15 graduated alloy needles between 12- and 16-varṇa gold in ¼-varṇa steps (v. 22); solves two-alloy alligation (v. 23); and solves the 2×2 linear system when fractional pieces of two unknown-fineness gold ingots are melted with the other entire ingot (vv. 24–26, yielding finenesses 7 and 14). Accompanied by Padmākara Dvivedī’s Sanskrit algebraic proof (upapatti) and textual apparatus in the expandable Footnotes panel.
+@@APP: [Padmākara Dvivedī — Algebraic Proof (Upapatti) & Editorial Notes]
+@@APP: १ अत्रोपपत्तिः। मिश्रसुवर्णमानम्=मि, प्रथमस्य वर्णः=व१। द्वितीयस्य व२। पक्ववर्णमानम्=प। पक्वसुवर्णमानम्=युव। प्रथमसुवर्णमानम्=या। तदा द्वितीयसुवर्णमानम्=मि–या।
+@@TOPIC: Miśravyavahāra IV · Suvarṇagaṇita (vv. 18–26) — Rule & Worked Examples (§7)
+@@PARA: 7
+@@SA: सूत्रम्।
+@@SA: १छेदसमाने गुटिके
+@@SA: अंशसमाने च खण्डकाख्ये स्तः॥२४॥
+@@SA: निजहेमाहतवर्णे
+@@SA: स्वखण्डपरहेमयोगगुणिते॥
+@@SA: स्वकखण्डकपरवर्णा–
+@@SA: हतिनिजहेमान्यखण्डयुतिघातम्॥२५॥
+@@SA: त्यक्त्वा शेषं हेम्नो–
+@@SA: र्वधेन खण्डाभिघातहीनेन।
+@@SA: विभजेत् परवर्णमिति–
+@@SA: र्विज्ञेयैवं द्वितीयस्य॥२६॥
+@@SA: उदाहरणम्।
+@@SA: अज्ञातवर्णहाटकखोटौ प्रथमत्रिभागयुगलेन।
+@@SA: आवर्तिते परस्मिन् निखिले निष्पद्यतेऽर्कवर्णमितिः॥
+@@SA: इतरस्य पञ्चमांशैश्चतुर्भिराद्येऽखिलेऽपि संमिलिते।
+@@SA: रुद्रमितवर्णिका स्याद् वद मे वर्णौ च खोटौ च॥
+@@SA: न्यासः। १२।११ जातौ हेमवर्णौ ७३। १४५।
+@@SA: अत्र करणम्। अंशौ २३। ४५ अत्र छेदौ हेममाने ३।५, अंशौ खण्डसंज्ञौ २।४, २३। ४५ निजहेमहतौ वर्णाविति हेममाने ३।५ आभ्यां वर्णौ १२।११ गुणितौ ३६।५५ स्वखण्डम् २ परहेम ५ अनयोर्योगः ७। परखण्डम् ४ स्वहेम ३ अनयोर्योगः ७। एवं जातौ योगौ ७।७ आभ्यामेतौ ३६।५५ गुणितौ २५२।३८५ स्वखण्ड २ परवर्णौ ११ अनयोराहतिः २२। परखण्ड ४ स्ववर्णौ १२ अनयोराहतिः ४८। एवमाहतो २२।४८। निजहेमा ३ न्यखण्ड ४ युति ७ घातः १५४। हेम ५ स्वखण्ड २ युति ७ घातः ३३६। एवमेतौ घातौ १५४।३३६ पूर्वराश्योरेतयोः २५२।३८५ क्रमेणापास्य शेषे ९८।४९ एते हेमवधः १५ खण्डवधः ८ अन्तरेण ७ भक्ते जाते १४।७ ज्ञाते व्यत्ययेन वर्णमाने ७।१४। इति सुवर्णगणितम्।
+@@EN: Touchstone Needles & Simultaneous Gold-Bar Exchange (vv. 22–26): constructs 15 graduated alloy needles between 12- and 16-varṇa gold in ¼-varṇa steps (v. 22); solves two-alloy alligation (v. 23); and solves the 2×2 linear system when fractional pieces of two unknown-fineness gold ingots are melted with the other entire ingot (vv. 24–26, yielding finenesses 7 and 14). Accompanied by Padmākara Dvivedī’s Sanskrit algebraic proof (upapatti) and textual apparatus in the expandable Footnotes panel.
+@@APP: [Padmākara Dvivedī — Algebraic Proof (Upapatti) & Editorial Notes]
+@@APP: तदा व१. या + व२ (मि-या)=युव.प
+@@APP: वा=या (व१-व२)=युव.प-व२मि
+@@APP: ∴ या=युव. प-व२. मिव१- व२ तथा मि-या=मि. व१-युव. पव१-व२
+@@APP: अत उपपद्यते।
+@@APP: १ अत्रोपपत्तिः। अत्र द्वयोः सुवर्णयोर्वर्णमाने व१, व२ तत्सुवर्णमाने च सु१, सु२, तदा प्रश्नोक्त्या
+@@APP: व१. सु१. अक+व२. सु२सु१.अक+ सु२=युव१
+@@APP: ∴ व१. सु१. अ + व२. सु२. क= सु१. अ + सु२. क युव१
+@@APP: एवम् व१. सु१. क। + व२ सु२. अ।= सु२ अ। + सु१ क। युव१।
+@@APP: वाव१.सु१.क।+व२.सु२.कक।=सु१अक।+सु२.अ.क।युव१वाव१.सु१.अ.क।+व२.सु२.अ.अ।=सु२अ.अ।+सु१.अ.क।युव१।∴व२.सु२क.क।-अ.अ।=(सु१.अ.क।+सु२.क.क।)युव१-सु२.अ.अ।+सु१.अ.क।युव१।∴व२.सु२=
+@@APP: सु१.अ.क।+सु२क.क।युव१-सु२.अ.अ।+सु१.अ.क।युव१।क.क।-अ.अ।
+@@APP: अत्र सु२=क।,सु१=क इति प्रकल्प्य जातम्
+@@APP: व२.क।=
+@@APP: अ. क. क। + क. क।२ युव१-अ. अ।. क। + अ. क. क। युव१।क. क।-अ. अ।
+@@APP: वा, व२= अ. क + क. क। युव१- अ. अ। + अ. क युव१।क. क।-अ. अ।
+@@APP: =अ + क। क. युव१-अ।+ कअ. युक१।क. क।-अ. अ।
+@@APP: एवम् व१=अ।+कक।यु।व१-अ+क।अ।.युव१क.क।-अ.अ।
+@@APP: एवं सर्वमुपपद्यते
+
+=== CHAPTER 14 ===
+@@META_SA: मिश्रव्यवहारः (५) — रत्नमूल्यम्, वञ्चितभाण्डम्, निधिः, विषमपोटलः एवं जीवकुट्टकः (श्लो. २७–३५)
+@@META_IAST: Miśravyavahāra V · Linear Systems, Purse Problems & Bird Kuṭṭaka (vv. 27–35)
+@@META_EN: Gem Exchanges, Hidden-Sum Systems, Found Purses & 100-Birds Kuṭṭaka
+@@META_DATE: Miśravyavahāra · Part 5
+@@TOPIC: Gem Exchanges, Hidden-Sum Systems, Found Purses & 100-Birds Kuṭṭaka
+@@PARA: 1
+@@SA: सूत्रम्।
+@@SA: १नरहतदानविहीनै
+@@SA: रत्नैरिष्टे विभाजिते मौल्यम्।
+@@SA: उदाहरणम्।
+@@SA: नीलगोमेदवैढूर्यवज्राः सखे
+@@SA: सायकङ्गाद्रिनागोन्मिताः स्युः क्रमात्।
+@@SA: ते तु दत्वैकमेकं मिथः स्वाद् धनात्
+@@SA: तुल्यवित्ता मणेर्ब्रूहि मौल्यं द्रुतम्॥
+@@SA: न्यासः। नी ५ गो ६ वै ७ व ८ दानम् १। एकेनेष्टेन जातानि रत्न–
+@@SA: मूल्यानि १११११२३४। समधनम् ३७१२। द्वादशमितेनेष्टेन जातान्यभिन्नानि १२।६।४।३। समधनम् ३७। एवमिष्टशादनेकधा।
+@@EN: Gem Exchanges, Hidden Sums & Found Treasure (vv. 27–29): equal-wealth gem trading (price = t/(g_i − n·d)), merchant jewel pricing (x_i = t/(m_i − 1), v. 27), hidden-sum linear systems x_i = (∑s_j)/(n−1) − s_i (vañcitabhāṇḍa, v. 28), and found-purse problems x_i + N = m_i ∑_{j≠i} x_j (v. 29). Accompanied by Padmākara Dvivedī’s Sanskrit algebraic proof (upapatti) and textual apparatus in the expandable Footnotes panel.
+@@NOTE: Miśravyavahāra · Part 5
+@@NOTE: Solves multi-variable linear and indeterminate Diophantine commercial puzzles (vv. 27–35): equal-wealth gem exchanges (sapphires, hessonites, cat’s-eyes, diamonds); n-merchant jewel-price systems (v. 27); hidden-sum linear systems where each person reports the sum of all others’ holdings (vañcitabhāṇḍa, v. 28); found-treasure purse problems (nidhi, v. 29); unequal-share treasure problems (viṣamapoṭala, vv. 30–32) and mutual-gift wealth systems (v. 33); and the famous indeterminate “100 birds for 100 drammas” problem (vv. 34–35: swans, parrots, peacocks, cuckoos), for which Nārāyaṇa systematically enumerates 14 distinct integer kuṭṭaka solutions.
+@@APP: [Padmākara Dvivedī — Algebraic Proof (Upapatti) & Editorial Notes]
+@@APP: १ 'नरघदानोनितरत्नशेषैरिष्टे हृते स्युः खलु मूल्यसंख्या' इति भास्करानुरूपमिदम्।
+@@TOPIC: Miśravyavahāra V · Linear Systems, Purse Problems & Bird Kuṭṭaka (vv. 27–35) — Rule & Worked Examples (§2)
+@@PARA: 2
+@@SA: सूत्रम्।
+@@SA: १रूपोनितगुणशेषै–
+@@SA: रिष्टे भक्ते पृथग् धनानि स्युः॥२७॥
+@@SA: उदाहरणम्।
+@@SA: चत्वारो वणिजो गता जलनिधिं तस्मिंश्च तान् पृष्टवान्
+@@SA: रत्नस्याऽस्य च नायकः किमिति भो मौल्यं तदैक्यं वद।
+@@SA: एषां सर्वधनेन मे त्रिगुणितं युक्तं च मौल्यं मणे–
+@@SA: रन्येऽङ्घ्रीषुरसाहतं त्विति जगुस्तेषां धनं किं वद॥
+@@SA: गुणाः ३।४।५।६ एकेनेष्टेन जातानि पृथग् धनानि १२।१३।१४।१५ रत्नमूल्यम् १३७६०। षष्टिमितेनाभिन्नानि। ३०।२०।१५।१२ रत्नमौल्यम् १३७।
+@@EN: Gem Exchanges, Hidden Sums & Found Treasure (vv. 27–29): equal-wealth gem trading (price = t/(g_i − n·d)), merchant jewel pricing (x_i = t/(m_i − 1), v. 27), hidden-sum linear systems x_i = (∑s_j)/(n−1) − s_i (vañcitabhāṇḍa, v. 28), and found-purse problems x_i + N = m_i ∑_{j≠i} x_j (v. 29). Accompanied by Padmākara Dvivedī’s Sanskrit algebraic proof (upapatti) and textual apparatus in the expandable Footnotes panel.
+@@APP: [Padmākara Dvivedī — Algebraic Proof (Upapatti) & Editorial Notes]
+@@APP: १ अत्रोपपत्तिः। यदि वणिजां क्रमेण प्र, द्दि, तृ, च, धनानि तदा प्रश्नानुसारेण।
+@@APP: प्रगु. प्र ÷ द्वि + तृ + च +....= रत्नमूल्यम्।=प्र + द्विगु. द्वि + तृ + च +=रत्नम्।
+@@APP: सर्वाणि समानि, अतः प्र+द्वि+तृ+च, शोधनेन
+@@APP: प्र प्रगु - १ =द्वि द्विगु-१ =तृ तृगु-१ =च चगु-१ =इ
+@@APP: अतः प्र=इप्रगु-१, द्वि=इद्विगु-१, तृ=इतृगु-१
+@@APP: च=इचगु-१ इत्युपपन्नम्।
+@@TOPIC: Miśravyavahāra V · Linear Systems, Purse Problems & Bird Kuṭṭaka (vv. 27–35) — Rule & Worked Examples (§3)
+@@PARA: 3
+@@SA: सूत्रम्।
+@@SA: १वञ्चितभाण्डसमासे
+@@SA: व्येकनराप्ते प्रजायते योगः।
+@@SA: तस्मिन्नुक्तविहीने
+@@SA: (पृथग् धनानि प्रजायन्ते)॥२८॥
+@@SA: उदाहरणम्।
+@@SA: (हययूथे ये मिलिता नृणां चतुर्णां तुरङ्गमास्तेषाम्।
+@@SA: शुल्कार्थं मे संख्याः पृथक् पृथक् तूर्णमाचक्ष्व॥)
+@@SA: इति शुल्किकेन पृष्टा निजनिजतुरगान् विगूह्य जगुः।
+@@SA: पञ्चदशादिद्व्यधिकास्तदा सखे कति हयास्तेषाम्॥
+@@SA: न्यासः। १५। १७। १९। २१ सर्वतुरगाः २४। पृथक् पृथक् तुरगाः ९। ७। ५। ३
+@@EN: Gem Exchanges, Hidden Sums & Found Treasure (vv. 27–29): equal-wealth gem trading (price = t/(g_i − n·d)), merchant jewel pricing (x_i = t/(m_i − 1), v. 27), hidden-sum linear systems x_i = (∑s_j)/(n−1) − s_i (vañcitabhāṇḍa, v. 28), and found-purse problems x_i + N = m_i ∑_{j≠i} x_j (v. 29). Accompanied by Padmākara Dvivedī’s Sanskrit algebraic proof (upapatti) and textual apparatus in the expandable Footnotes panel.
+@@APP: [Padmākara Dvivedī — Algebraic Proof (Upapatti) & Editorial Notes]
+@@APP: १ अत्रोपपत्तिः। अत्र यदि नराणां क्रमेण धनानि प्र, द्वि, तृ, च, तदा प्रश्नानुसारेण
+@@APP: भा१=द्वि+तृ+च
+@@APP: भा२=प्र+तृ+च
+@@APP: भा३=प्र+द्वि+च
+@@APP: भा४=प्र+द्वि+तृ
+@@APP: सर्वयोगेन, भा१+भा२+भा३+भा४=व्येन (प्र+द्वि+तृ+च)
+@@APP: ∴ प्र+द्वि+तृ+च=यो=भा१+भा२+भा३+भा४व्येन
+@@APP: तथा प्र=यो-भा१ । द्वि=यो-भा२। तृ=यो-भा३। च=यो-भा४
+@@APP: अत उपपद्यते सर्वम्।
+@@TOPIC: Miśravyavahāra V · Linear Systems, Purse Problems & Bird Kuṭṭaka (vv. 27–35) — Rule & Worked Examples (§4)
+@@PARA: 4
+@@SA: सूत्रम्।
+@@SA: १सैकगुणाप्तमभीष्टं
+@@SA: विचिन्त्य विधिना नृणां धनानि स्युः।
+@@SA: तद्योगोनमभीष्टं
+@@SA: निधिमानं जायते नूनम्॥२९॥
+@@SA: उदाहरणम्।
+@@SA: निधिः प्राप्तः पुंभिः क्वचिदपि चतुर्भिश्च पुरुषः
+@@SA: समाचष्टे चैको मम धनयुतोऽयं यदि निधिः।
+@@SA: चतुर्घ्नं युष्माकं धनत इति चैवं शरस्सा–
+@@SA: द्रिसंनिघ्नं चान्ये जगुरिह पृथङ् मे वद धनम्॥
+@@SA: न्यासः। गुणाः ४।५।६।७ अत्र सैकगुणादि ५।६।७।८ एभी रूपं पृथक् पृथग् भक्तं जातम् १५। १६। १७। १८। अत्र वञ्चितभाण्डसमासे इत्यादिकरणेन जातानि चतुर्णां धनानि २९२५२०। ११३२५२०। १७३२५२०। २१८२५२०। एषां योगः ५३३२५२०। एतदिष्टरूपादपास्य शेषं निधिमानम् १९८७२५२०। छेदसमेनेष्टेन गुणितानि जातान्यभिन्नानि २९। ११३। १७३। २१८। निधानम् १९८७।
+@@EN: Gem Exchanges, Hidden Sums & Found Treasure (vv. 27–29): equal-wealth gem trading (price = t/(g_i − n·d)), merchant jewel pricing (x_i = t/(m_i − 1), v. 27), hidden-sum linear systems x_i = (∑s_j)/(n−1) − s_i (vañcitabhāṇḍa, v. 28), and found-purse problems x_i + N = m_i ∑_{j≠i} x_j (v. 29). Accompanied by Padmākara Dvivedī’s Sanskrit algebraic proof (upapatti) and textual apparatus in the expandable Footnotes panel.
+@@APP: [Padmākara Dvivedī — Algebraic Proof (Upapatti) & Editorial Notes]
+@@APP: १ अत्रोपपत्तिः। कल्प्यते वणिजां धनानि प्र, द्वि, तृ, च, निधिमानम्=नि तदा प्रश्नानुसारेण
+@@APP: नि+प्र+गु१ द्वि+तृ+च | नि+द्वि=गु२ प्र+तृ+च।नि+तृ=गु३ प्र+द्वि+च | नि+च+गु४ प्र+द्वि+तृ
+@@APP: ततः नि+प्र+द्वि+तृ+च=नि+धयो=गु१+१ द्वि+तृ+च
+@@APP: अतः नि+धयोगु१+१=द्वि+तृ+च=भा१
+@@APP: एवम् नि+धयोगु२+१=प्र+तृ+च=भा२
+@@APP: नि+धयोगु३+१=प्र+द्वि+च=भा३
+@@APP: नि+धयोगु४+१=प्र+द्वि+तृ=भा४
+@@APP: एषां योगेन भा१+भा२+भा३+भा४=व्येन प्र+द्वि+तृ+च=व्येन×धयो
+@@APP: ∴भा१+भा२+भा३+भा४व्येन=धयो। अत्र नि+धयो=इष्टं कल्पितमाचार्येण ततो भा१, भा२, इत्यादि वञ्चितभाण्डरूपधनानि संसाध्य पूर्वसूत्रेण धनयोगमानं साधितम्। ततः प्र=धयो-भा१, द्वि=धयो- भा२ । एवं सर्वेषां धनमानान्यानीतानि। अथ नि+धयो=इ ∴ नि=इ-धयो।
+@@TOPIC: Unequal-Share Treasure System (Viṣamapoṭala · vv. 30–32)
+@@PARA: 5
+@@SA: विषमपोटले सूत्रम्।
+@@SA: १परभागाः स्वगुणघ्ना
+@@SA: निजभागयुताः परैः सरूपैस्तैः।
+@@SA: गुणकैर्विहृतो योगो
+@@SA: नेत्रोननराहतैः स्वांशैः॥३०॥
+@@SA: हीनो निजगुणकेन च
+@@SA: सैकेन हृतो मुहुर्धनानि स्युः।
+@@SA: परधनयोगो निजगुण–
+@@SA: केनहृतः स्वस्ववर्जितो विभजेत्॥३१॥
+@@SA: निजभागेन निधानं
+@@SA: प्रजायते विषमपूर्वं तत्।
+@@SA: कृतसमहरलुप्तहरा–
+@@SA: स्तेंऽशास्तेभ्यस्तु पूर्ववद् वापि॥३२॥
+@@SA: उदाहरणम्।
+@@SA: प्राप्तं निधानं धनिभिश्चतुर्भि–
+@@SA: स्तत्पञ्चषड्सप्तचतुर्थभागैः।
+@@SA: पृथग्युतास्ते परवित्तयोगाद्
+@@SA: द्वित्र्यब्धिपञ्चप्रगुणाश्च ते स्युः॥
+@@SA: न्यासः। गुणाः २१७। ३१६। ४१५। ५ १४।
+@@SA: अत्र करणम्। परभागाः १६। १५।१४ स्वगुणघ्नाः
+@@SA: २६।२५।२४ निजभाग १७ युताः २०४२।१९३५।१८२८। एते परैः स्वरूपैर्गुणकैः ४। ५। ६ भक्ता जाताः २०१६८।१९१७५।।१८१६८। एषां योगः १४०६४२००। निजगुणकेन सैकेन ३ हतो जातः ७०३६३००। एतत् प्रथमधनम्। एवमन्येषां त्रयाणां धनानि ७१९१६८००।२३४२० ।११५२०१६। परधनयोगः ४८७३१५०। निजगुणकेनानेन २ हतः ४८७१५७५। 'स्वस्ववर्जित' इति निजधनेनानेन ७०३६३०० वर्जितः४११४० भिन्नभागेनानेन १७ हृतो जातो निजधनम् ४१२० एवं पृथक् पृथक् परधनेभ्योऽपि निधानं सममेव। अभिन्नार्थं समच्छेदी कृताः।
+@@SA: ८२४५०४००।२१५७५०४००।२७६०५०४००।२८७५५०४००। निधानं च १०३३२०। छेदसमेनेष्टेन जातान्यभिन्नानि ८२४। २१५७। २७६०।२८७५। निधानं च १०३३२० ॥ अथवांशाः१७।१६।१५।१४
+@@SA: कृतसमहरलोपाः ६०। ७०। ८४। १०५। एभ्यः पूर्ववत् तान्येव धनानि साध्यानि।
+@@EN: Unequal-Share Treasure & Mutual Gift Linear Systems (Viṣamapoṭala, vv. 30–33): solves general systems x_i + f_i N = m_i ∑_{j≠i} x_j (vv. 30–32) and mutual gift systems x_i + g_i = m_i(∑_{j≠i} x_j − g_i) (v. 33: three merchants holding 10, 12, and 14 coins). Accompanied by Padmākara Dvivedī’s Sanskrit algebraic proof (upapatti) and textual apparatus in the expandable Footnotes panel.
+@@APP: [Padmākara Dvivedī — Algebraic Proof (Upapatti) & Editorial Notes]
+@@APP: १ अत्रोपपत्तिः। कल्प्यते निधिमानम्=नि, नरसंख्या=न, नराणां धनानि क्रमेण ध१, ध२, ध३, ध४,। निधिभागाश्च क्रमेण
+@@APP: भा१, भा२, भा३, भा४, गुणक्राश्च गु१, गु२, गु३, गु४, तदा प्रश्नोक्त्या
+@@APP: ध१+नि.भा१=गु१(ध२+ध३+ध४)
+@@APP: वा, ध१+ध२+ध३+ध४+नि.भा१=यो+नि.भा१
+@@APP: =गु१+१ध२+ध३+ध४
+@@APP: अतः योगु१+१+नि.भा१गु१+१=ध२+ध३+ध४......(१)
+@@APP: एवम् योगु२+१+नि.भा२गु२+१=प्र+तृ+चयोगु३+१+नि.भा३गु३+१=प्र+द्वि+चयोगु४+१+नि.भा४गु४+१=प्र+द्वि+तृ
+@@APP: सर्वयोगेन
+@@APP: यो १गु१+१+१गु२+१+१गु३+१+१गु४+१+नि भा१गु१+१+भा२गु२+१+भा३गु३+१+भा४गु४+१
+@@APP: =न-१ यो
+@@APP: ∴यो १गु१+१+१गु२+१+१गु३+१+१गु४+१-न-१
+@@APP: = नि भा१गु१+१+भा२गु२+१+भा३ग३+१+भा४ग४+१
+@@APP: ततः या =
+@@APP: निभा१गु१+१+भा२गु१+१+भा३गु३+१+भा४गु४+१न-१-१गु१+११गु२+११गु३+११गु४+१
+@@APP: (१) समीकरणेऽस्योत्थापनेन तथा ध२+ध३+ध४ एतन्मानं योगादपास्य जातम्
+@@APP: ध१ =निहग१+१भा२·गु१+भा१गु२+१+भा३·गु१+भा१गु३+१+भा४·गु१+भा१गु४+१-भा१न-२
+@@APP: तत्र आलापानुसारेण व्यस्तविधिना निधिमानं जायते। अत्र ध१, ध२, मानानयनार्थमाचार्येण प्रथमं निधिमानं हरसमं प्रकल्पितम्। ततोऽभिन्नार्थं यथेच्छमिष्टगुणानि तानि बहुधा नराणां धनमानानि स्युरित्युपपद्यते सर्वम्।
+@@TOPIC: Miśravyavahāra V · Linear Systems, Purse Problems & Bird Kuṭṭaka (vv. 27–35) — Rule & Worked Examples (§6)
+@@PARA: 6
+@@SA: सूत्रम्।
+@@SA: १प्राप्तान्विताः सरूपै–
+@@SA: र्गुणकैर्निहतास्तु विषमपोटलवत्।
+@@SA: निजनिजगुणकाः सैकै–
+@@SA: र्गुणकैर्विहृताश्च तद्योगः॥३३॥
+@@SA: रूपोनेन हताः स्यु-
+@@SA: धनानि तेषां पृथक्( पृथक्) तानि।
+@@SA: उदाहरणम्।
+@@SA: पुरुषास्त्रयोऽपि वणिजस्तेषु प्रथमः प्रवक्ति सोत्साहम्।
+@@SA: यदि यच्छतो युवां मे षट् चाष्टौ द्विगुणितोऽस्म्यहं युवयोः॥
+@@SA: अन्यो मेऽष्टौ सप्त प्रयच्छतस्त्रिगुणितो भवामीति।
+@@SA: सप्तनवैव तथाऽन्यं पञ्चगुणोऽस्मीति वित्तता युवयोः॥
+@@SA: तेषां धनानि वद यदि गणितेऽहंकारता तेऽस्ति।
+@@SA: न्यासः। गुणाः६२८।८३७।७५९ अत्र करणम्। स्वप्राप्तवित्तयोगहतिः प्राप्तयोगः १४।१५।१६ सैकगुणाः प्राप्ताः ३।४।६।
+@@SA: हताः ४२।६०।९६। एभ्यः पोटलवद् धनानि २५२।२५१।३५१२।
+@@SA: गुणाः २।३।५। सैकगुणाः ३।४।६ एभ्यो भक्ताः २३।३४।५६।
+@@SA: एषां योगः ९४। रूपोनेनानेन ५४ पूर्वधनान्येतानि २५२।२५१।३५१२।
+@@SA: भक्तानि जातानि धनानि १०।१२।१४।
+@@EN: Unequal-Share Treasure & Mutual Gift Linear Systems (Viṣamapoṭala, vv. 30–33): solves general systems x_i + f_i N = m_i ∑_{j≠i} x_j (vv. 30–32) and mutual gift systems x_i + g_i = m_i(∑_{j≠i} x_j − g_i) (v. 33: three merchants holding 10, 12, and 14 coins). Accompanied by Padmākara Dvivedī’s Sanskrit algebraic proof (upapatti) and textual apparatus in the expandable Footnotes panel.
+@@APP: [Padmākara Dvivedī — Algebraic Proof (Upapatti) & Editorial Notes]
+@@APP: १ अत्रोपपत्तिः। यदि पूर्ववत् ध१, ध२, ध३, ध४... धनमानानि, गु१, गु२,... गुणमानानि तथा प्रथमस्य प्राप्तवित्तमाने प्रा२, प्रा२, द्वितीयस्य प्रा३, प्रा३, तृतीयस्य प्रा३, प्रा'३ तदा प्रश्नोक्त्या
+@@APP: ध१ + प्रा।१ + प्रा।१ = गु१ { ध२ + ध३ – ( प्रा।१ + प्रा।१) }
+@@APP: समशोधनेन, ध१ +( गु१ + १)( प्रा।१ + प्रा।१) = गु१( ध२ + ध३)
+@@APP: वा, ध१ + ध२ + ध३ +( गु१ + १)( प्रा।१ + प्रा।१)
+@@APP: =( गु१ + १)( ध२ + ध३)
+@@APP: ∴यो(गु१ + १)+ (गु१ + १) (प्रा१ + प्रा।१)गु१ + १=ध२ + ध३
+@@APP: अतो यदि पूर्वसूत्रोपपत्तौ नि = १,( गु१ + १)( प्रा१ + प्रा।१)
+@@APP: = भा१,( गु२ + १)( प्रा।२ + प्रा।२) = भा२ इत्यादि कल्प्यते तदा
+@@APP: धनमानम्—
+@@APP: ध१ =१ह×१गु१ + १भा२.गु१ + भा१गु२ + १+भा३.गु१ + भा१ गु३ + १भा१( न-२)
+@@APP: अथ पूर्वसाधितो हरः = ह =( न - १) -१गु१ + १ -१गु२ + १ -१गु३ + १=१-१गु१ + १+१-१गु२ + १ +१-१गु३ + १-१
+@@APP: =गु१गु१ + १+गु२ग२ + १+गु१गु३ + १-१।अत उपपद्यते सर्वम्।
+@@TOPIC: Miśravyavahāra V · Linear Systems, Purse Problems & Bird Kuṭṭaka (vv. 27–35) — Rule & Worked Examples (§7)
+@@PARA: 7
+@@SA: सूत्रम्।
+@@SA: १आधिकैकमौल्यगुणिता
+@@SA: जीवा इच्छास्वमूल्यहीनाश्च॥३४॥
+@@SA: शेषाणीष्टैर्गुणकैः
+@@SA: स्वधिया गुणयेद् यथेच्छया तुल्यम्॥
+@@SA: गुणकहतजीवमूल्यो-
+@@SA: नेच्छा विगुणार्धहृदगुणे तु गुणः॥३५॥
+@@SA: उदाहरणद।
+@@SA: लभ्यन्ते पश्चहंसास्त्रिभिरलसचराः पञ्चभिः सप्तकीरा–
+@@SA: वाचाला वर्हभाजो नवतुरगमितैर्द्रम्मकैः पण्यवीथ्याम्।
+@@SA: मन्दं गुञ्जत् पिकानां त्रयमपि नवभिर्भूपसंप्रीतिहेतो–
+@@SA: रादायाऽऽगच्छ विद्वन् खगशतमपि भो द्रम्मकाणां शतेन॥
+@@SA: न्यासः।
+@@SA: ३५।५७।७९।९३।१००१००॥ अत्र सर्वेषामेकजीवस्याधिकमूल्यम् ३ अनेन जीवा गुणिताः १५। २१। २७। ९। ३००। स्वस्वमूल्यहीनाः १२। १६। २०। ०। २०० एतानि चतुभिरपवतितानि ३। ४। ५। ०। ५०॥ एभ्यो जाताः कुट्टकाः १। ८। ३, वा १। ३। ७, वा २। ४। ६, वा ३। ९। १, वा ४। २। ६, वा ४। ७। २, वा ५। ५। ३, वा ६। ३। ४, वा ७। १। १५, वा ७। ६। १, वा ८। ४ २, वा ९। २। ३, वा ११। ३। १, वा १२। ११। १॥ एभिरुद्दिष्टानि मौल्यानि जीवान् वा विनिहत्य धनतो जीवेभ्यो वा विशोध्य शेषे कुट्टकस्थानघनेन जीवैर्वा भक्ते जातः कुट्टकस्थानगुणकः—
+@@SA: ४२११३११३४१४ ११३३ ४११३३१३३१३३१४३१४१६५५५४१ एवं जाताः प्रथमकुट्टके गुणकाः १।८।३।४ एभिर्गुणिता
+@@SA: मूल्यजीवाः ३५।४०५६।२१२७।३६१२ एवमनेकधा।
+@@EN: 100 Birds for 100 Drammas — Indeterminate Kuṭṭaka System (vv. 34–35): purchase 100 birds (swans at 5/3, parrots at 7/5, peacocks at 9/7, cuckoos at 3/9 dramma) for exactly 100 drammas. Eliminating one species yields 3k₁ + 4k₂ + 5k₃ = 50, for which Nārāyaṇa lists 14 distinct positive integer solution tuples! Accompanied by Padmākara Dvivedī’s Sanskrit algebraic proof (upapatti) and textual apparatus in the expandable Footnotes panel.
+@@APP: [Padmākara Dvivedī — Algebraic Proof (Upapatti) & Editorial Notes]
+@@APP: १ अत्रोपपत्तिः। अत्र पक्षिणः क्रमेण प. प२. प३. तन्मूल्यानि मू१ , मू२ , मू३ ..., इच्छापक्षियोगः = पयो। इच्छाद्रम्मयोगः = द्रयो। जीवमूल्यगुणकाश्च क्रमेण गु१, गु२, गु३ ...तदा प्रश्नोक्त्या
+@@APP: प१.गु१+प२.गु२+प३.गु३+प४.गु४=पयोमू१.गु१+मू२.गु२+मू३.गु३+मू४.गु४=द्रयो अत्र यदि चतुर्थपक्षिण
+@@APP: एकस्य मूल्यमिदं मु ४प४= मू सर्वतोधिकं तदा तेन प्रथमसमीकरणं गुणितं जातम्
+@@APP: प१.गु१.मू + प२.गु२.मू + प३.गु३.मू + मू४.गु४ = मू.पयो….............................(१)
+@@APP: मू१.गु१ + मू२.गु२ + मू३.गु३ + मू४.गु४ = द्रयो.......…..................................(२)
+@@APP: प्रथमं द्वितीयादपास्य जातम्
+@@APP: गु१(मू१ - प१.मू) + गु२(मू२ - प२.मू) + गु३(मू३ - प३.मू) + ०= द्रयो–मू.पयो......(३)
+@@APP: (३) अस्मिन् यथासम्भवमपवर्त्तनं दत्त्वा तथेष्टानि गु१, गु२,गु३ मानानि कल्प्यानि यथा पक्षौ समौस्तः। ततो व्यक्तगुणकानां मानानि प्रथमसमीकरणद्वये समुत्थाप्याव्यक्तगुणकस्य मानं व्यक्तं ज्ञेयम्।अत्राधिकैकमौल्यमित्युपलक्षणं तेन कस्याप्यभीष्टस्य मूल्यं गुणकं प्रकल्प्य कर्म कार्यम्। तस्यैव गुणकश्चान्तिमकर्मणा व्यक्तो भवतीति
+
+=== CHAPTER 15 ===
+@@META_SA: मिश्रव्यवहारः (६) — वापीपूरणम्, समधनविक्रयः, पथिकसमागमः, क्षरणभाटकम् एवं सत्यानृतम् (श्लो. ३६–३८+)
+@@META_IAST: Miśravyavahāra VI · Cisterns, Equal-Proceeds Sales, Travelers, Leakage & Truth/Lies (vv. 36–38+)
+@@META_EN: Cistern Filling, Equal-Proceeds Sales, Motion, Leakage Freight & Miśra Colophon
+@@META_DATE: End of Second Vyavahāra (Miśravyavahāra)
+@@TOPIC: Cistern Filling, Equal-Proceeds Sales, Motion, Leakage Freight & Miśra Colophon
+@@PARA: 1
+@@SA: सूत्रम्।
+@@SA: अंश१हृतरूपसंयुति–
+@@SA: भक्ते रूपे प्रपूर्तिकालः स्यात्।
+@@SA: उदाहरणम्।
+@@SA: दिनदिनदलत्रिभागाङ्घ्रिभिः पृथक् पूरयन्ति ये वापीम्।
+@@SA: ते निर्झराश्च युगपन्मुक्ता वद केन भागेन॥
+@@SA: न्यासः।।११। १२।१३।१४। लब्धो वापी पुरणकालो दिनभागः ११०।
+@@EN: Simultaneous Cistern Filling: four fountains individually filling a tank in 1, ½, ⅓, and ¼ day fill it together in 1 / (1 + 2 + 3 + 4) = 1/10 day.
+@@NOTE: End of Second Vyavahāra (Miśravyavahāra)
+@@NOTE: Concludes the Second Vyavahāra (Miśravyavahāra) with six classic applied topics: simultaneous cistern-filling by four springs (1/(1+2+3+4) = 1/10 day); equal-proceeds commodity sales for integer and fractional capitals (vv. 36–38, with Padmākara Dvivedī’s kuṭṭaka improvement and cross-reference to Kṛṣṇa Daivajña); couriers meeting and turning back along linear and circular routes; fair freight charges for a leaking oil vessel (kṣaraṇa — proved via trapezoidal area averaging initial and final weight!); quadratic intermediate freight pricing (antarbhāṭaka); and a combinatorial puzzle on truthful vs. false statements (satyānṛta).
+@@TOPIC: Miśravyavahāra VI · Cisterns, Equal-Proceeds Sales, Travelers, Leakage & Truth/Lies (vv. 36–38+) — Rule & Worked Examples (§2)
+@@PARA: 2
+@@SA: सूत्रम्।
+@@SA: २अधिकधनमिष्टयुक्तं
+@@SA: विक्रयमानं तु तेन संगुणितः॥३६॥
+@@SA: शेषार्धगुणकयोगो
+@@SA: रूपविहीनः क्रयो भवति॥
+@@SA: उदाहरणम्।
+@@SA: षट्–दश–पञ्चांशच्छतपणैर्गृहीत्वा फलानि कदलीनाम्।
+@@SA: विक्रीय समार्घेणावशेषमेकैकमिहपणै षड्भिः॥
+@@SA: स्युस्ते सलाभतुल्याः सखे क्रयः कोऽत्र विक्रयश्च वद।
+@@SA: निजनिजमूलोनो वा द्विगुणितमूलोनिताश्च वा तुल्याः॥
+@@SA: गुणिताऽहंकारगिरेः शिखरं प्राप्तोऽसि चेद् गणक।
+@@SA: प्रथमस्य न्यासः।६।१०।५०।१०० शेषार्धः ६। गुणकः ०। अनैकेनेष्टेन जातो विक्रयः १०१ क्रयश्च ६०५। द्विकेन विक्रयः १०२ क्रयः ६११॥
+@@SA: द्वितीयोदाहरणे न्यासः। ६।१०। ५०।१०० शेषार्धः ६ गुणकः १ एकेनेष्टेन जातौ विक्रय क्रयौ १०१। ७०६ द्विकेनेष्टेन जातौ विक्रयक्रयौ १०२। ७१३ ।
+@@SA: तृतीयोदाहरणे न्यासः।६।१०।५०।१०० शेषार्धः ६ गुणका। २ एकेनेष्टेनजातौ विक्रयक्रयौ १०२। ८०७ द्विकेनेष्टेन विक्रयक्रयौ १००। ८१५। एवमिष्टवशादानन्त्यम्।
+@@EN: Equal-Proceeds Commodity Sales (vv. 36–38): merchants with unequal capitals (integer or fractional) buy at one rate, sell whole lots at a uniform price, and sell remainders at a second price yet end with identical wealth. Solved for both integer capitals (v. 36) and fractional capitals (vv. 37–38, with Padmākara’s kuṭṭaka optimization). Accompanied by Padmākara Dvivedī’s Sanskrit algebraic proof (upapatti) and textual apparatus in the expandable Footnotes panel.
+@@APP: [Padmākara Dvivedī — Algebraic Proof (Upapatti) & Editorial Notes]
+@@APP: १. 'भजेच्छेदोऽंशैरथ तैर्विमिश्रै रूपं भजेत् स्यात् परिपूर्त्तिकालः'। इति भास्करोक्तानुरूपमिदम्।
+@@APP: २. अत्रोपपत्तिः। यदि क्रयमानम् = क्र। विक्रयमानम् = वि। शेषविक्रयमानम् = शे। मूलधनानि क्रमेण ध१, ध२, ध३, ध४, यत्र ध४ सर्वाधिकम्। प्रथमविक्रये च क्रमेण लब्धयः या१, या२, या३, या४, मूलधनगुणकश्च = गु तदा प्रश्नानुसारेण प्रथमलाभः
+@@APP: = शे (क्र. ध१ – वि. या१) + या१ – गु. ध१
+@@APP: एवम्,
+@@APP: = ध१ (क्र. शे - गु) - या१ (वि. शे - १)
+@@APP: = ध२ (क्र. शे - गु) - या२ (वि. शे - १)
+@@APP: = ध३ (क्र. शे - गु) - या३ (वि. शे - १)
+@@APP: = ध४ (क्र. शे - गु) - या४ (वि. शे - १)
+@@APP: अत्र ध१, ध२,...इत्यादीनां समापवर्त्तनम् = स, तेनापवर्त्तने धनमानानि ध१, ध'२, इत्यादि तदा।
+@@APP: ध।१(क्र.शे–गु)–या१(वि,शे-१स)ध।२(क्र.शे–गु)
+@@APP: −या२ ( वि.शे-१स
+@@APP: =ध'३ (क्र. शे–गु) –या३वि.शे-१स
+@@APP: =ध'४ (क्र. शे – गु)− या४वि. शे-१स = ला
+@@APP: अत्र यदि क्र = वि (शे + गु. स)−१स, तदा
+@@APP: या१ = ध'१ ( शे + गु. स ) − १ यदि वि > ध'१
+@@APP: या२ = ध'२ ( शे + गु. स ) − १ यदि वि > ध'२
+@@APP: या३ = ध'३ ( शे + गु. स ) − १ यदि वि > ध'३
+@@APP: या४ = ध'४ ( शे + गु. स ) − १ यदि वि > ध'४
+@@APP: तथा ला = ध'१ (क्र. शे − गु) − या१वि. शे − १स
+@@APP: =ध'१वि.शे(शे+गु.स)−शे-स.गुस
+@@APP: − {ध'१ (शे+गु. स)–१ } वि. शे − १स
+@@APP: = ध'१ (शे + स. गु) वि. शे − १स
+@@APP: − {ध'१( शे + स. गु )−१} {वि.शे–१}
+@@APP: =वि.शे–१स। इदं लाभमानं सर्वत्र समानमेव ।
+@@APP: अतो वि मानं तथा कल्प्यं यथा वि.शे–१स इदमभिन्नमथ च
+@@APP: वि>ध।४। यदि शे भाज्यः ऋणरूपं क्षेपः समापवर्त्तनं हरो भवेत्तदा कुट्टकविधिना वहुधा गुणमानं स्यात्। आचार्येण स = १, रूपं प्रकल्प्य कुट्टकमन्तरैव क्रयविक्रयमाने साधिते तदा वि > ध४।
+@@APP: क्र = वि ( शे+गु )–१।
+@@APP: मत्प्रकारेण क्र = वि(शे+गु.स)-१स=वि.शे-१स+वि.गु
+@@APP: अर्थात् कुट्टक विधिना गुणो विक्रयमानं लब्धिर्गुणगुणितविक्रयमानयुता क्रयमानमिति सिध्यति।
+@@APP: परन्तु यत्र शे, स एतौ मिथो न दृढौ तत्र मत्प्रकारेऽपि स–मानं रूपमेव प्रकल्प्यम्। यथेहैवाचार्योक्तोदाहरणे धनानां समापवर्तनं २,शेषार्धश्च ६ मिथो न दृढावतोऽत्र समापवर्त्तनं रूपमेव प्रकल्प्यम्। आचार्योक्तोदाहरणे यदि शेषार्धः ५ भवेत्तदा तृतीयोदाहरणे मत्प्रकारेण
+@@APP: भा ५ क्षे १हा २=ल=२गु=१पञ्चविंशतिसभेष्टेन
+@@TOPIC: Miśravyavahāra VI · Cisterns, Equal-Proceeds Sales, Travelers, Leakage & Truth/Lies (vv. 36–38+) — Rule & Worked Examples (§3)
+@@PARA: 3
+@@SA: सूत्रम्।
+@@SA: १कृतसमहरवित्तानां
+@@SA: छेदगमे विक्रयक्रयौ प्राग्वत्॥ ३७॥
+@@SA: आनीय समच्छेद–
+@@SA: क्रयाहतिः स्यात् क्रयो भिन्ने॥
+@@SA: उदाहरणम्।
+@@SA: अर्धत्रिभागपञ्चमचरणैरम्भफलानि च क्रीत्वा।
+@@SA: विक्रीय समार्धेणावशेषमेकैकमिह चतुर्भिश्च॥
+@@SA: जातास्ते समवित्ता विद्वन् क्रयविक्रयौ कथय।
+@@SA: न्यासः।१२।१३।१५।१४ शेषार्धः ४। अत्र करणम्। कृतसमच्छेदानि ३०६०।२०६०।१२६०।१५६० छेदगमे जातानि ३०। २०। १२। १५। प्राग्वदेकेनेष्टेन विक्रयक्रयौ ३१। १२३ एतयोः क्रयः १२३ अयं समच्छेदहरेणा–६० नेन गुणितो जातो भिन्नधनानां क्रयः ७३८० एवं विक्रयः १८६०। द्विकेनेष्टेन विक्रयक्रयौ ३२। ७६२०।
+@@SA: एवमिष्टवशादानन्त्यम्।
+@@EN: Equal-Proceeds Commodity Sales (vv. 36–38): merchants with unequal capitals (integer or fractional) buy at one rate, sell whole lots at a uniform price, and sell remainders at a second price yet end with identical wealth. Solved for both integer capitals (v. 36) and fractional capitals (vv. 37–38, with Padmākara’s kuṭṭaka optimization). Accompanied by Padmākara Dvivedī’s Sanskrit algebraic proof (upapatti) and textual apparatus in the expandable Footnotes panel.
+@@APP: [Padmākara Dvivedī — Algebraic Proof (Upapatti) & Editorial Notes]
+@@APP: गुणः=५१। लब्धिः=१२७। अतः विक्रयः=५१।
+@@APP: क्रयः= ल + वि. गु = १२७ + २ × ५१ = १२७ + १०२ = २२९।
+@@APP: आचार्यमतेन रूपमिष्टं प्रकल्प्य विक्रयः=१०१, क्रयः=१०१ (५+२)–१=७०६। आचार्यप्रकारेण क्रयविक्रययोर्महती संख्या भवति।
+@@APP: १ अत्रोपपत्तिः। अतिसुगमा यतः समहरवित्तानां ये लवास्तत्तुल्यधनेषु पूर्ववत् क्रयविक्रयमाने ये तयोः क्रयश्चेत्समहरगुणः क्रयः कल्प्यते तदा भिन्नधनगुणनेन राशिः पूर्वक्रयगुणितलवसमः स्याद्यत्र विक्रयः पूर्वानीतसम एव भवतीति।
+@@TOPIC: Miśravyavahāra VI · Cisterns, Equal-Proceeds Sales, Travelers, Leakage & Truth/Lies (vv. 36–38+) — Rule & Worked Examples (§4)
+@@PARA: 4
+@@SA: सूत्रम्।
+@@SA: २यः शुद्धिमेति हि हरैर्विहृतः सशुद्धो–
+@@SA: ऽभीष्टान्वितश्चरमविक्रयहारनिघ्नः।
+@@SA: स्याद् विक्रयोऽथ चरमार्घहतो निरेक–
+@@SA: स्तुल्यं धनं भवति तच्चरमच्छिदा च॥३८॥
+@@SA: शुद्धेन चाभिगुणिते नियतं क्रयार्घो–
+@@SA: ऽभिन्नेऽथवाऽपि निरभिन्नधनेऽपि नूनम्।
+@@SA: उदाहरणम्।
+@@SA: अर्धत्रिभागचरणेषुलवैर्गृहीत्वा
+@@SA: रम्भाफलानि सदृशेन च विक्रितानि।
+@@SA: एकैकमङ्घ्रिसहितेन पणेन शेषं
+@@SA: दत्तं समाः स्युरिह कौ क्रयविक्रयौ च॥
+@@SA: न्यासः। १२। १३। १४। १५ शेषार्धः ५४। अत्र करणम्। सर्वैश्छेदैः शुद्ध्यति यथा तथा कल्पित इष्टराशिः शुद्धाख्यः ६०। इष्टः १ युतः ६१ 'चरमविक्रयहारनिघ्न'–इति चरमविक्रय ५४ अस्य हारेणानेन ४ हतो जातो विक्रयः २४४। अथाऽयं २४४। चरमार्धेण४५ गुणितः ३०५ निरेकः ३०४ जातं समग्रधनप्रमाणम् ३०४। एतच्छुद्धेन ६० चरमार्धहारेण च ४ गुणितं जातः क्रयार्धः ७२९६०।
+@@SA: द्विकेनेष्टेन जातौ क्रयविक्रयौ ७४१६०। २४८। त्रिकेण क्रयविक्रयौ ७५३६०। २५२।
+@@SA: अपि च।
+@@SA: एकयुग्मत्रिवेदा लवाश्छेदका
+@@SA: द्व्यादयो यत्र वित्तं चतुर्णां सखे।
+@@SA: तत्र तुल्यः क्रयो विक्रयः को भवेत्
+@@SA: पश्चिमार्धो नवाष्टांशकाः स्युः समाः॥
+@@SA: न्यासः। १२।२३।३४।४५ शेषार्धः ९८। अत्रैकेनेष्टेन जातौ क्रयविक्रयौ २६३०४०। ४४८। द्विकेन २६७३६०। ४९६।
+@@EN: Equal-Proceeds Commodity Sales (vv. 36–38): merchants with unequal capitals (integer or fractional) buy at one rate, sell whole lots at a uniform price, and sell remainders at a second price yet end with identical wealth. Solved for both integer capitals (v. 36) and fractional capitals (vv. 37–38, with Padmākara’s kuṭṭaka optimization). Accompanied by Padmākara Dvivedī’s Sanskrit algebraic proof (upapatti) and textual apparatus in the expandable Footnotes panel.
+@@APP: [Padmākara Dvivedī — Algebraic Proof (Upapatti) & Editorial Notes]
+@@APP: २ अत्रोपपत्तिः। अत्र कृष्णदैवज्ञप्रकारेण (द्रष्टव्या श्रीमज्जनककृता भास्करबीजटिप्पणी पृ. १३३) अभिन्नमानार्थं भिन्नधनानां हरलघुतमापवर्त्त्यमानं वा सर्वहरापवर्त्त्यसंख्यासमं समहारं प्रकल्प्य तत्रेष्टं किमपि प्रक्षिप्य चरमविक्रयमानस्यार्थात् शेषविक्रयमानस्य अक स्य हरेण सङ्गुण्य {(शु + इ) क} विक्रयं प्रकल्प्य अक{(शु + इ) क}–१ क्रयमानमानीयाभिन्नार्थं समहरेण 'शु' संज्ञकेन चरमहरेण च सङ्गुण्य क्रयमानम्
+@@APP: क.शु [ अक{(शु+इ)क}-१ ]= क.शु सध।
+@@APP: यतः समधनमानम् = अक{(शु + इ) क}-१
+@@APP: अत्र यः शेषविक्रयः = अक तेन रूपं विहृतं कृष्णदैवज्ञीयः शेषविक्रयः = कअ इति बुद्धिमता ज्ञेयम्। इदं प्रकारान्तरं भिन्नेऽभिन्ने सर्वत्रैव घटत इत्युपपन्नं सर्वम्। अस्मादेव प्रकारात् कृष्णदैवज्ञप्रकार उत्पद्यते तदुपपत्त्यर्थं श्रीमज्जनकसम्पादितस्य भास्करबीजगणितस्य पूर्वोक्तं पृ. १३३ विलोक्यमिति। तत्र समापवर्त्तनं रूपं प्रकल्प्यम्।
+@@TOPIC: Miśravyavahāra VI · Cisterns, Equal-Proceeds Sales, Travelers, Leakage & Truth/Lies (vv. 36–38+) — Rule & Worked Examples (§5)
+@@PARA: 5
+@@SA: सूत्रम्।
+@@SA: १अध्वनि गतियोगहृते
+@@SA: प्रजायते प्रथमसङ्गमे कालः।
+@@SA: तस्मिन् योगे द्विगुणे
+@@SA: योगात् तस्मात् पुनर्योगः॥
+@@SA: उदाहरणम्।
+@@SA: योजनत्रिशती पन्थाः पुरयोरन्तरं कयोः।
+@@SA: एकादशगतिस्त्वेको नवयोजनगः परः॥
+@@SA: युगपन्निर्गतौ स्वस्वपुरतो लिपिवाहकौ।
+@@SA: समागमद्वयं ब्रूहि गच्छतोश्च निवृत्तयोः॥
+@@SA: दिवसैकगतिः शीघ्रं वद कोविद वेत्सि चेत्।
+@@SA: न्यासः। नगरयोरन्तरयोजनप्रमाणम् ३०० नियतगतौ ११।९ जाताः प्रथमदिवसाः १५। प्रथमसमागमाद् द्वितीयसमागमदिवसाः ३०।
+@@SA: अपि च।
+@@SA: एकः प्रयाति नियतं नवयोजनानि
+@@SA: लेखावहः प्रतिदिनं च परोऽपि पञ्च।
+@@SA: गम्यो दशाधिकशतद्वययोजनाध्वा
+@@SA: घस्रैस्तयोर्वद सखे कतिभिश्च योगः॥
+@@SA: न्यासः। गती ९।५ गम्योऽध्वा २१०।
+@@SA: + एकस्मान्नगरान्निर्गतवतोर्द्वितीयसंगम एव समागमकालो दिवसाः ३०।
+@@EN: Motion of Travelers: couriers starting from towns distance D apart meet first at t₁ = D/(v₁+v₂) and again after bouncing back at t₂ = 2D/(v₁+v₂); travelers circling a perimeter P meet again at their starting town after t = P/(v₁−v₂). Accompanied by Padmākara Dvivedī’s Sanskrit algebraic proof (upapatti) and textual apparatus in the expandable Footnotes panel.
+@@APP: [Padmākara Dvivedī — Algebraic Proof (Upapatti) & Editorial Notes]
+@@APP: १. कल्प्यते प्रथमस्य गतिः = ग१। द्वितीयस्य गतिः = ग२। पुरान्तरम् = अ। तदा गतियोगेनैकदिनं तदा पुरान्तरेण किं लब्धः प्रथमसमागमकालः = अग१ + ग२। एतावता कालेन प्रथमस्य गमनम् =ग१ . अग१ + ग२। द्वितीयस्य गमनम् = ग२.अग१+ग२। अथ प्रथमसमागमानन्तरं द्वितीयसमागमकालो यदि 'या' कल्प्यते तदैतावता कालेन प्रथमस्य गमनम् = ग१ या अस्माद्द्वितीयस्य गमनं ग२ . अग१ + ग२ विशोध्य जातं प्रथमस्य परावर्त्तनगमनम् ग१ या - ग२ . अग१ + ग२। एवं द्वितीयस्य परावर्त्तनगमनमानम् = ग२ या - ग१ . अग१ + ग२। द्वयोः परावर्त्तनगमनयोगः पुरान्तरसमः।
+@@APP: अतः ग१ या - ग२ . अग१ + ग२ + ग२ या - ग१ . अग१ + ग२
+@@APP: = ( ग१ + ग२ ) या – अ = अ ∴ या = २ अग१+ग२अत उपपन्नम्।
+@@TOPIC: Miśravyavahāra VI · Cisterns, Equal-Proceeds Sales, Travelers, Leakage & Truth/Lies (vv. 36–38+) — Rule & Worked Examples (§6)
+@@PARA: 6
+@@SA: सूत्रम्।
+@@SA: १सङ्गमकालः परिधौ
+@@SA: गत्यन्तरभाजिते भवति।
+@@SA: उदाहरणम्।
+@@SA: प्रयाति योजनान्यष्टावेकः पञ्च परतस्तथा।
+@@SA: वृत्ते देशस्य परिधिः शतं विंशतिसंयुतम्॥
+@@SA: तयोश्च गच्छतोः स्वेन पथा पथिकयोर्वद।
+@@SA: युग१पत् स्वपुरप्राप्तिः कतिभिर्दिवसैर्वद॥
+@@SA: न्यासः। नियते गती ८।५ देशे परितः परिधिः १२०। जाता निजपुरप्राप्तिकाले दिवसाः ४०।
+@@EN: Motion of Travelers: couriers starting from towns distance D apart meet first at t₁ = D/(v₁+v₂) and again after bouncing back at t₂ = 2D/(v₁+v₂); travelers circling a perimeter P meet again at their starting town after t = P/(v₁−v₂). Accompanied by Padmākara Dvivedī’s Sanskrit algebraic proof (upapatti) and textual apparatus in the expandable Footnotes panel.
+@@APP: [Padmākara Dvivedī — Algebraic Proof (Upapatti) & Editorial Notes]
+@@APP: + एकस्मात्स्थानाद्युगपञ्चलितयोर्गती क्रमेण ग१, ग२ यत्र ग१ < ग२ पुरान्तरम् = अ। तदा प्रथमसमागमस्तत्काल एव। द्वितीयसमागमकालः या कल्प्यते तदा ग२ या— अ द्वितीयपरावर्त्तनगमनम्। ग१ या प्रथमगमनं स्वस्थानात्। द्वयोर्योगः
+@@APP: = या (ग१ + ग२) – अ = अ।
+@@APP: अतः या = २ अ(ग१+ग२)। अत उपपन्नम्।
+@@APP: १. अत्रोपपत्तिः। कल्प्यते पुरपरितः परिधिः = प। द्वयोर्दिनगती क्रमेण ग१, ग२। ततोऽनुपातो यदि गत्यन्तरेणैकं दिनं तदा परिधिना किं लब्धः सङ्गमकालः = प(ग२ - ग१)। अत उपपन्नम्।
+@@TOPIC: Miśravyavahāra VI · Cisterns, Equal-Proceeds Sales, Travelers, Leakage & Truth/Lies (vv. 36–38+) — Rule & Worked Examples (§7)
+@@PARA: 7
+@@SA: सूत्रम्।
+@@SA: २प्रस्कन्नभाण्डदलयुत-
+@@SA: शेषस्य च भाटकं भवेत् क्षरणे॥
+@@SA: प्रस्कन्नभाण्डदलं गलितद्रव्यमानदलं तेन युतं शेषद्रव्यं यत्तस्य त्रैराशिकादिना भाटकमानमेव क्षरणे भाटकमानं भवेत्।
+@@SA: उदाहरणम्।
+@@SA: तैलपलत्रिंशतभृते
+@@SA: कुतपे दशयोजनानि नीते चेत्।
+@@SA: तद्भाटकजपणानां नवकं कुतपाच्च सुषिरतः x स्कन्नम्॥
+@@SA: शेषं पलं च षष्टिः किं देयं भाटके कथय।
+@@SA: न्यासः। १०।३००।९। शेषम् ६०। x स्कन्नम् २४०। गलिततैलार्धम् १२०। शेषेण ६० युतम् १८०। अस्य भाटकं पञ्चराशिकेन—
+@@SA: १०३००९१०१८० जाता भाटके पणाः ५ २५।
+@@EN: Leaking-Vessel Freight, Quadratic Intermediate Freight & Truth/Lies: (1) freight on a vessel leaking from initial weight W to final weight R is proportional to (W+R)/2 = R + (W−R)/2 (proved via trapezoid area!); (2) quadratic freight rule for partial distance (antarbhāṭaka); (3) truth vs. falsehood count (satyānṛta); followed by the colophon of Miśravyavahāra. Accompanied by Padmākara Dvivedī’s Sanskrit algebraic proof (upapatti) and textual apparatus in the expandable Footnotes panel.
+@@APP: [Padmākara Dvivedī — Algebraic Proof (Upapatti) & Editorial Notes]
+@@APP: १. स्वपुराद्युगपन्निर्गतवतोः परिधौ भ्रमतोः कतिभिर्दिवसैः पुनः स्वपुरप्राप्तिः — इति।
+@@APP: २. अत्रोपपत्तिः। कल्प्यते प्रथमं भाण्डे द्रव्यमानं = द्र। क्षरणादन्ते शेषमानम् = शे। ततः क्षरणामानम् = क्ष = द्र - शे। अध्वपरिमाणम् =अ, भाटकमानम् = भा। अथ अध्वपरिमाणम् = अक, द्रव्यपरिमाणम् = अग तदा अग. अक, क्षेत्रफलरूपकर्मणा भाटकमानम् = भा। अथ तदीयकर्ममानं च अ क घ ग क्षेत्रफलरूपम्। यत्र कघ = शेषद्रव्यमानम्। अस्य क्षेत्रफलम्
+@@APP: = अक (अग + कघ)२ = अक (द्र + शे)२ = अक (क्ष + शे + शे)२
+@@APP: = अक (क्ष + २शे)२ = अक (क्ष२ + शे)। ततोऽनुपातो यदि
+@@APP: अक.द्र एतावता कर्मणा भाटकमानं भा तदा अक (क्ष२+ शे)
+@@APP: एतावता कर्मणा किं लब्धं भाटकमानम्
+@@APP: = भा (क्ष२ + शे)द्रअत उपपन्नम्।
+@@TOPIC: Quadratic Intermediate Freight (Antarbhāṭaka)
+@@PARA: 8
+@@SA: अन्तर्भाटके करणसूत्रम्।
+@@SA: १अध्वप्रमाणगुणितं
+@@SA: भाण्डं गम्याध्वभाजितं योगः।
+@@SA: भाण्डोनितयोगघ्नं
+@@SA: भाटकमानं प्रजायते घातः॥
+@@SA: योगबधाभ्यां विवरं
+@@SA: तत्सङ्क्रामेण भाटकं चाल्पम्।
+@@SA: उदाहरणम्।
+@@SA: तद्बीजपुरशतकस्य दिनेशतुल्यैः
+@@SA: क्रोशैर्नगाग्निमितमन्तरभाटकं चेत्।
+@@SA: क्रोशैस्त्रिभिर्गणकवर्य वदाशु देयं
+@@SA: किं भाटकं गणकसंसदि वन्दितोऽसि॥
+@@SA: न्यासः १२१००३७३१०००जातान्यन्तर्भाटके मातुलिङ्गफलानि २०। अत्र करणम्। योजनानि ३ प्रमाणयोजनेभ्यः १२ अपास्य शेषं गम्ययोजनानि ९। अध्वप्रमाणेन १२ भाण्डं १०० गुणितं १२०० गम्ययोजनै ९ र्भक्तं ४००३ अयं योगः। अस्माद् ४००३ भाण्ड–१०० मपास्य शेष १००३ मेतद्भाटकेनाऽनेन ३७ गुणितं जातो घातः ३७००३। एवं जातौ योगघातौ४००३, ३७००३ योगकृतेश्चतुराहतघातोनायाः पदं 'विवरम्' इति जातं विवरम् ३४०३। संक्रमणेन जातौ राशी ३७०३। १०। अनयोरल्पं ग्राह्यम्।
+@@EN: Leaking-Vessel Freight, Quadratic Intermediate Freight & Truth/Lies: (1) freight on a vessel leaking from initial weight W to final weight R is proportional to (W+R)/2 = R + (W−R)/2 (proved via trapezoid area!); (2) quadratic freight rule for partial distance (antarbhāṭaka); (3) truth vs. falsehood count (satyānṛta); followed by the colophon of Miśravyavahāra. Accompanied by Padmākara Dvivedī’s Sanskrit algebraic proof (upapatti) and textual apparatus in the expandable Footnotes panel.
+@@APP: [Padmākara Dvivedī — Algebraic Proof (Upapatti) & Editorial Notes]
+@@APP: x स्कन्नं क्षरितं गलितम् —इत्यर्थः।
+@@APP: १. अत्र भा. अप्रगम्य= यो
+@@APP: भाटक ( यो - भाण्ड ) = ( यो - य ) य
+@@APP: इति समीकरणं सूत्रानुसारेण सिध्यति। तत्र य-मानमेवेष्टान्तरभाटकमाचार्येण कथ्यते।
+@@TOPIC: Truth vs. Falsehood Puzzle (Satyānṛta) & Miśra Colophon
+@@PARA: 9
+@@SA: सत्यानृते सूत्रम्।
+@@SA: सैकेष्टगुणाः पुरुषा
+@@SA: द्विगुणेष्टोना भवन्त्यसत्यानि।
+@@SA: तैरूना पुरुषकृतिः
+@@SA: शेषं सत्यानि वचनानि ॥
+@@SA: उदाहरणम्।
+@@SA: कामुकाः पञ्च परायस्त्रियस्तेषु च
+@@SA: द्वौ प्रियावप्रियास्तत्त्रयस्तान् पृथक्।
+@@SA: त्वं प्रियोऽसीति मे भाषमाणाऽद्भुतं
+@@SA: कानि सत्यान्यसत्यानि शीघ्रं वद॥
+@@SA: न्यासः। पुरुषाः ५। प्रियौ २। अप्रियाः ३। एकेनेष्टेन जातान्यसत्यानि ८ सत्यवचनानि १७। द्विकेनेष्टेनासत्यानि ११, एवमिष्टवशादनेकधा।
+@@SA: इति सकलकलानिधिनरसिँहनन्दनगणितविद्याचतुरानननारायणपण्डितविरचितायां गणितकौमुद्यां मिश्रव्यवहारः॥
+@@EN: Leaking-Vessel Freight, Quadratic Intermediate Freight & Truth/Lies: (1) freight on a vessel leaking from initial weight W to final weight R is proportional to (W+R)/2 = R + (W−R)/2 (proved via trapezoid area!); (2) quadratic freight rule for partial distance (antarbhāṭaka); (3) truth vs. falsehood count (satyānṛta); followed by the colophon of Miśravyavahāra.
+
+=== CHAPTER 16 ===
+@@META_SA: श्रेढीव्यवहारः (१) — समान्तरश्रेढी एवं पथिकसमागमः (श्लो. १–४+)
+@@META_IAST: Śreḍhīvyavahāra I · Arithmetic Progressions & Accelerating Travelers (vv. 1–4+)
+@@META_EN: Arithmetic Progressions, Inverse Recovery & Single/Double Traveler Meetings
+@@META_DATE: Third Vyavahāra (Śreḍhīvyavahāra) · Part 1
+@@TOPIC: Arithmetic Progressions, Inverse Recovery & Single/Double Traveler Meetings
+@@PARA: 1
+@@SA: अथ श्रेढीव्यवहारः।
+@@SA: सूत्रम्।
+@@SA: व्येक१पदघ्नचयो मुख-
+@@SA: युक्तोऽन्त्यधनं तु तत्पुनः सादि।
+@@SA: दलितं मध्यधनं तत्
+@@SA: पदगुणितं जायते गणितम्॥१॥
+@@SA: व्येकपदार्धघ्नचयः
+@@SA: सादिः पदसङ्गुणो भवेद्गणितम्।
+@@SA: उदाहरणम्।
+@@SA: आद्येऽहनि द्विजवराय धनी ददाति
+@@SA: निष्कत्रयं प्रतिदिनं द्विचयेन यावत्।
+@@SA: मासार्धमत्र कथयाऽन्त्यधनं च मध्यं
+@@SA: सर्वं धनं यदि सखे गणितं तवाऽस्ति॥
+@@SA: न्यासः। आदिः ३। उत्तरः २। गच्छः १५। जातमन्त्यधनम् ३१। मध्यधनम् १७। सर्वधनम् २५५। अस्य गणितसंज्ञा कृता।
+@@SA: उदाहरणम्।
+@@SA: द्व्यादिना त्रिचयेनाऽऽशु दिनैः षड्भिः समर्जितम्।
+@@SA: वणिजा केनचिन्मध्यमन्त्यं च गणितं वद॥
+@@SA: न्यासः। आदिः २। त्रयः ३। गच्छः ६। जातमन्त्यधनम् १७। मध्यधनम् १९२। गणितम् ५७। अत्र समदिनगच्छे मध्यदिनाभावात् तत्प्रागपरदिनदत्तधनयोर्योगार्धं मध्यधनं भवतीति छात्राणां प्रतीतिरुत्पादनीया।
+@@EN: Arithmetic Progression Fundamentals (Śreḍhīvyavahāra, vv. 1–4): last term l = a + (n−1)d, middle term (a+l)/2, sum S = n[a + (n−1)d/2]; inverse formulas for first term a = S/n − (n−1)d/2, common difference d, and quadratic term count n = (√(8dS + (2a−d)²) − 2a + d)/(2d). Accompanied by Padmākara Dvivedī’s Sanskrit algebraic proof (upapatti) and textual apparatus in the expandable Footnotes panel.
+@@NOTE: Third Vyavahāra (Śreḍhīvyavahāra) · Part 1
+@@NOTE: Opens the Third Vyavahāra (Śreḍhīvyavahāra — series and progressions) with complete arithmetic-progression formulas: last term l = a+(n−1)d, middle term (a+l)/2, and sum S = n[a + (n−1)d/2] (v. 1, explicitly explaining even-term middle values to students); recovering first term a (v. 2), common difference d, and quadratic recovery of term count n (v. 3); indeterminate choice of parameters (v. 4); solving for rational (a, d, n) when both the product a·d·n and sum S are prescribed; meeting time of two travelers moving in arithmetic progressions, including single and double overtaking with negative-root adjustment; and a uniform-speed traveler overtaken by an accelerating pursuer.
+@@APP: [Padmākara Dvivedī — Algebraic Proof (Upapatti) & Editorial Notes]
+@@APP: १. अत्रोपपत्तिः। प्रथमसूत्रस्य 'व्येकपदघ्नचयो मुखयुक् स्यात्' इति भास्करप्रकारोपपत्त्या स्फुटा। द्वितीयसूत्रपूर्वार्धस्य च प्रथमसूत्रानुसारेण मध्यधनम् = मु + च ( प - १ ) + मु२
+@@APP: = मु + च२ ( प - १ )। ततः सर्वधनम् = प x मध
+@@APP: = प मु+च२(प-१)इत्यनेन स्फुटा।
+@@TOPIC: Recovering First Term (Ādyānayana)
+@@PARA: 2
+@@SA: आद्यानयने सूत्रम्।
+@@SA: १वदनं पदभक्तफले
+@@SA: व्येकपदघ्नोत्तरार्धोने॥२॥
+@@SA: उदाहरणम्।
+@@SA: वासरैः सप्तभिस्त्र्युत्तरेणाऽध्वगः
+@@SA: संययौ योजनान्यष्टषष्ट्युत्तरम्।
+@@SA: ब्रूहि विद्वञ्छतं वाऽऽदिना केन भोः
+@@SA: श्रेढिकौतूहले प्रौढता तेऽस्ति चेत्॥
+@@SA: न्यासः। आदिः ०। चयः ३। गच्छः ७। श्रेढीफलम् १६८। ज्ञात आदिः १५।
+@@SA: उदाहरणम्।
+@@SA: आदिश्चतुष्टयं विद्वन् फलं षोडशसंयुते।
+@@SA: द्वे शते नवभिर्ब्रूहि दिनैः केनोत्तरेण मे॥
+@@SA: न्यासः। आदिः ४। उत्तरः ०। गच्छः ९। श्रेढीफलम् २१६।
+@@SA: ज्ञातः प्रचयः ५।
+@@EN: Arithmetic Progression Fundamentals (Śreḍhīvyavahāra, vv. 1–4): last term l = a + (n−1)d, middle term (a+l)/2, sum S = n[a + (n−1)d/2]; inverse formulas for first term a = S/n − (n−1)d/2, common difference d, and quadratic term count n = (√(8dS + (2a−d)²) − 2a + d)/(2d). Accompanied by Padmākara Dvivedī’s Sanskrit algebraic proof (upapatti) and textual apparatus in the expandable Footnotes panel.
+@@APP: [Padmākara Dvivedī — Algebraic Proof (Upapatti) & Editorial Notes]
+@@APP: १. इदं 'गच्छहृते गणिते वदनं स्यात्' इत्यादि भास्करानुरूपमेव।
+@@TOPIC: Recovering Term Count (Gacchānayana · v. 3)
+@@PARA: 3
+@@SA: गच्छानयने सूत्रम्।
+@@SA: द्वि१गुणचयघ्नाद्गुणिता-
+@@SA: च्चयदलमुखविवरवर्गसंयुक्तात्॥३॥
+@@SA: मूले विमुखे चयदल-
+@@SA: युक्ते चयभाजिते गच्छः।
+@@SA: उदाहरणम्।
+@@SA: अष्टावादिश्चयः षट् च गणितत्रिशती सखे।
+@@SA: द्वादशोना वद क्षिप्रं जाता केन पदेन मे॥
+@@SA: न्यासः। आदिः ८। चयः ६। गच्छः ०। श्रेढीफलम् २८८। जातो गच्छः ९।
+@@EN: Arithmetic Progression Fundamentals (Śreḍhīvyavahāra, vv. 1–4): last term l = a + (n−1)d, middle term (a+l)/2, sum S = n[a + (n−1)d/2]; inverse formulas for first term a = S/n − (n−1)d/2, common difference d, and quadratic term count n = (√(8dS + (2a−d)²) − 2a + d)/(2d).
+@@TOPIC: Śreḍhīvyavahāra I · Arithmetic Progressions & Accelerating Travelers (vv. 1–4+) — Rule & Worked Examples (§4)
+@@PARA: 4
+@@SA: सूत्रम्।
+@@SA: २गच्छोऽभीष्टः कार्य-
+@@SA: स्तथा मुखं तच्चयोऽथवाऽभीष्टः॥४॥
+@@SA: यदविज्ञानं प्राग्वत्
+@@SA: स्वसूत्रविधिनेव विज्ञेयम्।
+@@SA: उदाहरणम्।
+@@SA: श्रेढीफलं शतं येषु विस्मृतेषु मुखादिषु।
+@@SA: गणिते ब्रूहि वक्रादि श्रेढीमार्गेऽसि कोविदः॥
+@@SA: न्यासः। आ०। च०। ग०। श्रेफ १००। अत्रादिगच्छौऽवीष्टौ कल्पितौ। आ १। च०। ग १०। श्रे.फ १००। ज्ञात उत्तरसूत्रेणोत्तरः २। अथवोत्तरगच्छौ कल्पितौ, आ०। उ १। ग १०। श्रे.फ १००।
+@@SA: ज्ञात आदिसूत्रेणादिः ११२।
+@@EN: Arithmetic Progression Fundamentals (Śreḍhīvyavahāra, vv. 1–4): last term l = a + (n−1)d, middle term (a+l)/2, sum S = n[a + (n−1)d/2]; inverse formulas for first term a = S/n − (n−1)d/2, common difference d, and quadratic term count n = (√(8dS + (2a−d)²) − 2a + d)/(2d). Accompanied by Padmākara Dvivedī’s Sanskrit algebraic proof (upapatti) and textual apparatus in the expandable Footnotes panel.
+@@APP: [Padmākara Dvivedī — Algebraic Proof (Upapatti) & Editorial Notes]
+@@APP: १. 'श्रेढीफलादुत्तरलोचतघ्नात्'। इत्यादि भास्करोक्तानुरूपमेवेदम्।
+@@APP: २. अत्रोपपत्तिः स्फुटैव।
+@@TOPIC: Śreḍhīvyavahāra I · Arithmetic Progressions & Accelerating Travelers (vv. 1–4+) — Rule & Worked Examples (§5)
+@@PARA: 5
+@@SA: सूत्रम्।
+@@SA: १घातस्त्वभीष्टवदनेन हृतः क्रमाख्यो
+@@SA: द्विघ्नं मुखं क्रमयुतघ्नमथार्धितं तत्।
+@@SA: भक्तं क्रमार्धसहितेन फलेन वृद्धि-
+@@SA: र्वृद्ध्या हता क्रममितिः पदमत्र तत् स्यात्॥
+@@SA: उदाहरणम्।
+@@SA: आदिगच्छोत्तराणां वधे द्वादश
+@@SA: श्रेढिचित्तं दश ब्रूहि तस्मिन् सखे।
+@@SA: आदिगच्छोत्तराणां मितिः का भवेत्
+@@SA: स्याद्वधो रूपमेकं फलं वा समम्॥
+@@SA: न्यासः। आद्युत्तरपदानां घातः १२। श्रेढीफलम् १०। एकेनेष्टेन
+@@SA: जाता आद्युत्तरगच्छाः ११।२१४।१६७ द्विकेन। २१।३०१३।१३५। त्रिकेण ३१।५३।१५।
+@@SA: द्वितीयोदाहरणे। आद्युत्तरपदानां घातः १२। गणितम् १। अर्धेन जाया आद्युत्तरगच्छाः। १२।३२।४३त्र्यंशेन १३।११५।१५११। एवमिष्टवशादानन्त्यम्।
+@@EN: Indeterminate APs & Meeting Travelers: solving for (a, d, n) given product a·d·n and sum S; finding equal-distance meeting day n = 2(a₁−a₂)/(d₂−d₁) + 1 for two accelerating travelers (including double-meeting scenarios and negative-root interpretation); and meeting time n = 2(v−a)/d + 1 when an accelerating pursuer catches a uniform-speed traveler. Accompanied by Padmākara Dvivedī’s Sanskrit algebraic proof (upapatti) and textual apparatus in the expandable Footnotes panel.
+@@APP: [Padmākara Dvivedī — Algebraic Proof (Upapatti) & Editorial Notes]
+@@APP: १. अत्रोपपत्तिः। आद्युत्तरगच्छानां घातेऽभीष्टमुखहृते लब्धश्चयगच्छवधः क्रमाख्यः। अथ चेच्चयमानम् = च। तदा पूर्वविधिना
+@@APP: श्रेढीफलम् = फ = ग२{ २ मु + च ( ग - १ ) }
+@@APP: = च . ग २च{ २ मु + चग - च } = क्र२च( २ मु + क्र - च )
+@@APP: अतः २ च . फ = २ मु . क्र + क्र२ - च . क्र
+@@APP: समशोधनेन च ( २ फ + क्र ) = क्र ( २ मु + क्र )
+@@APP: ∴ च = क्र(२ मु+क्र)(२ फ+क्र) = क्र(२ मु+क्र)२फ+क्र२ ।
+@@APP: अथ क्र = च . ग ∴ ग = क्रच। अत उपपद्यते सर्वम्।
+@@TOPIC: Śreḍhīvyavahāra I · Arithmetic Progressions & Accelerating Travelers (vv. 1–4+) — Rule & Worked Examples (§6)
+@@PARA: 6
+@@SA: सूत्रम्।
+@@SA: १एको वृहदाद्यल्प-
+@@SA: प्रचयस्त्वपरो मुखं वृहत्प्रचयः।
+@@SA: तन्मुखविवरे चयदल -
+@@SA: वियोगभक्ते सरूपके गच्छः॥
+@@SA: उदाहरणम्।
+@@SA: आद्ये दिने निधिमितानि च योजनानि
+@@SA: पञ्चोत्तरेण पथिको नियमेन याति।
+@@SA: अन्यः प्रयाति युगलं दिवसे तथाऽऽद्ये
+@@SA: सप्तोत्तरेण दिवसैर्वद कैश्च योगः॥
+@@SA: न्यासः।आ ९ च ५ ग ०आ २ च ७ ग ० जातो गच्छः ८। समपथिकयोगयोजनानि २१२।
+@@EN: Indeterminate APs & Meeting Travelers: solving for (a, d, n) given product a·d·n and sum S; finding equal-distance meeting day n = 2(a₁−a₂)/(d₂−d₁) + 1 for two accelerating travelers (including double-meeting scenarios and negative-root interpretation); and meeting time n = 2(v−a)/d + 1 when an accelerating pursuer catches a uniform-speed traveler. Accompanied by Padmākara Dvivedī’s Sanskrit algebraic proof (upapatti) and textual apparatus in the expandable Footnotes panel.
+@@APP: [Padmākara Dvivedī — Algebraic Proof (Upapatti) & Editorial Notes]
+@@APP: १ अत्रोपपत्तिः। कल्प्यते प्रथममुखम् = मु१। चयः=च१। गच्छः=ग१। एयं द्वितीयस्य मुखचयौ मु२। च२। ततः प्रश्नालापानुसारेण यदि गच्छमानम्=ग तदा
+@@APP: ग२२ मु१+च१ग-१=ग२२ मु१+च२ग-१
+@@APP: समशोधनादिना
+@@APP: २मु१-मु२-च१+च२=गच२-च१∴ग=२मु१-मु२+च२-च१च२-च१=२मु१-मु२च२-च१+१=मु१-मु२च२-च१२+१=मु१-मु२च२-च१२ २+१।इत्युपपन्नम्।
+@@APP: अत्र यदिमु१>मु२ तदा च२>च१ यदि स्यात्तदैव धनात्मिका लब्धिरन्यथा नेति स्पष्टम्।
+@@TOPIC: Śreḍhīvyavahāra I · Arithmetic Progressions & Accelerating Travelers (vv. 1–4+) — Rule & Worked Examples (§7)
+@@PARA: 7
+@@SA: सूत्रम्।
+@@SA: १प्रथमस्याऽनल्पचयो
+@@SA: मुखमिष्टं पदमितिर्द्वितीयस्य।
+@@SA: इष्टाद्यस्य फलादिः (फलादेः)
+@@SA: कल्प्यो (कल्प्यं) वदनं द्वितीयस्य॥
+@@SA: पदचयघातौ समुखौ
+@@SA: द्वितीययोगे च मुखमिती भवतः।
+@@SA: ताभ्यां च पूर्वविधिना
+@@SA: द्वितीययोगे च युतिदिवसाः॥
+@@SA: उदाहरणम्।
+@@SA: केनाप्यादिचयेन याति च पुरस्त्वेको नरोऽष्टौ दिना-
+@@SA: न्यन्यः केनचिदादिना द्विकचयेनाऽनूपसर्पन् क्रमात्।
+@@SA: मार्गे मित्र तोर्द्विवारमभवत् सङ्गो दिनैः कैर्वद
+@@SA: श्रेढीवेदिकरीन्द्रवारणरणप्रौढो हरीन्द्रोऽसि चेत्॥
+@@SA: अत्र करणम्। तत्र प्रथमस्यादिर्द्वय–२ मुत्तरश्चतुष्टयं ४ कल्पितम्। आ २, उ ४, ग०। पुरतो दिनानि ८। द्वितीयस्य आ०। उ २ गच्छोऽभीष्टः कल्पितः ४। पुरोगदितदिनयुतो जातः प्रथमस्य गच्छः १२। न्यासः। आ २, उ ४, ग १२। अस्य गणितम् २८८। एतत्प्रथमसङ्गमे द्वितीयस्य गणितम्। अथ प्राग्वद्द्वितीयस्यादिः ६९। प्रथमस्य पदचयघातो मुखयुतः ५०। द्वितीयस पदचयघाता मुखयुतः ७७। एतावादी कल्पितौ आ ५० उ ४ ग०आ ३३ उ २ ग० 'तन्मुखविवरे' इत्यादिना जातः प्रथमसङ्गमादग्रतो द्वितीयसङ्गमकालो दिवसाः २८। एतत्पूर्वगच्छयोरेतयोः १२। ४ पृथक् पृथक् संयोज्य जातौ गच्छौ ४०।३२ समानि पथिकयोर्योजनानि ३२००।
+@@SA: अथ द्वितीयसमागमकालश्चेदृणगतस्तदा गच्छाभ्यां संशोध्य शेषं प्रथमसमागमकालः स्यात्। तद्यथा—
+@@SA: तस्मिन्नेवोदाहरणे द्वितीयस्य कल्पितो गच्छः षोडशमितः १६ पुरतो दिनयुतोऽयं गम्यस्य गच्छः २४। एवं जातः प्रथमः। आ २, उ ४, ग २४। द्वितीयः आ ०, उ २, ग १६। प्रथमस्य गणितम् ११५२। अतो द्वितीयस्यादिः ५७। 'पदचयघातौ समुखौ–' इत्यादिना न्यासः। आ ९८ उ ४ ग०आ ८९ उ २ ग० अत्रैको वृहदाद्यल्प इत्यस्मिन्नुपलक्षणं न दृश्यते यतोऽष्टनवतिमेकोननवतेर्विशोध्य शेषम् ९ं। एतच्च पददलवियोगेनानेन १ भक्तं लब्धम् ९ं सरूपकमिति ॠणत्वाल्लब्धस्यैकानम् ८ं।
+@@SA: एतत्पूर्वगच्छाभ्यां–२४। १६ युक्तमिति पृथक् पृथगन्तरे जातौ गच्छौ १६।८। एते प्रथमसङ्गमे पूर्वगच्छे द्वितीयसङ्कलनावशादनेकधा।
+@@EN: Arithmetic Progression Fundamentals (Śreḍhīvyavahāra, vv. 1–4): last term l = a + (n−1)d, middle term (a+l)/2, sum S = n[a + (n−1)d/2]; inverse formulas for first term a = S/n − (n−1)d/2, common difference d, and quadratic term count n = (√(8dS + (2a−d)²) − 2a + d)/(2d). Indeterminate APs & Meeting Travelers: solving for (a, d, n) given product a·d·n and sum S; finding equal-distance meeting day n = 2(a₁−a₂)/(d₂−d₁) + 1 for two accelerating travelers (including double-meeting scenarios and negative-root interpretation); and meeting time n = 2(v−a)/d + 1 when an accelerating pursuer catches a uniform-speed traveler. Accompanied by Padmākara Dvivedī’s Sanskrit algebraic proof (upapatti) and textual apparatus in the expandable Footnotes panel.
+@@APP: [Padmākara Dvivedī — Algebraic Proof (Upapatti) & Editorial Notes]
+@@APP: १ अत्रोपपत्तिः। प्रथमस्य मुखचयगच्छाः. मु१, च१, ग१,। द्वितीयस्य मुखचयगच्छाः मु२, च२, ग२। तदा ग१ + ग२ गच्छे प्रथमस्य गणितम् ग१+ग२२२मु१+च१ग१+ग२-१
+@@APP: तथा ग२ गच्छे द्वितीयस्य गणितम्
+@@APP: =ग२२२ मु२+च२ग२-१। सङ्गमे द्वयोर्गणिते समाने स्तः। अथ यदि मु१, च१, ग१, च२, ग२ व्यक्तास्तदा प्रथमगणितं च व्यक्तं तदेव द्वितीयगणितं प्रकल्प्य ज्ञाततच्चयगच्छाभ्यां द्वितीयमुखज्ञानं पूर्वविधिना सुलभम्। ततोऽग्रे प्रथमस्य प्रथमदिनगतिः =मु१+च१ग१+ग२। द्वितीयस्य प्रथमदिनगतिः =मु२+च२ग२। एतौ द्वितीययोगसाधनार्थं नरयोर्मुखमा प्रकल्प्यानन्तरोक्तसूत्रेण द्वितीययोगमानं साधनीयमिति।
+@@TOPIC: Śreḍhīvyavahāra I · Arithmetic Progressions & Accelerating Travelers (vv. 1–4+) — Rule & Worked Examples (§8)
+@@PARA: 8
+@@SA: सूत्रम्।
+@@SA: १नियतगतिर्वदनोना
+@@SA: चयदलहृद्रूपसंयुता गच्छः।
+@@SA: उदाहरणम्।
+@@SA: संस्मृत्य कान्तं रमणी स्मरातुरा
+@@SA: प्रयाति नित्यं दशयोजनानि ताम्।
+@@SA: त्र्यादिद्विवृद्ध्याऽनुचचार शम्भली
+@@SA: समागमः कैर्दिवसैस्तयोर्भवेत्॥
+@@SA: न्यासः। कामिनी दिनगतिः १०। शम्भली–✽गतिः। आ ३ उ २। जाताः संयोगदिवसाः ८।
+@@EN: Indeterminate APs & Meeting Travelers: solving for (a, d, n) given product a·d·n and sum S; finding equal-distance meeting day n = 2(a₁−a₂)/(d₂−d₁) + 1 for two accelerating travelers (including double-meeting scenarios and negative-root interpretation); and meeting time n = 2(v−a)/d + 1 when an accelerating pursuer catches a uniform-speed traveler. Accompanied by Padmākara Dvivedī’s Sanskrit algebraic proof (upapatti) and textual apparatus in the expandable Footnotes panel.
+@@APP: [Padmākara Dvivedī — Algebraic Proof (Upapatti) & Editorial Notes]
+@@APP: १ अत्रोपपत्तिः। कल्प्यते प्रथमायाः समानगतिः = स, दूत्या आदिमानम् = मु। चयमानम् = च। कल्प्यते युतिदिनम् = ग। तदा
+@@APP: प्रथमाया गमनमानम् = स. ग। दूत्या गमनमानम्
+@@APP: =ग२२ मु+च ग-१ एतद्द्वयं समानम्।
+@@APP: अतः ग2२ मु+च ग-१=स.ग
+@@APP: वा २ मु+च ग-१=२स
+@@APP: ∴ग=२ स-२ मुच+१=स-मुच२+१।
+@@APP: ✽ 'कुट्टिनी शम्भली समे' इत्यमरः।
+
+=== CHAPTER 17 ===
+@@META_SA: श्रेढीव्यवहारः (२) — सङ्कलितवर्गघनानि, वारसङ्कलितम् एवं नारायणस्य गोसन्ततिप्रश्नः (श्लो. १७–२१+)
+@@META_IAST: Śreḍhīvyavahāra II · Higher Sums, Vārasaṅkalita & Nārāyaṇa’s Cows Problem (vv. 17–21+)
+@@META_EN: Sums of Squares/Cubes, Repeated Figurate Sums (Vārasaṅkalita) & Nārāyaṇa’s Cows (2,745)
+@@META_DATE: Śreḍhīvyavahāra · Part 2 · Landmark Combinatorial Series
+@@TOPIC: Sums of Squares/Cubes, Repeated Figurate Sums (Vārasaṅkalita) & Nārāyaṇa’s Cows (2,745)
+@@PARA: 1
+@@SA: संकलितवर्गघनानामुपलक्षणसूत्रम्।
+@@SA: १रूपं द्वे रूपे च
+@@SA: प्रचयः सङ्कलितवर्गयोरादिः।
+@@SA: रूपं घने तु पदसम–
+@@SA: आदिः प्रचयो द्विसङ्गुणितः॥
+@@SA: यद्यद्योगानयनं
+@@SA: तन्मुखयोगश्च चययोगः।
+@@SA: उदाहरणम्।
+@@SA: सङ्कलितं पञ्चानां वर्गं च धनं च मे पृथक् पृथक् कथय।
+@@SA: द्वन्द्वयुतिं सर्वयुतिं श्रेढीविधिना सखे शीघ्रम्॥
+@@SA: न्यासः। आ १ उ १ ग ५। वर्गे, आ १ उ २ ग ५। घने, आ ५ उ १० ग ५। जाता यथाक्रमं सङ्कलितवर्गघनाः १५।२५।१२५।
+@@SA: सङ्कलितवर्गैक्ये, आ २ उ ३ ग ५। सङ्कलितघनैक्ये, आ ६ उ ११ ग ५। वर्गघनैक्ये, आ ६ उ १२ ग ५। सङ्कलितवर्गघनैक्ये, आ ७ उ १३ ग ५। जातानि ४०।१४०।१५०।१६५ एतत्क्रियाचमत्कृतये श्रेढीक्रमेण दर्शितम्।
+@@EN: Sums of Natural Numbers, Squares & Cubes: expresses ∑k, n², and n³ uniformly as APs; gives triangular sum T_n = n(n+1)/2, T_n + n² = 3T_n − n, T_n + n³ = ((6n+1)(T_n+n²)+4n)/9, T_n + n² + n³ = (2n+1)T_n, tetrahedral sum ∑T_k = n(n+1)(n+2)/6, sum of squares ∑k² = n(n+1)(2n+1)/6, and sum of cubes ∑k³ = (T_n)². Accompanied by Padmākara Dvivedī’s Sanskrit algebraic proof (upapatti) and textual apparatus in the expandable Footnotes panel.
+@@NOTE: Śreḍhīvyavahāra · Part 2 · Landmark Combinatorial Series
+@@NOTE: Contains some of the most celebrated original theorems in all of Indian mathematics: unified AP-representation of triangular numbers, squares, and cubes; identities linking ∑k, ∑k², ∑k³, and ∑∑k; general formulas for sums of triangular numbers, squares (v. 17), and cubes of an arbitrary arithmetic progression a + (k−1)d; Nārāyaṇa’s landmark vārasaṅkalita formula for r-fold iterated triangular / simplicial numbers C_r(n) = n(n+1)…(n+r)/(1·2…(r+1)) = C(n+r, r+1) (v. 19) and general r-fold AP sums (vv. 20–21); and the world-famous “Nārāyaṇa’s Cows” problem (1356 CE — generalized Fibonacci recurrence G_n = G_{n−1} + G_{n−3}), solved for 20 years via vārasaṅkalita sums (153 + 560 + 1001 + 792 + 210 + 8 + 20 + 1 = 2,745 cows), with Nārāyaṇa pointing to his Aṅkapāśa Meru triangle for an alternative combinatorial proof.
+@@APP: [Padmākara Dvivedī — Algebraic Proof (Upapatti) & Editorial Notes]
+@@APP: १ सङ्कलिते रूपं वर्गे द्वे चयः कल्प्यः। तयोर्द्वयोरादिस्तु रूपमेव। धने पदसम आदिः। द्विगुणादिश्च चयः कल्प्यः। एवं यद्यद्योगानयनमभीष्टं तत्तन्मुखयोगो मुखं तत्तच्चययोगश्च चयः कल्प्यः।
+@@APP: अत्रोपपत्तिः। कल्प्यते प पदस्य सङ्कलितं वर्गो घनश्चापेक्षितः। तदा सं =१+२+३+...+प। अतः मु=१। चयः=१।
+@@APP: व=प२=प२२ प=प२२+२ प-२
+@@APP: =प२१×२+२ प-२
+@@APP: अतोऽत्र मु=१ । च=२। तथा
+@@APP: घ=प२=प2२ प२=प२२ प+२ प२-२ प
+@@APP: =प२प×२+२ प प-१
+@@APP: अतोऽत्र मु=प। च=२। एवम्
+@@APP: सं+व=प2प+२+प२१×२+२ प-१
+@@APP: =प२१×२+१ प-१+१×२+२ प-१
+@@APP: =प२१+१×२+१+२प-१ अतोऽत्र
+@@APP: मु=१+१। च=१+२। एवं सर्वत्र ज्ञेयमित्युपपन्नम्।
+@@TOPIC: Śreḍhīvyavahāra II · Higher Sums, Vārasaṅkalita & Nārāyaṇa’s Cows Problem (vv. 17–21+) — Rule & Worked Examples (§2)
+@@PARA: 2
+@@SA: सूत्रम्।
+@@SA: सै१कपदघ्नपदार्धं
+@@SA: सङ्कलितं तस्य वाऽऽय इति सञ्ज्ञा।
+@@SA: आयस्त्रिगुणो विपदः
+@@SA: कृतिसङ्कलितैक्यतुल्यं स्यात्॥
+@@SA: अत्र पूर्वोक्तोदाहरणे सङ्कलितवर्गयोगार्थं न्यासः। पदम् ५ जातं सङ्कलितम् १५। सङ्कलितवर्गैक्यम् ४०।
+@@EN: Sums of Natural Numbers, Squares & Cubes: expresses ∑k, n², and n³ uniformly as APs; gives triangular sum T_n = n(n+1)/2, T_n + n² = 3T_n − n, T_n + n³ = ((6n+1)(T_n+n²)+4n)/9, T_n + n² + n³ = (2n+1)T_n, tetrahedral sum ∑T_k = n(n+1)(n+2)/6, sum of squares ∑k² = n(n+1)(2n+1)/6, and sum of cubes ∑k³ = (T_n)². Accompanied by Padmākara Dvivedī’s Sanskrit algebraic proof (upapatti) and textual apparatus in the expandable Footnotes panel.
+@@APP: [Padmākara Dvivedī — Algebraic Proof (Upapatti) & Editorial Notes]
+@@APP: १. अत्रोपपत्तिः। सङ्कलितं भास्करोक्तानुरूपमेव।
+@@APP: कृतिसङ्कलितैक्यम् =प२+प२(प+२)=प२२ प+प+२
+@@APP: =प२(३ प+३-२)=३.प२(प+१)-प। अत उपपन्नम्।
+@@TOPIC: Śreḍhīvyavahāra II · Higher Sums, Vārasaṅkalita & Nārāyaṇa’s Cows Problem (vv. 17–21+) — Rule & Worked Examples (§3)
+@@PARA: 3
+@@SA: सूत्रम्।
+@@SA: स१ङ्कलितवर्गयोगं
+@@SA: षङ्गुणपदसैकताडितं कृत्वा।
+@@SA: चतुराहतपदयुक्तं
+@@SA: नवहृत् सङ्कलितघनयोगः॥
+@@SA: सङ्कलितघनैक्यार्थं न्यासः। पदम् ५ जातं सङ्कलितघनैक्यम् १४०।
+@@EN: Sums of Natural Numbers, Squares & Cubes: expresses ∑k, n², and n³ uniformly as APs; gives triangular sum T_n = n(n+1)/2, T_n + n² = 3T_n − n, T_n + n³ = ((6n+1)(T_n+n²)+4n)/9, T_n + n² + n³ = (2n+1)T_n, tetrahedral sum ∑T_k = n(n+1)(n+2)/6, sum of squares ∑k² = n(n+1)(2n+1)/6, and sum of cubes ∑k³ = (T_n)². Accompanied by Padmākara Dvivedī’s Sanskrit algebraic proof (upapatti) and textual apparatus in the expandable Footnotes panel.
+@@APP: [Padmākara Dvivedī — Algebraic Proof (Upapatti) & Editorial Notes]
+@@APP: १. अत्रोपपत्तिः। पूर्वप्रकारेण सङ्कलितम् =प२(प+२)
+@@APP: ततः सं+प२=प२(प+२)+प३
+@@APP: =९ प२+९ प२२+९ प२९
+@@APP: =३ प३+६ प३+३ प२+३ प२२+प२+४ प९
+@@APP: =३ प३+३ प२+६ प३+प२२+प२+प२+४ प९
+@@APP: =६ प२्प+२२+६ प३+पप+१२+प२+४ प९
+@@APP: =६ प.सं+६ प२+सं+प२+४ प९
+@@APP: =६ प(सं+प२)+(सं+प२)+४ प९
+@@APP: =(६ प+२)(सं+प२)+४ प९। इत्युपपद्यते।
+@@TOPIC: Śreḍhīvyavahāra II · Higher Sums, Vārasaṅkalita & Nārāyaṇa’s Cows Problem (vv. 17–21+) — Rule & Worked Examples (§4)
+@@PARA: 4
+@@SA: सूत्रम्।
+@@SA: द्वि१गुणितपदं सरूपं
+@@SA: सङ्कलितघ्नं घनाद्यकृतियोगः।
+@@SA: सङ्कलितवर्गघनैक्यार्थं न्यासः। पदम् ५। जातमाद्यकृतिघनैक्यम् १६५।
+@@EN: Sums of Natural Numbers, Squares & Cubes: expresses ∑k, n², and n³ uniformly as APs; gives triangular sum T_n = n(n+1)/2, T_n + n² = 3T_n − n, T_n + n³ = ((6n+1)(T_n+n²)+4n)/9, T_n + n² + n³ = (2n+1)T_n, tetrahedral sum ∑T_k = n(n+1)(n+2)/6, sum of squares ∑k² = n(n+1)(2n+1)/6, and sum of cubes ∑k³ = (T_n)².
+@@TOPIC: Śreḍhīvyavahāra II · Higher Sums, Vārasaṅkalita & Nārāyaṇa’s Cows Problem (vv. 17–21+) — Rule & Worked Examples (§5)
+@@PARA: 5
+@@SA: सूत्रम्।
+@@SA: द्वि२कयुतपदगुणिताये
+@@SA: त्रिहृते रूपादिकायसंयोगः॥
+@@SA: सङ्कलितकृतिघनैक्यं
+@@SA: त्रिहृतं रूपादिवर्गयुतिः।
+@@SA: सङ्कलितकस्य च वर्गो
+@@SA: रूपादेर्घनसमासः स्यात्॥
+@@SA: उदाहरणम्।
+@@SA: रूपादिपञ्चपर्यन्तमायैक्यं वद कोविद।
+@@SA: वर्गैक्यं च घनैक्यं च श्रेढीमार्गे क्षमोऽसि चेत्॥
+@@SA: न्यासः १।२।३।४।५ जातं सङ्कलितैक्यम् १।४।१०।२०।३५। जातानि वर्गैक्यानि १।५।१४।३०।५५। घनैक्यानि १।९।३६।१००।२२५।
+@@EN: Sums of Natural Numbers, Squares & Cubes: expresses ∑k, n², and n³ uniformly as APs; gives triangular sum T_n = n(n+1)/2, T_n + n² = 3T_n − n, T_n + n³ = ((6n+1)(T_n+n²)+4n)/9, T_n + n² + n³ = (2n+1)T_n, tetrahedral sum ∑T_k = n(n+1)(n+2)/6, sum of squares ∑k² = n(n+1)(2n+1)/6, and sum of cubes ∑k³ = (T_n)². Accompanied by Padmākara Dvivedī’s Sanskrit algebraic proof (upapatti) and textual apparatus in the expandable Footnotes panel.
+@@APP: [Padmākara Dvivedī — Algebraic Proof (Upapatti) & Editorial Notes]
+@@APP: १. अत्रोपपत्तिः। सङ्कलितम्=प (प+१)२। अत्र पदघनवर्गयोगे जाता संख्या=प (प+१)+२ प२+२ प२२
+@@APP: =प (प+१)+२ प (प+१)२=प (प+१)२(२ प+१)
+@@APP: =सं (२ प+१)। अत उपपन्नम्।
+@@APP: २. अत्रोपपत्तिः। पूर्वार्धस्य "सा द्वियुतेन पदेन विनिघ्नी स्यात् त्रिहृता खलु सङ्कलितैक्यम्"—इति भास्करोक्तेन स्फुटा।
+@@APP: पूर्वसूत्रेण सङ्कलितकृतिघनैक्यम् =सं (प+१)
+@@APP: =प (प+१)२(२ प+१) इदं त्रिहृतं फलम्=
+@@APP: प (प+१)२(२ प+१)३
+@@APP: =सं (२ प+१)३। इदं द्विघ्नपदं कुयुतं त्रिविभक्तं सङ्कलितेन हतं कृतियोगः' इति भास्करोक्तेन रूपादिवर्गैक्यम्।
+@@APP: घनसमासाख्योपपत्तिश्च 'सङ्कलितस्य कृतेः सममेकाद्यङ्कघनैक्यमुदीरितमाद्यैः' इति भास्करोकेन स्फुटा।
+@@TOPIC: Śreḍhīvyavahāra II · Higher Sums, Vārasaṅkalita & Nārāyaṇa’s Cows Problem (vv. 17–21+) — Rule & Worked Examples (§6)
+@@PARA: 6
+@@SA: सूत्रम्।
+@@SA: १समुखचयायमुखाया–
+@@SA: न्तरमेकोनितपदायसङ्गुणितम्॥
+@@SA: मुखसङ्कलितपदाहति–
+@@SA: युक्तमथो द्व्यूनगच्छस्य।
+@@SA: आयैक्येनोत्तरकृति–
+@@SA: गुणितेन युगायसंयोगः॥
+@@SA: उदाहरणम्।
+@@SA: त्र्यादिचतुरुत्तराणां सङ्कलितैक्यं पदेषु नवसु सखे।
+@@SA: वर्गैक्यं च घनैक्यं वद यदि गणितेऽस्ति ते पटुता॥
+@@SA: न्यासः। आ ३ उ ४ ग ९। अत्र करणम्। समुखचयः ७ मुखम् ३ अनयोरायाविति सङ्कलिते २८।६ अनयोरन्तरम् २२। व्येकपदसङ्कलितेन ३६ हतम् ७९२। मुखायः ६ गच्छः ९ अनयोराहत्या ५४ युतम् ८४६। द्व्यूनगच्छस्य ७ सङ्कलितैक्येन ८४ वृद्धि ४ वर्ग १६ गुणितेन १३४४ तद् ८४६ युतं जातं सङ्कलितम् २१९०।
+@@EN: Higher Sums of General Arithmetic Progressions (v. 17+): exact closed-form formulas for (1) the sum of triangular numbers of AP terms ∑T(a+(k−1)d), (2) the sum of squares ∑(a+(k−1)d)² (v. 17), and (3) the sum of cubes ∑(a+(k−1)d)³ = d·S² + a(a−d)·S (illustrated for a=3, d=4, n=9 → 2,190; 4,209; 116,451). Accompanied by Padmākara Dvivedī’s Sanskrit algebraic proof (upapatti) and textual apparatus in the expandable Footnotes panel.
+@@APP: [Padmākara Dvivedī — Algebraic Proof (Upapatti) & Editorial Notes]
+@@APP: १. अत्रोपपत्तिः। यदि मुखम् = मु। चयः =च। गच्छः=ग।
+@@APP: अथ येषां युतिरपेक्षिता तेषामन्तिमसंख्या यदि संग तदा प्रश्नानुसारेण।
+@@APP: संग=च (ग-१)+मु+१च (ग-१)+मु२
+@@APP: =च (ग-१)+मु२+च (ग-१)+मु२
+@@APP: =च२ (ग-१)२२+चमु(ग-१)+मु२२+मु२+च (ग-१)
+@@APP: अत्र ग स्थाने ग-१,ग-२, इत्याद्युत्थापनेन संग-१। संग-२...,सं१ इत्यादि मानमानीय तासां
+@@APP: योगः=च२२(ग-१)२+(ग-२)२+..१२
+@@APP: +चमु (ग-१)+(ग-२)+...+२+२
+@@APP: +चग (ग-१)२+ग.मु२(मु+१)
+@@APP: =च२१.२.३ग (ग-१)(२ग-१)+चमु.ग (ग-१)२
+@@APP: +ग मु२(मु+२)+चग (ग-१)२
+@@APP: =ग (ग-१)२च२२.३(२ ग-१)+चमु+च२+गमु२ (मु+१)
+@@APP: =ग (ग-१)२२ च२ ग२. ३-च२२.३+चमु+च२+गमु२(मु+१)
+@@APP: =ग (ग-१)२च२ ग३-च२६+चमु+च२ग.मु२(मु+१)
+@@APP: =ग (ग-१)२च२ ग-२ च२३+२ च२३-च२६+चमु+च२
+@@APP: +गमु२(मु+२)
+@@TOPIC: Śreḍhīvyavahāra II · Higher Sums, Vārasaṅkalita & Nārāyaṇa’s Cows Problem (vv. 17–21+) — Rule & Worked Examples (§7)
+@@PARA: 7
+@@SA: सुत्रम्।
+@@SA: द्विगु१णचयोत्थे गणिते
+@@SA: सुखगुणिते विगतरूपगच्छस्य॥१७॥
+@@SA: वर्गैक्येनोत्तरकृति–
+@@SA: गुणितेन युते तु वर्गयुतिः।
+@@SA: वर्गैक्यार्थं पूर्वोक्तोदाहरणे न्यासः। आ ३ उ ४ ग ९। अत्र करणम्। द्विगुणचयः, आ ३। च ८। ग ९ गणितम् ३१५ मुख ३ गुणितं ९४५ व्येकपदस्यास्य ८ वर्गैक्यम् २०४ चय ४ वर्ग १६ गुणितं ३२६४ युक्तं जातं श्रेढीवर्गैक्यम् ४२०९।
+@@EN: Higher Sums of General Arithmetic Progressions (v. 17+): exact closed-form formulas for (1) the sum of triangular numbers of AP terms ∑T(a+(k−1)d), (2) the sum of squares ∑(a+(k−1)d)² (v. 17), and (3) the sum of cubes ∑(a+(k−1)d)³ = d·S² + a(a−d)·S (illustrated for a=3, d=4, n=9 → 2,190; 4,209; 116,451). Accompanied by Padmākara Dvivedī’s Sanskrit algebraic proof (upapatti) and textual apparatus in the expandable Footnotes panel.
+@@APP: [Padmākara Dvivedī — Algebraic Proof (Upapatti) & Editorial Notes]
+@@APP: =ग (ग-१)(ग-२)१. २. ३च२+ग (ग-१)२३ च२६+चमु+च२+गमु२(मु+१)
+@@APP: =ग (ग-१)(ग-२)१. २. ३च२+ग (ग-१)२च२+२ चमु+च२+गमु२(मु+१)
+@@APP: =ग (ग-१)(ग-२)१. २. ३च२+ग(ग-१)२(च+मु)२+च+मु-२(मु+मु२)२+गमु२(मु+१)
+@@APP: =ग(ग-१)(ग-२)१. २. ३च२+ग (ग-१)२(च+मु)(च+मु+१)२-मु२(मु+१)+गमु२(मु+१) अत उपपन्नं सूत्रोक्तम्।
+@@APP: १. अत्रोपपत्तिः। अत्रापि पूर्वसूत्रोपपत्तिवद्येषां युतिरपेक्षिता तेषामन्तिमसंख्या =संग=मु+च(ग-१)२
+@@APP: =मु२+२मुच (ग-१)+च२(ग-१)२
+@@APP: ग स्थाने ग-१,ग-२, इत्यादिसमुत्थाप्य संग-१,संग-२ इत्यादिमानं विज्ञाय तेषां योगः
+@@APP: =गमु२+२मुच (ग-१)+(ग-२)+...+२+१+च२(ग-१)२+(ग-२)२...
+@@APP: =ग. मु२+मु.चग (ग-१)+च२(ग-१)२+(ग-२)२+...+२+१
+@@APP: =ग२मु २ मु+२च (ग-१)+च२(ग-१)२+(ग-२)२+...+२+१
+@@APP: =ग२२ मु+२च (ग-१)
+@@TOPIC: Śreḍhīvyavahāra II · Higher Sums, Vārasaṅkalita & Nārāyaṇa’s Cows Problem (vv. 17–21+) — Rule & Worked Examples (§8)
+@@PARA: 8
+@@SA: सूत्रं मङ्गलगीतिः।
+@@SA: १फलवर्गप्रचयगुणो
+@@SA: मुखचयविवराहतादिह फलेन॥
+@@SA: हीनो युक्तः प्रचया–
+@@SA: दल्पेऽनल्पे मुखे तु च घनैक्यम्॥
+@@SA: घनैक्यार्थं पूर्वोदाहरणस्य न्यासः। आ ३ उ ४ ग ९। अत्र करणम्। फलम् १७१ अस्य वर्गः २९२४१ प्रचयगुणः ११६९६४
+@@SA: अयं मुख ३ चय ४ विवर १ हृतादि ३ गुणितफलेना ५१३ नेन प्रचयादल्पे मुखे हीनः। अनल्पे मुखे सति युक्त एवं कृते जातं घनैक्यम् ११६४५१।
+@@EN: Higher Sums of General Arithmetic Progressions (v. 17+): exact closed-form formulas for (1) the sum of triangular numbers of AP terms ∑T(a+(k−1)d), (2) the sum of squares ∑(a+(k−1)d)² (v. 17), and (3) the sum of cubes ∑(a+(k−1)d)³ = d·S² + a(a−d)·S (illustrated for a=3, d=4, n=9 → 2,190; 4,209; 116,451). Accompanied by Padmākara Dvivedī’s Sanskrit algebraic proof (upapatti) and textual apparatus in the expandable Footnotes panel.
+@@APP: [Padmākara Dvivedī — Algebraic Proof (Upapatti) & Editorial Notes]
+@@APP: +च२(ग-१)२+(ग-२)२+...+२+१
+@@APP: अत उपपद्यते सर्वम्।
+@@APP: १. अत्रोपपत्तिः। अत्रापि पूर्ववद्येषां युतिरपेक्षिता तदन्तिमसंख्या =संग
+@@APP: =मु+च (ग-१)२२
+@@APP: =मु३+३ मु२च (ग-१)+३ मु च२(ग-१)२+च३(ग-१)३
+@@APP: अत्र ग स्थाने ग-१,ग-२ इत्यादि समुत्थाप्य संग-१,संग-२ इत्यादि मानं विज्ञाय तद्युतिः
+@@APP: =गमु३+३मु२च(ग-१)+(ग-२)+....+२+१
+@@APP: +३ मुच२(ग-१)२+(ग-२)२+....
+@@APP: +च३ (ग-१)३+(य-२)३...+२३+१३
+@@APP: =गमु३+३२मु२च ग (ग-१)+मुच२२ग(ग-१)(२ग-१)+च३ग (ग-१)२२
+@@APP: =गमु३+३२मु२चग(ग-१)+च.ग२४२मुच (ग-१)(२-१ग)+च२व(ग-१)२
+@@APP: =गमु३+३२मु२चग(ग-१)+चग२४४ मु२+४ मुच(ग-१)+च२(ग-१)२-२ मुच(ग-१)ग+४ मु२
+@@APP: =गमु३+३२मु२चग(ग-१)+चग२२ मु+च (ग-१)२-मुच३ग (ग-१) २+ग२चमु२
+@@APP: =मुगमु२+मुचग(ग-१)+मुचग(ग-१)२-च२ग(ग-१)२-चग२मु+च.फ२
+@@APP: =मुगमु२+मुचग (ग-१-ग)+चग (ग-१)२(मु-च)+च.फ२
+@@APP: =मुगमु२-मुचग+चग(ग-१)२(मु-च)+च.फ२
+@@APP: =मुगमु(मु-च)+चग(ग-१)२(मु-च)+च.फ२
+@@APP: =मु(मु-च)गमु+चग(ग-१)२+च.फ२
+@@TOPIC: Śreḍhīvyavahāra II · Higher Sums, Vārasaṅkalita & Nārāyaṇa’s Cows Problem (vv. 17–21+) — Rule & Worked Examples (§9)
+@@PARA: 9
+@@SA: सूत्रम्।
+@@SA: १एकाधिकवारमिताः
+@@SA: पदादिरूपोत्तराः पृथक् तेंऽशाः॥१९॥
+@@SA: एकाद्येकचयहरा—
+@@SA: स्तद्घातो वारसङ्कलितम्।
+@@SA: उदाहरणम्।
+@@SA: एकादिचयेन सखे वद षस्मां मे त्रिवारसङ्कलितम्।
+@@SA: यदि गणितोदन्वन्तं दोर्भ्यां तर्तुं समर्थोऽसि॥
+@@SA: न्यासः। पदम् ६ वास वास ३। एकाधिकवाराः ४। पदादिरूपोत्तरा इति पदं ६ रूपोत्तराः सैकवारमिता अंशाः ६। ७।८।९।
+@@SA: एषामेकादिचया हारा न्यस्ता जाता ६१ ७२८३९४
+@@SA: एषां धाते जातं त्रिवारसङ्कलितम् १२६।
+@@EN: Vārasaṅkalita — Iterated Figurate / Simplicial Numbers (vv. 19–21): Nārāyaṇa’s landmark binomial formula for the r-th repeated sum of natural numbers: C_r(n) = [n(n+1)…(n+r)] / [1·2…(r+1)] = C(n+r, r+1) (for n=6, r=3 → 126), generalized in vv. 20–21 to the r-th repeated sum of any AP (a=5, d=3, n=7, r=4 → 1,806). Accompanied by Padmākara Dvivedī’s Sanskrit algebraic proof (upapatti) and textual apparatus in the expandable Footnotes panel.
+@@APP: [Padmākara Dvivedī — Algebraic Proof (Upapatti) & Editorial Notes]
+@@APP: =मु(मु-च)ग२२मु+च(ग-१)+च.फ२
+@@APP: =मु(मु-च)फ+च.फ२। अत्र यदि मु > च तदा प्रथमखण्डफलं धनमन्यथा ॠणमिति सर्वं निरवद्यम्।
+@@APP: १. पदसङ्कलितमेकवारसङ्कलितम्। सङ्कलितैक्यं द्विवारसङ्कलितम्। सङ्कलितैक्यैक्यं त्रिवारसङ्कलितम्। एवमग्रेऽपि वारसङ्कलितं बोध्यम्।
+@@APP: अत्रोपपत्तिः। भास्करलीलावत्यां मज्जनकशोधितायां श्रेढीव्यवहारे द्रष्टव्ये ३२—३३ पृष्ठे तत्र तत्सूत्रानुसारेण
+@@APP: एकवारसङ्कलितम् =प१.(प+१)२
+@@APP: द्विवारसङ्कलितम् =प१.प+१२.प+२३
+@@APP: त्रिवारसङ्कलितम् =प१.प+१२.प+२३.प+३४
+@@APP: एवं न वारसङ्कलितम् =प१.प+१२.प+३४.....प+नन+१
+@@APP: एतेनोपपद्यते सूत्रम्।
+@@TOPIC: Śreḍhīvyavahāra II · Higher Sums, Vārasaṅkalita & Nārāyaṇa’s Cows Problem (vv. 17–21+) — Rule & Worked Examples (§10)
+@@PARA: 10
+@@SA: सूत्रम्।
+@@SA: १रूपोनितपदवारज–
+@@SA: सङ्कलितं स्याच्च ये गुणाः स पृथक्॥२०॥
+@@SA: एकाधिकवारघ्नो
+@@SA: व्येकपदाप्तो मुखे गुणो भवति।
+@@SA: स्वगुणघ्नाद्युत्तरयो–
+@@SA: र्योगः स्याद् वारजं गणितम्॥२१॥
+@@SA: उदाहरणम्।
+@@SA: आदिः समीरणमितः प्रचयस्त्रिसङ्ख्यो
+@@SA: गच्छेषु सप्तसु वदाशु परार्द्ध्यबुद्धे।
+@@SA: वारैः पयोनिधिमितैः परिवर्तनेन
+@@SA: स्यात् किं फलं गणितमत्सरताऽस्ति ते चेत्॥
+@@SA: न्यासः। आ ५। उ ३। ग ७। वा ४। जातं चतुर्वारश्रेढीगणितम् १८०६। अत्र करणम्। व्येकपदम् ६ अस्य चतुर्वारसङ्कलितम्
+@@SA: २५२ अयमुत्तरगुणकारः। पृथक् २५२ सैकवारेण ५ हतः १२६० व्येकपदेन ६ भक्तः २१० अयमादेर्गुणकारः। स्वस्वगुणाभ्यामाभ्याम् २१०। २५२ आद्युत्तरौ ५।३ गुणितौ १०५०।७५६ अनयोर्योगश्चतुर्वारश्रेढीगणितम् १८०६।
+@@EN: Vārasaṅkalita — Iterated Figurate / Simplicial Numbers (vv. 19–21): Nārāyaṇa’s landmark binomial formula for the r-th repeated sum of natural numbers: C_r(n) = [n(n+1)…(n+r)] / [1·2…(r+1)] = C(n+r, r+1) (for n=6, r=3 → 126), generalized in vv. 20–21 to the r-th repeated sum of any AP (a=5, d=3, n=7, r=4 → 1,806). Accompanied by Padmākara Dvivedī’s Sanskrit algebraic proof (upapatti) and textual apparatus in the expandable Footnotes panel.
+@@APP: [Padmākara Dvivedī — Algebraic Proof (Upapatti) & Editorial Notes]
+@@APP: १. मु+मु+च+मु+२ च+मु+च प-१ एतेषां योग एक वारजं गणितम्।
+@@APP: मु+१ मु+च+३मु+४च+प२२ मु+चप-१ एतेषां योगो द्विवारजं गणितम्।
+@@APP: एतद्योगार्थमन्तिमसंख्या =संप=मु.प+चपप-१२=मुप+च.सं। अत्र प स्थाने प-१,प-१ इत्यादि समुत्थाप्य संप-१, संप-२ भानं विज्ञाय तद्योगः =
+@@APP: प+प-१+प-२+......+२+१
+@@APP: + च एकोनपदसं + द्यूनपदसं +...+एकसं
+@@APP: =मुपप+१२+च एकोनपदजसङ्कलितैक्य
+@@APP: द्विवारजे गणितेऽयं योग एवान्तिमसंख्या तत्रापि प स्थाने प-१,प-२, इत्यादि समुत्थाप्य सर्वाः संख्या विज्ञाय
+@@APP: तद्योगः = मु. पदसङ्कलितैक्य + च. एकोनपदसङ्कलितैक्यैक्य
+@@APP: =मु. पदजद्विवारसं + च. एकोनपदजत्रिवारसङ्कलित एवं न वारजं गाणतम्
+@@APP: =मु पदज न-१ वारसङ्कलितम् + च एकोनपदजन - वारसङ्कलितम्
+@@APP: =मु.प प+१प+२....प+न-१ १. २. ३....न
+@@APP: +च.प-१.१प२.प+१२.....+प+न-१न+१न+१+च×चयगुण
+@@APP: =मु.चयगुणप-१न+१+च×चयगुण
+@@APP: अत उपपद्यते सर्वम्।
+@@TOPIC: Śreḍhīvyavahāra II · Higher Sums, Vārasaṅkalita & Nārāyaṇa’s Cows Problem (vv. 17–21+) — Rule & Worked Examples (§11)
+@@PARA: 11
+@@SA: सूत्रम्।
+@@SA: १अब्दास्तर्ण्यब्दोनाः
+@@SA: पृथक्पृथक् यावदल्पतां यान्ति।
+@@SA: तानि क्रमशश्चैका—
+@@SA: दिकवाराणां पदानि स्युः॥
+@@SA: (सङ्कलितानामैक्यं साब्दं रूपान्वितं तु गोसंख्या।)
+@@SA: उदाहरणम्।
+@@SA: प्रतिवर्षं गौः सूते वर्षत्रितयेन २तर्णकी तस्याः।
+@@SA: विद्वन् विंशतिवर्षैर्गोरेकस्याश्च सन्ततिं कथय॥
+@@SA: न्यासः। गौः १ वर्षाणि २० तर्णकीप्रसववर्षाणि ३। अत्र करणम्। अब्दाः २० एते तर्णकीप्रसववर्षेस्त्रिभिः ३ पुनः पुनरूनिता एकद्वित्रिचतुष्पञ्चषड्वाराणां जातानि पदानि १७११४२११३८४५५२३।
+@@SA: अथ सप्तदशानामेकवारं सङ्कलितम् १५३। चतुर्दशानां द्विवारम् ५६०। एकादशानां त्रिवारम् १००१। अष्टानां चतुर्वारम् ७९२। पञ्चानां पञ्चवारम्। २१०। द्वयोः षड्वारम् ८। जातानि सङ्कलितानि १५३। ५६०। १००१। ७९२। २१०। ८ एषां योगः २७२४ साब्दं रूपान्वितमित्यब्दविंशत्या सरूपया २१ गुता जाता गोसङ्ख्या २७४५।
+@@SA: अथवाऽङ्कपाशछन्दोलक्षणमेरूणा सिध्यति। तत् पुरतो वक्ष्ये।
+@@EN: Nārāyaṇa’s Cows Problem (1356 CE — Generalized Fibonacci Sequence G_n = G_{n−1} + G_{n−3}): a cow bears one calf every year, and each calf begins bearing calves every year after 3 years. How many cattle exist after 20 years? Nārāyaṇa solves it directly by summing vārasaṅkalita binomial numbers for n − 3r = 17, 14, 11, 8, 5, 2: 153 + 560 + 1001 + 792 + 210 + 8 + 20 + 1 = 2,745 cows — and notes it can also be read off his Aṅkapāśa Meru combinatorial triangle! Accompanied by Padmākara Dvivedī’s Sanskrit algebraic proof (upapatti) and textual apparatus in the expandable Footnotes panel.
+@@APP: [Padmākara Dvivedī — Algebraic Proof (Upapatti) & Editorial Notes]
+@@APP: १ अत्रोपपत्तिः। अब्दास्तर्ण्यब्दोनाः प्रथमतर्णकीप्रसवसंख्या =अ-तअ। द्वितीयंतर्णकीप्रसवसंख्या =अ-तअ-१, एवं सप्तदश तर्णकीप्रसवसंख्या = १। तद्युतिः (अ-तअ)। अस्य पदस्यैकवारसङ्कलितम्। एवं अ-२ त अ एतत् पदस्य द्विवारसङ्कलितं तर्णकीसमुद्भूततर्णकीमानम्। एवमग्रेऽपि। सर्वसङ्कलितानामैक्यं प्रथमगोतर्णकीमानैरब्दमितैः सहितं प्रथमगोमानेन रूपसमेन चोपेतं सर्वगोसंख्या।
+@@APP: अत्र कोष्ठकान्तर्गतवृत्तार्धस्य त्रुटिरस्ति सोदाहरण न्यासेन मया योजितापि बुद्धिमद्भिश्चिन्त्या।
+@@APP: २ 'सद्योजातस्तु तर्णकः' इत्यमरकोशः। द्विका, वै. व. श्लोकः ९४७।
+
+=== CHAPTER 18 ===
+@@META_SA: श्रेढीव्यवहारः (३) — गुणोत्तरश्रेढी
+@@META_IAST: Śreḍhīvyavahāra III · Geometric Progressions (Guṇottara Śreḍhī)
+@@META_EN: Geometric Progressions — Binary Exponentiation & Parameter Recovery
+@@META_DATE: End of Part I (Prathamo Bhāgaḥ)
+@@TOPIC: Geometric Progressions — Binary Exponentiation & Parameter Recovery
+@@PARA: 1
+@@SA: अथ सूत्रम्।
+@@SA: १विषमे पदे विरूपे
+@@SA: शुभाः समेऽर्धीकृते कृतिश्चान्त्यात्।
+@@SA: गुणवर्गफलं व्येकं
+@@SA: व्योकगुणाप्तं मुखाहतं गणितम्॥
+@@SA: उदाहरणम्।
+@@SA: आद्ये वराटकयुगं दिवसे द्विजाय
+@@SA: त्रिघ्नोत्तरेण धनवान् प्रददौ च कश्चित्।
+@@SA: मासेन मे गुणकवर्य कियद्धनं स्याद्
+@@SA: ब्रूह्याशु तेऽस्ति गणिते यदि मत्सरोऽत्र॥
+@@SA: न्यासः। आ २। गुउ ३। ग ३०। गणितं वराटकाः
+@@SA: २०५८९११३२०९४६४८ एषां जाता निष्काः ५९५७४९८०३५ द्रम्माः ५ पणाः ३ काकिणी० वराटकाः ८।
+@@SA: अपि च।
+@@SA: यस्मिन्नादित्रयं द्विघ्नोत्तरः सप्तसु किं वद।
+@@SA: पदेषु गणितं तस्मादादिं च गणितं पदम्॥
+@@SA: न्यासः। आ ३। उ २। ग ७। जातं गणितम् ३८१।
+@@EN: Geometric Progressions (Guṇottara Śreḍhī): computes rⁿ via fast binary exponentiation (squaring & multiplying) to obtain S = a(rⁿ−1)/(r−1) — illustrated by a=2, r=3, n=30 → 205,891,132,094,648 cowries, and a=3, r=2, n=7 → 381 — plus inverse recovery of the first term a = S(r−1)/(rⁿ−1) and common ratio r by repeated division. Accompanied by Padmākara Dvivedī’s Sanskrit algebraic proof (upapatti) and textual apparatus in the expandable Footnotes panel.
+@@NOTE: End of Part I (Prathamo Bhāgaḥ)
+@@NOTE: Concludes Part I of the Gaṇitakaumudī with geometric progressions (guṇottara śreḍhī): computing rⁿ efficiently by repeated squaring and halving (binary exponentiation: subtract 1 and mark multiply when odd, halve and mark square when even) to obtain S = a(rⁿ−1)/(r−1) — illustrated by a 30-day donation starting at 2 cowries and tripling daily, yielding 205,891,132,094,648 cowries (= 5,957,498,035 niṣkas, 5 drammas, 3 paṇas, 8 cowries!) — followed by formulas to recover the unknown first term a = S(r−1)/(rⁿ−1) and the unknown common ratio r by iterative division.
+@@APP: [Padmākara Dvivedī — Algebraic Proof (Upapatti) & Editorial Notes]
+@@APP: १ अत्रोपपत्त्यर्थं भास्करस्य 'विषमे गच्छे व्येके गुणकः स्थाप्यः' इत्यस्योपपत्तिर्भज्जनकशोधितभास्करलीलावत्यां ३६ पृष्ठेऽवलोक्या।
+@@TOPIC: Śreḍhīvyavahāra III · Geometric Progressions (Guṇottara Śreḍhī) — Rule & Worked Examples (§2)
+@@PARA: 2
+@@SA: अत्राद्यानयने सूत्रम्।
+@@SA: १रूपोनगुणकाऽभ्यस्ते गणितेऽत्र विभाजिते।
+@@SA: गुणवर्गफलेनैकोनितेन वदनं भवेत् ॥
+@@SA: मुखेऽज्ञाते न्यासः। आ०। गुड २। ग ७। गणितम् ३८१। अतो ज्ञात आदिः ३।
+@@EN: Geometric Progressions (Guṇottara Śreḍhī): computes rⁿ via fast binary exponentiation (squaring & multiplying) to obtain S = a(rⁿ−1)/(r−1) — illustrated by a=2, r=3, n=30 → 205,891,132,094,648 cowries, and a=3, r=2, n=7 → 381 — plus inverse recovery of the first term a = S(r−1)/(rⁿ−1) and common ratio r by repeated division.
+@@TOPIC: Recovering Common Ratio (Uttarānayana)
+@@PARA: 3
+@@SA: उत्तरानयने सूत्रम्।
+@@SA: २मुखहृद् गणितं रूपो-
+@@SA: न्वितं यथा शुद्धिमेति येनाप्तम्।
+@@SA: फलमेकोनं मुहुरपि
+@@SA: यावद्रूपं हरो भवेद्गुणकः॥
+@@SA: पूर्वोदाहरणेऽज्ञातगुणोत्तरज्ञानार्थ न्यासः। आ ३ । गुउ० । ग७ गणितम् ३८१। ज्ञातो गुणोत्तरः २।
+@@EN: Geometric Progressions (Guṇottara Śreḍhī): computes rⁿ via fast binary exponentiation (squaring & multiplying) to obtain S = a(rⁿ−1)/(r−1) — illustrated by a=2, r=3, n=30 → 205,891,132,094,648 cowries, and a=3, r=2, n=7 → 381 — plus inverse recovery of the first term a = S(r−1)/(rⁿ−1) and common ratio r by repeated division. Accompanied by Padmākara Dvivedī’s Sanskrit algebraic proof (upapatti) and textual apparatus in the expandable Footnotes panel.
+@@APP: [Padmākara Dvivedī — Algebraic Proof (Upapatti) & Editorial Notes]
+@@APP: १ अत्रोपपत्तिः। पूर्वसूत्रेण गणितम् =अगुग-१गु-१
+@@APP: x∴आ=गणित गु-१गुग-१। इत्युपपद्यते।
+@@APP: २ अत्रोपपत्तिः। पूर्वप्रकारेण गणितम् =आगुग-१गु-१
+@@APP: अतः गणिआ=गुग-१गु-१=ल
+@@APP: गणिआ-१=गुग-गुगु-१
+@@APP: गणिआ-/गु=गग-१ -१गु-१=लगु=ल१

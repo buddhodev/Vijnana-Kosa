@@ -1,4 +1,4 @@
-import React, { useEffect, useMemo, useState } from 'react';
+import React, { useDeferredValue, useEffect, useMemo, useState } from 'react';
 import {
   ArrowLeft,
   Bookmark,
@@ -26,7 +26,6 @@ import {
   CitationStyle,
   ExportFormat,
   formatFormattedCitation,
-  normalizeForSearch,
   serializeRecord,
   toCOinS,
   toIiifManifest,
@@ -36,16 +35,29 @@ import {
   loadParsedCriticalEdition,
   ParsedCriticalEdition,
 } from '../lib/criticalEditionParser';
+import { convertIndicToDevanagari, devanagariToAscii, fastNormalizeText } from '../lib/universalSearch';
 import { ArchivalImage } from './ArchivalImage';
 import { ArchivalQrBridge } from './ArchivalQrBridge';
 import { ScientificDiagramPlate } from './ScientificDiagramPlate';
+import { AnuvadaLanguageBar } from './AnuvadaLanguageBar';
 import { ViewMode } from '../lib/firebase';
+import {
+  AnuvadaLanguage,
+  DEFAULT_ANUVADA_LANGUAGE,
+  formatLanguageDescriptor,
+  getCachedTranslation,
+  TranslatedPassagePayload,
+  TranslateItemInput,
+  translateItemsBatch,
+} from '../lib/translationService';
 
 interface TextDetailViewProps {
   record: IksTextRecord;
   isSaved: boolean;
   defaultShowDevanagari: boolean;
   viewMode: ViewMode;
+  anuvadaLang?: AnuvadaLanguage;
+  onChangeAnuvadaLang?: (lang: AnuvadaLanguage) => void;
   initialSearchQuery?: string;
   backLabel?: string;
   onChangeViewMode: (mode: ViewMode) => void;
@@ -74,6 +86,8 @@ export const TextDetailView: React.FC<TextDetailViewProps> = ({
   isSaved,
   defaultShowDevanagari,
   viewMode,
+  anuvadaLang: externalAnuvadaLang,
+  onChangeAnuvadaLang,
   initialSearchQuery = '',
   backLabel = 'Return to Knowledge Tree',
   onChangeViewMode,
@@ -91,6 +105,28 @@ export const TextDetailView: React.FC<TextDetailViewProps> = ({
   const [showIast, setShowIast] = useState(true);
   const [showTranslation, setShowTranslation] = useState(true);
   const [showCommentary, setShowCommentary] = useState(true);
+
+  // Universal Multilingual Anuvāda State (English strictly default)
+  const [localAnuvadaLang, setLocalAnuvadaLang] = useState<AnuvadaLanguage>(DEFAULT_ANUVADA_LANGUAGE);
+  const anuvadaLang = externalAnuvadaLang ?? localAnuvadaLang;
+  const handleSelectAnuvadaLang = (lang: AnuvadaLanguage) => {
+    if (onChangeAnuvadaLang) {
+      onChangeAnuvadaLang(lang);
+    } else {
+      setLocalAnuvadaLang(lang);
+    }
+    onAnnounce(`Anuvāda language switched to ${formatLanguageDescriptor(lang)}.`);
+  };
+  const [compareWithEnglish, setCompareWithEnglish] = useState(false);
+  const [passageTranslations, setPassageTranslations] = useState<Record<string, TranslatedPassagePayload>>({});
+  const [overviewTranslation, setOverviewTranslation] = useState<{
+    abstract: string;
+    significance: string;
+  } | null>(null);
+  const [translatingPassages, setTranslatingPassages] = useState(false);
+  const [translationProgress, setTranslationProgress] = useState<{ done: number; total: number } | null>(null);
+  const [translationError, setTranslationError] = useState<string | null>(null);
+  const [translationRetryNonce, setTranslationRetryNonce] = useState(0);
 
   // Full Critical Edition Structured Apparatus State
   const hasFullEdition = Boolean(record.fullTextBook);
@@ -192,27 +228,57 @@ export const TextDetailView: React.FC<TextDetailViewProps> = ({
 
   const coinsString = useMemo(() => toCOinS(record, origin), [record, origin]);
 
+  // Defer passage search input so typing stays 60fps even across 4,500+ passages
+  const deferredPassageSearch = useDeferredValue(passageSearch);
+
+  // Precompute flat normalized search strings ONCE per loaded critical edition
+  const { allParsedPassages, passageSearchIndex } = useMemo(() => {
+    if (!parsedEdition) {
+      return {
+        allParsedPassages: [] as CriticalPassage[],
+        passageSearchIndex: new WeakMap<CriticalPassage, string>(),
+      };
+    }
+    const flat: CriticalPassage[] = [];
+    const index = new WeakMap<CriticalPassage, string>();
+    for (const ch of parsedEdition.chapters) {
+      for (const p of ch.passages) {
+        flat.push(p);
+        index.set(
+          p,
+          fastNormalizeText(
+            `${p.folioRef} ${p.sectionTitle} ${p.chapterTitle} ${p.devanagari} ${p.iast} ${p.translation} ${p.hindiTranslation ?? ''} ${p.technicalNote}`
+          )
+        );
+      }
+    }
+    return { allParsedPassages: flat, passageSearchIndex: index };
+  }, [parsedEdition]);
+
   // Compute displayed passages (either Complete Critical Edition or Curated Highlights)
   const displayedPassages = useMemo<CriticalPassage[]>(() => {
     if (editionScope === 'full' && parsedEdition) {
       const basePassages =
         selectedChapterIdx >= 0 && parsedEdition.chapters[selectedChapterIdx]
           ? parsedEdition.chapters[selectedChapterIdx].passages
-          : parsedEdition.chapters.flatMap((ch) => ch.passages);
+          : allParsedPassages;
 
-      const trimmed = passageSearch.trim();
+      const trimmed = deferredPassageSearch.trim();
       if (!trimmed) return basePassages;
 
-      const norm = normalizeForSearch(trimmed);
+      const { devanagari: devaVariant, detectedScript } = convertIndicToDevanagari(trimmed);
+      const asciiFromDeva = detectedScript ? devanagariToAscii(devaVariant).trim() : '';
+      const norm = fastNormalizeText(trimmed);
+      const normDeva = fastNormalizeText(devaVariant);
       const exactVerseNum = /^\d+$/.test(trimmed) ? Number(trimmed) : null;
 
       return basePassages.filter((p) => {
         if (exactVerseNum !== null && p.verseNumber === exactVerseNum) return true;
-        if (p.devanagari.includes(trimmed)) return true;
-        const hay = normalizeForSearch(
-          `${p.folioRef} ${p.sectionTitle} ${p.chapterTitle} ${p.iast} ${p.translation} ${p.technicalNote}`
-        );
-        return hay.includes(norm);
+        const hay = passageSearchIndex.get(p) ?? '';
+        if (hay.includes(norm)) return true;
+        if (normDeva && normDeva !== norm && hay.includes(normDeva)) return true;
+        if (asciiFromDeva.length >= 2 && hay.includes(asciiFromDeva)) return true;
+        return false;
       });
     }
 
@@ -229,7 +295,15 @@ export const TextDetailView: React.FC<TextDetailViewProps> = ({
       translation: f.translation,
       technicalNote: f.technicalNote,
     }));
-  }, [editionScope, parsedEdition, selectedChapterIdx, passageSearch, record]);
+  }, [
+    editionScope,
+    parsedEdition,
+    selectedChapterIdx,
+    allParsedPassages,
+    passageSearchIndex,
+    deferredPassageSearch,
+    record,
+  ]);
 
   const totalPages = Math.max(1, Math.ceil(displayedPassages.length / PASSAGES_PER_PAGE));
   const safePage = Math.min(currentPage, totalPages);
@@ -238,6 +312,170 @@ export const TextDetailView: React.FC<TextDetailViewProps> = ({
     () => displayedPassages.slice(pageStartIdx, pageStartIdx + PASSAGES_PER_PAGE),
     [displayedPassages, pageStartIdx]
   );
+
+  const hasEmbeddedHindiSource = useMemo(
+    () => visiblePassages.some((p) => Boolean(p.hindiTranslation)),
+    [visiblePassages]
+  );
+
+  // Translate visible passages & treatise overview whenever a non-English Anuvāda language is selected
+  useEffect(() => {
+    if (anuvadaLang.code === 'en') {
+      setPassageTranslations({});
+      setOverviewTranslation(null);
+      setTranslatingPassages(false);
+      setTranslationProgress(null);
+      setTranslationError(null);
+      return;
+    }
+
+    if (editionLoading) {
+      return;
+    }
+
+    const controller = new AbortController();
+    let cancelled = false;
+
+    const initialMap: Record<string, TranslatedPassagePayload> = {};
+    const pendingItems: TranslateItemInput[] = [];
+
+    for (const p of visiblePassages) {
+      const cleanEnglishSummary = p.manuscriptVariants
+        ? p.manuscriptVariants.replace(/^\[Chapter Summary\]\s*/i, '').trim()
+        : undefined;
+
+      // Instant zero-latency embedded Hindi path when Hindi is chosen on texts carrying embedded Hindi
+      if (anuvadaLang.code === 'hi' && p.hindiTranslation) {
+        initialMap[p.id] = {
+          translation: p.hindiTranslation,
+          summary: p.hindiSummary || cleanEnglishSummary,
+          technicalNote: p.technicalNote || undefined,
+          sourceKind: 'embedded-hindi',
+        };
+        continue;
+      }
+
+      const cached = getCachedTranslation(anuvadaLang, record.id, p.id);
+      if (cached) {
+        initialMap[p.id] = cached;
+        continue;
+      }
+
+      if (p.translation || p.hindiTranslation || p.devanagari) {
+        const combinedSummary =
+          p.hindiSummary && cleanEnglishSummary
+            ? `${p.hindiSummary}\n(English: ${cleanEnglishSummary})`
+            : p.hindiSummary || cleanEnglishSummary;
+
+        pendingItems.push({
+          id: p.id,
+          sanskrit: p.devanagari || undefined,
+          hindi: p.hindiTranslation || undefined,
+          english: p.translation || undefined,
+          summary: combinedSummary || undefined,
+          technicalNote: p.technicalNote || undefined,
+        });
+      }
+    }
+
+    // Check overview cache
+    const cachedAbs = getCachedTranslation(anuvadaLang, record.id, '__overview_abstract__');
+    const cachedSig = getCachedTranslation(anuvadaLang, record.id, '__overview_significance__');
+    if (cachedAbs && cachedSig) {
+      setOverviewTranslation({
+        abstract: cachedAbs.translation,
+        significance: cachedSig.translation,
+      });
+    } else {
+      setOverviewTranslation(null);
+    }
+
+    setPassageTranslations(initialMap);
+    setTranslationError(null);
+
+    const overviewPending: TranslateItemInput[] = [];
+    if (!cachedAbs && record.abstract) {
+      overviewPending.push({ id: '__overview_abstract__', english: record.abstract });
+    }
+    if (!cachedSig && record.scientificSignificance) {
+      overviewPending.push({ id: '__overview_significance__', english: record.scientificSignificance });
+    }
+
+    const totalWork = pendingItems.length + overviewPending.length;
+    if (totalWork === 0) {
+      setTranslatingPassages(false);
+      setTranslationProgress(null);
+      return;
+    }
+
+    setTranslatingPassages(true);
+    setTranslationProgress({ done: 0, total: visiblePassages.length });
+
+    const run = async () => {
+      const CHUNK_SIZE = 8;
+      let doneCount = visiblePassages.length - pendingItems.length;
+      if (!cancelled) {
+        setTranslationProgress({ done: doneCount, total: visiblePassages.length });
+      }
+
+      try {
+        for (let i = 0; i < pendingItems.length; i += CHUNK_SIZE) {
+          if (cancelled) return;
+          const chunk = pendingItems.slice(i, i + CHUNK_SIZE);
+          const batchResult = await translateItemsBatch({
+            targetLanguage: anuvadaLang,
+            recordId: record.id,
+            sourceTitle: `${record.titleIast} (${record.titleEnglish})`,
+            items: chunk,
+            signal: controller.signal,
+          });
+          if (cancelled) return;
+          doneCount += chunk.length;
+          setPassageTranslations((prev) => ({ ...prev, ...batchResult }));
+          setTranslationProgress({
+            done: Math.min(doneCount, visiblePassages.length),
+            total: visiblePassages.length,
+          });
+        }
+
+        if (overviewPending.length > 0 && !cancelled) {
+          const ovResult = await translateItemsBatch({
+            targetLanguage: anuvadaLang,
+            recordId: record.id,
+            sourceTitle: `${record.titleIast} (${record.titleEnglish})`,
+            items: overviewPending,
+            signal: controller.signal,
+          });
+          if (!cancelled) {
+            const absText = ovResult['__overview_abstract__']?.translation ?? cachedAbs?.translation;
+            const sigText = ovResult['__overview_significance__']?.translation ?? cachedSig?.translation;
+            if (absText || sigText) {
+              setOverviewTranslation({
+                abstract: absText || record.abstract,
+                significance: sigText || record.scientificSignificance,
+              });
+            }
+          }
+        }
+      } catch (err) {
+        if (cancelled || (err instanceof DOMException && err.name === 'AbortError')) return;
+        setTranslationError(
+          err instanceof Error ? err.message : 'Unable to translate passages right now.'
+        );
+      } finally {
+        if (!cancelled) {
+          setTranslatingPassages(false);
+        }
+      }
+    };
+
+    void run();
+
+    return () => {
+      cancelled = true;
+      controller.abort();
+    };
+  }, [anuvadaLang, record.id, record.titleIast, record.titleEnglish, record.abstract, record.scientificSignificance, visiblePassages, editionLoading, translationRetryNonce]);
 
   const activeChapter =
     parsedEdition && selectedChapterIdx >= 0
@@ -658,7 +896,14 @@ export const TextDetailView: React.FC<TextDetailViewProps> = ({
             {[
               { label: 'Devanāgarī', state: showDevanagari, set: setShowDevanagari },
               { label: 'IAST', state: showIast, set: setShowIast },
-              { label: 'English', state: showTranslation, set: setShowTranslation },
+              {
+                label:
+                  anuvadaLang.code === 'en'
+                    ? 'English'
+                    : `Anuvāda (${anuvadaLang.nativeName})`,
+                state: showTranslation,
+                set: setShowTranslation,
+              },
               { label: 'Technical Note', state: showCommentary, set: setShowCommentary },
             ].map((layer) => (
               <button
@@ -677,6 +922,19 @@ export const TextDetailView: React.FC<TextDetailViewProps> = ({
             ))}
           </div>
         </div>
+
+        {/* Universal Multilingual Anuvāda Selector Bar (English Default · Bengali, Hindi & Every Language) */}
+        <AnuvadaLanguageBar
+          selectedLanguage={anuvadaLang}
+          onSelectLanguage={handleSelectAnuvadaLang}
+          compareWithEnglish={compareWithEnglish}
+          onToggleCompareWithEnglish={() => setCompareWithEnglish((v) => !v)}
+          translating={translatingPassages}
+          progress={translationProgress}
+          error={translationError}
+          onRetry={() => setTranslationRetryNonce((n) => n + 1)}
+          hasEmbeddedHindiSource={hasEmbeddedHindiSource}
+        />
 
         {/* Complete Critical Edition Scope & Chapter Navigator (Only for Treatises with Uploaded Critical Editions) */}
         {hasFullEdition && (
@@ -729,6 +987,88 @@ export const TextDetailView: React.FC<TextDetailViewProps> = ({
                 </div>
               )}
             </div>
+
+            {editionScope === 'full' && parsedEdition && record.id === 'iks-caraka-samhita' && parsedEdition.chapters.length > 30 && (
+              <div className="flex flex-wrap items-center gap-2 pt-0.5">
+                <span className="text-[11px] font-medium uppercase tracking-wider text-stone-500 dark:text-stone-400">
+                  Sthāna:
+                </span>
+                <button
+                  type="button"
+                  onClick={() => setSelectedChapterIdx(0)}
+                  className={`px-3 py-1.5 min-h-[34px] text-xs font-medium rounded border transition-colors whitespace-nowrap shrink-0 ${
+                    selectedChapterIdx >= 0 && selectedChapterIdx < 30
+                      ? 'border-[#003B71] bg-[#003B71] text-white'
+                      : 'border-[#D1D5DB] dark:border-[#2E333C] bg-white dark:bg-[#121417] text-stone-700 dark:text-stone-300 hover:border-[#003B71]'
+                  }`}
+                >
+                  Sūtrasthāna · Ch. 1–30 (Sanskrit + IAST + English)
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setSelectedChapterIdx(30)}
+                  className={`px-3 py-1.5 min-h-[34px] text-xs font-medium rounded border transition-colors whitespace-nowrap shrink-0 ${
+                    selectedChapterIdx >= 30
+                      ? 'border-[#003B71] bg-[#003B71] text-white'
+                      : 'border-[#D1D5DB] dark:border-[#2E333C] bg-white dark:bg-[#121417] text-stone-700 dark:text-stone-300 hover:border-[#003B71]'
+                  }`}
+                >
+                  Cikitsāsthāna · Adhyāyas 1–30 (Sanskrit + IAST + English)
+                </button>
+              </div>
+            )}
+
+            {editionScope === 'full' && parsedEdition && record.id === 'iks-susruta-samhita' && parsedEdition.chapters.length >= 124 && (
+              <div className="flex flex-wrap items-center gap-2 pt-0.5">
+                <span className="text-[11px] font-medium uppercase tracking-wider text-stone-500 dark:text-stone-400">
+                  Sthāna:
+                </span>
+                <button
+                  type="button"
+                  onClick={() => setSelectedChapterIdx(0)}
+                  className={`px-3 py-1.5 min-h-[34px] text-xs font-medium rounded border transition-colors whitespace-nowrap shrink-0 ${
+                    selectedChapterIdx >= 0 && selectedChapterIdx < 10
+                      ? 'border-[#003B71] bg-[#003B71] text-white'
+                      : 'border-[#D1D5DB] dark:border-[#2E333C] bg-white dark:bg-[#121417] text-stone-700 dark:text-stone-300 hover:border-[#003B71]'
+                  }`}
+                >
+                  Śārīrasthāna · Ch. 1–10
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setSelectedChapterIdx(10)}
+                  className={`px-3 py-1.5 min-h-[34px] text-xs font-medium rounded border transition-colors whitespace-nowrap shrink-0 ${
+                    selectedChapterIdx >= 10 && selectedChapterIdx < 50
+                      ? 'border-[#003B71] bg-[#003B71] text-white'
+                      : 'border-[#D1D5DB] dark:border-[#2E333C] bg-white dark:bg-[#121417] text-stone-700 dark:text-stone-300 hover:border-[#003B71]'
+                  }`}
+                >
+                  Cikitsāsthāna · Ch. 1–40
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setSelectedChapterIdx(50)}
+                  className={`px-3 py-1.5 min-h-[34px] text-xs font-medium rounded border transition-colors whitespace-nowrap shrink-0 ${
+                    selectedChapterIdx >= 50 && selectedChapterIdx < 58
+                      ? 'border-[#003B71] bg-[#003B71] text-white'
+                      : 'border-[#D1D5DB] dark:border-[#2E333C] bg-white dark:bg-[#121417] text-stone-700 dark:text-stone-300 hover:border-[#003B71]'
+                  }`}
+                >
+                  Kalpasthāna · Ch. 1–8
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setSelectedChapterIdx(58)}
+                  className={`px-3 py-1.5 min-h-[34px] text-xs font-medium rounded border transition-colors whitespace-nowrap shrink-0 ${
+                    selectedChapterIdx >= 58
+                      ? 'border-[#003B71] bg-[#003B71] text-white'
+                      : 'border-[#D1D5DB] dark:border-[#2E333C] bg-white dark:bg-[#121417] text-stone-700 dark:text-stone-300 hover:border-[#003B71]'
+                  }`}
+                >
+                  Uttaratantra · Ch. 1–66
+                </button>
+              </div>
+            )}
 
             {editionScope === 'full' && parsedEdition && (
               <div className="flex flex-col md:flex-row items-stretch md:items-center gap-3">
@@ -865,14 +1205,30 @@ export const TextDetailView: React.FC<TextDetailViewProps> = ({
             ) : (
               visiblePassages.map((folio, idx) => {
                 const prevFolio = idx > 0 ? visiblePassages[idx - 1] : null;
-                const hasNote = Boolean(showCommentary && folio.technicalNote);
-                const hasVariants = Boolean(showCommentary && folio.manuscriptVariants);
+                const translated = anuvadaLang.code !== 'en' ? passageTranslations[folio.id] : undefined;
+                const displayedNote =
+                  anuvadaLang.code === 'en'
+                    ? folio.technicalNote
+                    : translated?.technicalNote || folio.technicalNote;
+                const displayedVariants =
+                  anuvadaLang.code === 'en'
+                    ? folio.manuscriptVariants
+                    : anuvadaLang.code === 'hi' && folio.hindiSummary
+                      ? folio.hindiSummary
+                      : translated?.summary || folio.manuscriptVariants;
+                const hasNote = Boolean(showCommentary && displayedNote);
+                const hasVariants = Boolean(showCommentary && displayedVariants);
                 const isCuratedHeading = Boolean(folio.technicalNote);
                 const showHeading =
                   editionScope === 'curated' ||
                   isCuratedHeading ||
                   !prevFolio ||
                   prevFolio.sectionTitle !== folio.sectionTitle;
+
+                const isNonEnglish = anuvadaLang.code !== 'en';
+                const hasAnyTranslationSource = Boolean(
+                  folio.translation || folio.hindiTranslation || (isNonEnglish && folio.devanagari)
+                );
 
                 return (
                   <div
@@ -893,8 +1249,15 @@ export const TextDetailView: React.FC<TextDetailViewProps> = ({
                       {(hasNote || hasVariants) && (
                         <div className="pt-2 space-y-3">
                           {hasNote && (
-                            <p className="text-sm leading-relaxed text-stone-600 dark:text-stone-400 whitespace-pre-line">
-                              {folio.technicalNote}
+                            <p
+                              dir={isNonEnglish && translated?.technicalNote ? anuvadaLang.dir ?? 'ltr' : 'ltr'}
+                              className={`text-sm leading-relaxed text-stone-600 dark:text-stone-400 whitespace-pre-line ${
+                                isNonEnglish && translated?.technicalNote && anuvadaLang.usesIndicFont
+                                  ? 'font-devanagari'
+                                  : ''
+                              }`}
+                            >
+                              {displayedNote}
                             </p>
                           )}
                           {hasVariants && (
@@ -902,13 +1265,34 @@ export const TextDetailView: React.FC<TextDetailViewProps> = ({
                               <summary className="cursor-pointer text-[11px] font-medium uppercase tracking-wider text-[#003B71] dark:text-[#7EB3E6] select-none">
                                 {record.id === 'iks-krishi-parashara'
                                   ? 'Manuscript Collation (MSS A–D)'
-                                  : 'Footnotes, Apparatus & Tables'}
+                                  : record.id === 'iks-ganitakaumudi-1356'
+                                    ? 'Algebraic Proofs (Upapatti) & Editorial Notes'
+                                    : record.id === 'iks-caraka-samhita'
+                                      ? 'Cakrapāṇidatta’s Āyurvedadīpikā & Apparatus'
+                                      : record.id === 'iks-susruta-samhita'
+                                        ? isNonEnglish
+                                          ? `Chapter Summary (${anuvadaLang.nativeName}) & Apparatus`
+                                          : 'Chapter Summary & Apparatus'
+                                        : record.id === 'iks-rasajalanidhi-vol1'
+                                          ? 'Laboratory Footnotes & Cross-References'
+                                          : 'Footnotes, Apparatus & Tables'}
                               </summary>
                               <p
-                                lang="sa"
+                                lang={
+                                  isNonEnglish && (translated?.summary || (anuvadaLang.code === 'hi' && folio.hindiSummary))
+                                    ? anuvadaLang.code.startsWith('custom:')
+                                      ? undefined
+                                      : anuvadaLang.code
+                                    : 'sa'
+                                }
+                                dir={
+                                  isNonEnglish && (translated?.summary || (anuvadaLang.code === 'hi' && folio.hindiSummary))
+                                    ? anuvadaLang.dir ?? 'ltr'
+                                    : 'ltr'
+                                }
                                 className="mt-2 pt-2 border-t border-[#E2E5E9] dark:border-[#2E333C] font-devanagari text-xs leading-relaxed text-stone-700 dark:text-stone-300 whitespace-pre-line"
                               >
-                                {folio.manuscriptVariants}
+                                {displayedVariants}
                               </p>
                             </details>
                           )}
@@ -945,14 +1329,85 @@ export const TextDetailView: React.FC<TextDetailViewProps> = ({
                         </div>
                       )}
 
-                      {showTranslation && folio.translation && (
+                      {showTranslation && hasAnyTranslationSource && (
                         <div>
-                          <div className="text-[11px] uppercase tracking-wider text-stone-500 dark:text-stone-400 mb-1">
-                            {folio.devanagari ? 'English Translation' : 'Critical Text (English)'}
-                          </div>
-                          <p className="text-[15px] leading-relaxed text-stone-700 dark:text-stone-300 max-w-prose whitespace-pre-line">
-                            {folio.translation}
-                          </p>
+                          {!isNonEnglish ? (
+                            <>
+                              <div className="text-[11px] uppercase tracking-wider text-stone-500 dark:text-stone-400 mb-1">
+                                {record.id === 'iks-ganakatarangini-1892'
+                                  ? 'English Translation & Biographical Explanation'
+                                  : record.id === 'iks-ganitakaumudi-1356'
+                                    ? 'English Mathematical Explanation & Formulas'
+                                    : folio.devanagari
+                                      ? 'English Translation'
+                                      : 'Critical Text (English)'}
+                              </div>
+                              <p className="text-[15px] leading-relaxed text-stone-700 dark:text-stone-300 max-w-prose whitespace-pre-line">
+                                {folio.translation}
+                              </p>
+                            </>
+                          ) : (
+                            <div className="space-y-3">
+                              <div>
+                                <div className="flex flex-wrap items-center gap-2 text-[11px] uppercase tracking-wider text-[#003B71] dark:text-[#7EB3E6] font-medium mb-1">
+                                  <span>{formatLanguageDescriptor(anuvadaLang)} Anuvāda</span>
+                                  {translated?.sourceKind === 'ai-from-hindi' && (
+                                    <span className="normal-case font-normal text-stone-500 dark:text-stone-400">
+                                      · translated from Sanskrit &amp; Hindi
+                                    </span>
+                                  )}
+                                  {translated?.sourceKind === 'embedded-hindi' && (
+                                    <span className="normal-case font-normal text-stone-500 dark:text-stone-400">
+                                      · direct corpus anuvāda
+                                    </span>
+                                  )}
+                                </div>
+
+                                {translated?.translation ? (
+                                  <p
+                                    lang={anuvadaLang.code.startsWith('custom:') ? undefined : anuvadaLang.code}
+                                    dir={anuvadaLang.dir ?? 'ltr'}
+                                    className={`${
+                                      anuvadaLang.usesIndicFont
+                                        ? 'font-devanagari text-[16px] leading-relaxed'
+                                        : 'text-[15px] leading-relaxed'
+                                    } text-[#181A1F] dark:text-stone-200 max-w-prose whitespace-pre-line`}
+                                  >
+                                    {translated.translation}
+                                  </p>
+                                ) : translatingPassages ? (
+                                  <div className="space-y-1.5">
+                                    <div className="inline-flex items-center gap-1.5 text-xs text-[#003B71] dark:text-[#7EB3E6]">
+                                      <Loader2 className="w-3.5 h-3.5 animate-spin" aria-hidden="true" />
+                                      <span>Preparing {anuvadaLang.nativeName} Anuvāda…</span>
+                                    </div>
+                                    {folio.translation && (
+                                      <p className="text-sm leading-relaxed text-stone-400 dark:text-stone-500 max-w-prose whitespace-pre-line">
+                                        {folio.translation}
+                                      </p>
+                                    )}
+                                  </div>
+                                ) : (
+                                  folio.translation && (
+                                    <p className="text-[15px] leading-relaxed text-stone-700 dark:text-stone-300 max-w-prose whitespace-pre-line">
+                                      {folio.translation}
+                                    </p>
+                                  )
+                                )}
+                              </div>
+
+                              {compareWithEnglish && folio.translation && translated?.translation && (
+                                <div className="pt-2.5 border-t border-dashed border-[#D1D5DB] dark:border-[#2E333C]">
+                                  <div className="text-[10px] uppercase tracking-wider text-stone-500 dark:text-stone-400 mb-1">
+                                    English Reference (Default)
+                                  </div>
+                                  <p className="text-sm leading-relaxed text-stone-600 dark:text-stone-400 max-w-prose whitespace-pre-line">
+                                    {folio.translation}
+                                  </p>
+                                </div>
+                              )}
+                            </div>
+                          )}
                         </div>
                       )}
 
@@ -1171,21 +1626,73 @@ export const TextDetailView: React.FC<TextDetailViewProps> = ({
           {/* Right Column: Curatorial Abstract, Scientific Contribution & QR Bridge */}
           <div className="lg:col-span-6 space-y-5">
             <div className="p-5 bg-white dark:bg-[#1B1E23] border border-[#E2E5E9] dark:border-[#2E333C]">
-              <h3 className="text-xs font-medium tracking-wider uppercase text-[#003B71] dark:text-[#7EB3E6]">
-                Curatorial Overview
-              </h3>
-              <p className="mt-2 text-sm leading-relaxed text-stone-700 dark:text-stone-300">
-                {record.abstract}
+              <div className="flex items-center justify-between gap-2">
+                <h3 className="text-xs font-medium tracking-wider uppercase text-[#003B71] dark:text-[#7EB3E6]">
+                  Curatorial Overview
+                </h3>
+                {anuvadaLang.code !== 'en' && overviewTranslation && (
+                  <span className="text-[11px] font-medium text-[#2E6B24] dark:text-[#7AC46B]">
+                    {anuvadaLang.nativeName}
+                  </span>
+                )}
+              </div>
+              <p
+                lang={
+                  anuvadaLang.code !== 'en' && overviewTranslation && !anuvadaLang.code.startsWith('custom:')
+                    ? anuvadaLang.code
+                    : 'en'
+                }
+                dir={anuvadaLang.code !== 'en' && overviewTranslation ? anuvadaLang.dir ?? 'ltr' : 'ltr'}
+                className={`mt-2 text-sm leading-relaxed text-stone-700 dark:text-stone-300 ${
+                  anuvadaLang.code !== 'en' && overviewTranslation && anuvadaLang.usesIndicFont
+                    ? 'font-devanagari'
+                    : ''
+                }`}
+              >
+                {anuvadaLang.code !== 'en' && overviewTranslation
+                  ? overviewTranslation.abstract
+                  : record.abstract}
               </p>
+              {anuvadaLang.code !== 'en' && compareWithEnglish && overviewTranslation && (
+                <p className="mt-3 pt-2.5 border-t border-dashed border-[#E2E5E9] dark:border-[#2E333C] text-xs leading-relaxed text-stone-500 dark:text-stone-400">
+                  {record.abstract}
+                </p>
+              )}
             </div>
 
             <div className="p-5 bg-[#F1F3F5] dark:bg-[#1B1E23] border border-[#E2E5E9] dark:border-[#2E333C] border-l-2 border-l-[#2E6B24] dark:border-l-[#7AC46B]">
-              <h3 className="text-xs font-medium tracking-wider uppercase text-[#2E6B24] dark:text-[#7AC46B]">
-                Historical &amp; Scientific Contribution
-              </h3>
-              <p className="mt-2 text-sm leading-relaxed text-[#181A1F] dark:text-stone-200">
-                {record.scientificSignificance}
+              <div className="flex items-center justify-between gap-2">
+                <h3 className="text-xs font-medium tracking-wider uppercase text-[#2E6B24] dark:text-[#7AC46B]">
+                  Historical &amp; Scientific Contribution
+                </h3>
+                {anuvadaLang.code !== 'en' && overviewTranslation && (
+                  <span className="text-[11px] font-medium text-[#003B71] dark:text-[#7EB3E6]">
+                    {anuvadaLang.nativeName}
+                  </span>
+                )}
+              </div>
+              <p
+                lang={
+                  anuvadaLang.code !== 'en' && overviewTranslation && !anuvadaLang.code.startsWith('custom:')
+                    ? anuvadaLang.code
+                    : 'en'
+                }
+                dir={anuvadaLang.code !== 'en' && overviewTranslation ? anuvadaLang.dir ?? 'ltr' : 'ltr'}
+                className={`mt-2 text-sm leading-relaxed text-[#181A1F] dark:text-stone-200 ${
+                  anuvadaLang.code !== 'en' && overviewTranslation && anuvadaLang.usesIndicFont
+                    ? 'font-devanagari'
+                    : ''
+                }`}
+              >
+                {anuvadaLang.code !== 'en' && overviewTranslation
+                  ? overviewTranslation.significance
+                  : record.scientificSignificance}
               </p>
+              {anuvadaLang.code !== 'en' && compareWithEnglish && overviewTranslation && (
+                <p className="mt-3 pt-2.5 border-t border-dashed border-[#D1D5DB] dark:border-[#2E333C] text-xs leading-relaxed text-stone-500 dark:text-stone-400">
+                  {record.scientificSignificance}
+                </p>
+              )}
             </div>
 
             {/* Physical-to-Digital Archival QR Code Bridge */}
